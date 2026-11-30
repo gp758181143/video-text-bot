@@ -119,7 +119,7 @@ def stage_prep():
     venv = "/tmp/venv"
     sh(f"python3 -m venv {venv}", timeout=300)
     sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
-    sh(f'{venv}/bin/pip install -q "av<16"', timeout=600)
+    sh(f'{venv}/bin/pip install -q "av<16" numpy', timeout=600)
     pathlib.Path("decode.py").write_text('''
 import sys, wave, pathlib
 import av
@@ -130,7 +130,7 @@ with av.open(src) as container:
     rs = av.AudioResampler(format="s16", layout="mono", rate=16000)
     for frame in container.decode(st):
         for f in rs.resample(frame):
-            pcm += f.to_bytes()
+            pcm += f.to_ndarray().tobytes()
     for f in rs.resample(None):
         pcm += f.to_bytes()
 total = len(pcm) // 2
