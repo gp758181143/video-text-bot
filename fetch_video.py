@@ -14,7 +14,8 @@ TOK  = os.environ.get("GITHUB_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "gp758181143/video-text-bot")
 URL  = os.environ["TARGET_URL"].strip()
 MODE = os.environ.get("MODE", "auto").lower()
-ASR_MODEL = os.environ.get("ASR_MODEL", "small")
+ASR_MODEL = os.environ.get("ASR_MODEL", "base")
+ASR_LANG = os.environ.get("ASR_LANG", "auto")
 T0 = time.time()
 HDRS = {"Authorization": f"Bearer {TOK}", "Accept": "application/vnd.github+json",
         "User-Agent": "video-text-bot"}
@@ -301,6 +302,9 @@ def inv_instances():
     return out
 
 
+INV_USED = {"base": None}
+
+
 def try_invidious(u):
     """YouTube 备用通道：Invidious 公共实例（带 local=true 代理，绕过机房 IP 封锁）。"""
     vid = yt_id(u)
@@ -325,6 +329,7 @@ def try_invidious(u):
                 cues = parse_vtt("inv.vtt")
                 if cues:
                     log(f"invidious {base} 字幕成功:", len(cues), best.get("label"))
+                    INV_USED["base"] = base
                     return cues, None
             except Exception as e:
                 log(f"invidious {base} 字幕下载失败:", str(e)[:60])
@@ -495,25 +500,33 @@ def main():
         pathlib.Path("asr.py").write_text('''
 import json, sys
 from faster_whisper import WhisperModel
-audio, model = sys.argv[1], sys.argv[2]
+audio, model, lang = sys.argv[1], sys.argv[2], sys.argv[3]
 m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=4)
-segs, info = m.transcribe(audio, vad_filter=True, beam_size=1, condition_on_previous_text=False)
+kw = {} if lang == "auto" else {"language": lang}
+segs, info = m.transcribe(audio, vad_filter=True, beam_size=1, condition_on_previous_text=False, **kw)
 out = [s.text.strip() for s in segs if s.text.strip()]
 json.dump({"lang": getattr(info, "language", "?"), "segs": out}, open("asr.json", "w"), ensure_ascii=False)
 print("ASR_SEGS", len(out), "LANG", getattr(info, "language", "?"))
 ''')
-        r = sh(f'{venv}/bin/python asr.py "{audio}" {ASR_MODEL}', timeout=3000)
+        r = sh(f'{venv}/bin/python asr.py "{audio}" {ASR_MODEL} {ASR_LANG}', timeout=7200)
         if r.returncode != 0:
             raise SystemExit("语音识别失败")
         j = json.loads(pathlib.Path("asr.json").read_text(encoding="utf-8"))
         cues = j["segs"]
-        engine = f"whisper:{ASR_MODEL}"
-        log("识别段数:", len(cues), "语言:", getattr(mi, "language", "?"))
+        engine = f"whisper:{ASR_MODEL}:{j.get('lang')}"
+        log("识别段数:", len(cues), "语言:", j.get("lang"))
 
     if not cues:
         raise SystemExit("没有拿到文本")
 
     vid = str(info.get("id") or "").strip()
+    if not info.get("title") and INV_USED["base"]:
+        try:
+            vj = json.loads(http_get(f"{INV_USED['base']}/api/v1/videos/{vid}", timeout=12).decode())
+            info = {"id": vid, "title": vj.get("title") or "", "uploader": vj.get("author") or "",
+                    "duration": vj.get("lengthSeconds")}
+        except Exception as e:
+            log("元信息补齐失败", e)
     if not vid:
         vid = yt_id(URL) or re.sub(r"\W+", "", URL.rstrip("/").split("/")[-1])[:24] or "video"
 
