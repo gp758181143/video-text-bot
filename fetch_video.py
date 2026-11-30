@@ -458,7 +458,13 @@ def main():
 
     if not cues:
         log("走音轨 + 语音识别")
-        if audio is None:
+        if audio is None and is_youtube(URL):
+            c2, a2 = try_invidious(URL)      # YouTube 先走实例代理，避开被封的机房 IP
+            if c2:
+                cues, engine = c2, "invidious:subs"
+            if a2:
+                audio = a2
+        if audio is None and not cues:
             for client in ["", "tv", "android_vr", "mweb"]:
                 ea = f'--extractor-args "youtube:player_client={client}"' if client else ""
                 sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist {cookies_args()} {ea} '
