@@ -7,7 +7,7 @@
   MODE        auto（默认）/ audio（强制语音识别，用于验证无字幕路径）
   ASR_MODEL   whisper 模型（tiny/base/small/medium），默认 small
 """
-import os, re, sys, json, time, base64, subprocess, pathlib, urllib.request
+import os, re, sys, json, time, base64, subprocess, pathlib, urllib.request, urllib.error
 
 API  = "https://api.github.com"
 TOK  = os.environ.get("GITHUB_TOKEN", "")
@@ -135,68 +135,186 @@ def paragraphs(sents, per=4):
     return "\n\n".join(out)
 
 
+
+def is_youtube(u):
+    return ("youtube.com" in u) or ("youtu.be" in u)
+
+
+def yt_id(u):
+    m = re.search(r"(?:v=|youtu\.be/|/shorts/|/embed/)([0-9A-Za-z_-]{11})", u)
+    return m.group(1) if m else ""
+
+
+def cookies_args():
+    b64 = os.environ.get("COOKIES_B64", "").strip()
+    if not b64:
+        return ""
+    p = pathlib.Path("/tmp/cookies.txt")
+    p.write_bytes(base64.b64decode(b64))
+    return f'--cookies "{p}"'
+
+
+def try_ytdlp_subs(u):
+    sub_langs = "en.*,zh.*,zh-Hans.*,zh-Hant.*,en-orig"
+    p = sh(f'yt-dlp --no-warnings --skip-download --write-subs --write-auto-subs {cookies_args()} '
+           f'--sub-langs "{sub_langs}" --sub-format "vtt/srt/best" '
+           f'--print-json -o "%(id)s.%(ext)s" "{u}" > info.json')
+    info = {}
+    try:
+        info = json.loads(pathlib.Path("info.json").read_text(encoding="utf-8", errors="ignore") or "{}")
+    except Exception:
+        info = {}
+    cands = sorted([f for f in pathlib.Path(".").glob("*.vtt")] + [f for f in pathlib.Path(".").glob("*.srt")],
+                   key=lambda f: f.stat().st_size, reverse=True)
+    log("yt-dlp 字幕候选:", [f.name for f in cands])
+    return info, cands[0] if cands else None
+
+
+def try_transcript_api(u):
+    """YouTube 专用：不下载视频，直接拿官方字幕。"""
+    vid = yt_id(u)
+    if not vid:
+        return []
+    sh("python3 -m pip install -q --disable-pip-version-check youtube-transcript-api", timeout=300)
+    code = f"""
+import json
+from youtube_transcript_api import YouTubeTranscriptApi
+vid="{vid}"
+items=None
+try:
+    api=YouTubeTranscriptApi()
+    for t in api.list(vid):
+        try:
+            items=[{"t":s.text} for s in t.fetch()]
+            print("OK", t.language_code); break
+        except Exception as e:
+            print("skip", t.language_code, e)
+except Exception as e:
+    print("legacy", e)
+    try:
+        for t in YouTubeTranscriptApi.list_transcripts(vid):
+            try:
+                items=[{"t":s["text"]} for s in t.fetch()]; print("OK", t.language_code); break
+            except Exception as e2:
+                print("skip2", e2)
+    except Exception as e3:
+        print("FAIL", e3)
+print("JSON::", json.dumps(items or [], ensure_ascii=False))
+"""
+    pathlib.Path("t.py").write_text(code)
+    r = sh("python3 t.py")
+    m = re.search(r"JSON::\s*(\[.*\])", r.stdout, re.S)
+    if not m:
+        return []
+    try:
+        items = json.loads(m.group(1))
+    except Exception:
+        return []
+    return [it["t"].strip() for it in items if it.get("t", "").strip()]
+
+
+PIPED = ["https://pipedapi.kavin.rocks", "https://pipedapi.adminforge.de", "https://api.piped.private.coffee"]
+
+
+def try_piped(u):
+    """YouTube 专用备用通道：公共服务实例，能取字幕和音频直链。"""
+    vid = yt_id(u)
+    if not vid:
+        return [], None
+    for base in PIPED:
+        try:
+            req = urllib.request.Request(f"{base}/streams/{vid}", headers={"User-Agent": "Mozilla/5.0"})
+            j = json.loads(urllib.request.urlopen(req, timeout=20).read())
+            subs = j.get("subtitles") or []
+            if subs:
+                su = subs[0].get("url", "")
+                if su.startswith("/"):
+                    su = base + su
+                try:
+                    r2 = urllib.request.Request(su, headers={"User-Agent": "Mozilla/5.0"})
+                    data = urllib.request.urlopen(r2, timeout=25).read().decode("utf-8", "ignore")
+                    pathlib.Path("piped.vtt").write_text(data, encoding="utf-8")
+                    cues = parse_vtt("piped.vtt")
+                    log(f"piped {base} 字幕段:", len(cues))
+                    if cues:
+                        return cues, None
+                except Exception as e:
+                    log("piped 字幕拉取失败", e)
+            auds = j.get("audioStreams") or []
+            if auds:
+                for a in auds:
+                    try:
+                        ar = urllib.request.Request(a["url"], headers={"User-Agent": "Mozilla/5.0", "Referer": base})
+                        with urllib.request.urlopen(ar, timeout=120) as resp:
+                            ext = ".m4a"
+                            pathlib.Path("audio" + ext).write_bytes(resp.read())
+                        log(f"piped {base} 音频下载成功", pathlib.Path("audio.m4a").stat().st_size // 1024, "KB")
+                        return [], pathlib.Path("audio.m4a")
+                    except Exception as e:
+                        log("piped 音频失败", e)
+        except Exception as e:
+            log(f"piped {base} 不可用:", e)
+    return [], None
+
+
 def main():
     work = pathlib.Path("/tmp/work"); work.mkdir(exist_ok=True); os.chdir(work)
     sh("python3 -m pip install -q --disable-pip-version-check yt-dlp", timeout=600)
 
-    info, subfile, cues, engine = {}, None, [], ""
+    info, cues, engine, audio = {}, [], "", None
 
     if MODE == "auto":
-        sub_langs = "en.*,zh.*,zh-Hans.*,zh-Hant.*,en-orig"
-        sh(f'yt-dlp --no-warnings --skip-download --write-subs --write-auto-subs '
-           f'--sub-langs "{sub_langs}" --sub-format "vtt/srt/best" '
-           f'--print-json -o "%(id)s.%(ext)s" "{URL}" > info.json')
-        try:
-            info = json.loads(pathlib.Path("info.json").read_text(encoding="utf-8", errors="ignore") or "{}")
-        except Exception:
-            info = {}
-        cands = sorted([f for f in pathlib.Path(".").glob("*.vtt")] + [f for f in pathlib.Path(".").glob("*.srt")],
-                       key=lambda f: f.stat().st_size, reverse=True)
-        log("字幕候选:", [f.name for f in cands])
-        if cands:
-            subfile = cands[0]
-            cues = parse_vtt(subfile) if subfile.suffix == ".vtt" else parse_srt(subfile)
-            engine = f"subtitles:{subfile.name}"
+        if is_youtube(URL):
+            cues = try_transcript_api(URL)          # 最快：官方字幕接口
+            if cues:
+                engine = "yt-transcript-api"
+                log("transcript-api 成功，段数:", len(cues))
+        if not cues:
+            info, subfile = try_ytdlp_subs(URL)
+            if subfile:
+                cues = parse_vtt(subfile) if subfile.suffix == ".vtt" else parse_srt(subfile)
+                engine = f"subtitles:{subfile.name}"
+        if not cues and is_youtube(URL):
+            log("试 Piped 公共实例")
+            cues, audio = try_piped(URL)
+            if cues:
+                engine = "piped:subs"
 
     if not cues:
         log("走音轨 + 语音识别")
-        sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist -o "audio.%(ext)s" "{URL}"')
-        audio = next(iter(sorted(pathlib.Path(".").glob("audio.*"))), None)
         if audio is None:
-            raise SystemExit("音频下载失败")
+            sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist {cookies_args()} '
+               f'-o "audio.%(ext)s" "{URL}"')
+            audio = next(iter(sorted(pathlib.Path(".").glob("audio.*"))), None)
+        if audio is None and is_youtube(URL):
+            _, audio = try_piped(URL)
+        if audio is None:
+            raise SystemExit("音轨下载失败（该平台在海外机器上也拿不到）")
         log("音频:", audio.name, f"{audio.stat().st_size/1e6:.1f}MB")
         sh("python3 -m pip install -q --disable-pip-version-check faster-whisper", timeout=900)
         from faster_whisper import WhisperModel
         m = WhisperModel(ASR_MODEL, device="cpu", compute_type="int8", cpu_threads=4)
-        segs, meta_info = m.transcribe(str(audio), vad_filter=True, beam_size=1,
-                                       condition_on_previous_text=False)
-        cues = []
-        for s in segs:
-            t = s.text.strip()
-            if t:
-                cues.append(t)
+        segs, mi = m.transcribe(str(audio), vad_filter=True, beam_size=1,
+                                condition_on_previous_text=False)
+        cues = [x.text.strip() for x in segs if x.text.strip()]
         engine = f"whisper:{ASR_MODEL}"
-        log("识别段数:", len(cues), "语言:", getattr(meta_info, "language", "?"))
+        log("识别段数:", len(cues), "语言:", getattr(mi, "language", "?"))
 
     if not cues:
         raise SystemExit("没有拿到文本")
 
     vid = str(info.get("id") or "").strip()
     if not vid:
-        vid = re.sub(r"\W+", "", URL.rstrip("/").split("/")[-1])[:24] or "video"
+        vid = yt_id(URL) or re.sub(r"\W+", "", URL.rstrip("/").split("/")[-1])[:24] or "video"
 
     text = re.sub(r"\s+", " ", " ".join(dedupe(cues))).strip()
     body = paragraphs(sentences(text))
 
-    meta = {
-        "id": vid, "url": URL,
-        "title": info.get("title") or "",
-        "author": info.get("uploader") or info.get("channel") or "",
-        "duration": info.get("duration"),
-        "engine": engine,
-        "chars": len(body), "words": len(body.split()),
-        "elapsed_s": round(time.time() - T0, 1),
-    }
+    meta = {"id": vid, "url": URL, "title": info.get("title") or "",
+            "author": info.get("uploader") or info.get("channel") or "",
+            "duration": info.get("duration"), "engine": engine,
+            "chars": len(body), "words": len(body.split()),
+            "elapsed_s": round(time.time() - T0, 1)}
     msg = f"fetch: {vid}"
     api_put(f"out/{vid}/subtitle.txt", body.encode("utf-8"), msg)
     api_put(f"out/{vid}/meta.json", json.dumps(meta, ensure_ascii=False, indent=2).encode(), msg)
