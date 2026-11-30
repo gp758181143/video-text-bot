@@ -27,8 +27,10 @@ def log(*a):
 def sh(cmd, timeout=1800):
     log("RUN", cmd[:160])
     p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout)
+    if p.stdout.strip():
+        print("OUT:", p.stdout.strip()[-1200:], flush=True)
     if p.returncode != 0:
-        print("STDERR:", p.stderr[-3000:], file=sys.stderr, flush=True)
+        print("STDERR:", p.stderr[-1500:], file=sys.stderr, flush=True)
     return p
 
 
@@ -155,19 +157,29 @@ def cookies_args():
 
 
 def try_ytdlp_subs(u):
-    sub_langs = "en.*,zh.*,zh-Hans.*,zh-Hant.*,en-orig"
-    p = sh(f'yt-dlp --no-warnings --skip-download --write-subs --write-auto-subs {cookies_args()} '
-           f'--sub-langs "{sub_langs}" --sub-format "vtt/srt/best" '
-           f'--print-json -o "%(id)s.%(ext)s" "{u}" > info.json')
-    info = {}
-    try:
-        info = json.loads(pathlib.Path("info.json").read_text(encoding="utf-8", errors="ignore") or "{}")
-    except Exception:
+    """依次换客户端身份试：默认 → tv → android_vr → mweb（YouTube 封机房 IP 时的常见解法）。"""
+    for client in ["", "tv", "android_vr", "mweb"]:
+        for f in pathlib.Path(".").glob("*.vtt"):
+            f.unlink()
+        for f in pathlib.Path(".").glob("*.srt"):
+            f.unlink()
+        for f in pathlib.Path(".").glob("info.json"):
+            f.unlink()
+        ea = f'--extractor-args "youtube:player_client={client}"' if client else ""
+        p = sh(f'yt-dlp --no-warnings --skip-download --write-subs --write-auto-subs {cookies_args()} '
+               f'{ea} --sub-langs "en.*,zh.*,zh-Hans.*,zh-Hant.*,en-orig" --sub-format "vtt/srt/best" '
+               f'--print-json -o "%(id)s.%(ext)s" "{u}" > info.json')
         info = {}
-    cands = sorted([f for f in pathlib.Path(".").glob("*.vtt")] + [f for f in pathlib.Path(".").glob("*.srt")],
-                   key=lambda f: f.stat().st_size, reverse=True)
-    log("yt-dlp 字幕候选:", [f.name for f in cands])
-    return info, cands[0] if cands else None
+        try:
+            info = json.loads(pathlib.Path("info.json").read_text(encoding="utf-8", errors="ignore") or "{}")
+        except Exception:
+            info = {}
+        cands = sorted([f for f in pathlib.Path(".").glob("*.vtt")] + [f for f in pathlib.Path(".").glob("*.srt")],
+                       key=lambda f: f.stat().st_size, reverse=True)
+        log(f"客户端[{client or 'default'}] 字幕:", [f.name for f in cands], "| info:", bool(info))
+        if cands:
+            return info, cands[0]
+    return info if "info" in dir() else {}, None
 
 
 def try_transcript_api(u):
@@ -284,9 +296,14 @@ def main():
     if not cues:
         log("走音轨 + 语音识别")
         if audio is None:
-            sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist {cookies_args()} '
-               f'-o "audio.%(ext)s" "{URL}"')
-            audio = next(iter(sorted(pathlib.Path(".").glob("audio.*"))), None)
+            for client in ["", "tv", "android_vr", "mweb"]:
+                ea = f'--extractor-args "youtube:player_client={client}"' if client else ""
+                sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist {cookies_args()} {ea} '
+                   f'-o "audio.%(ext)s" "{URL}"')
+                audio = next(iter(sorted(pathlib.Path(".").glob("audio.*"))), None)
+                if audio:
+                    log(f"音轨成功 客户端[{client or 'default'}]")
+                    break
         if audio is None and is_youtube(URL):
             _, audio = try_piped(URL)
         if audio is None:
