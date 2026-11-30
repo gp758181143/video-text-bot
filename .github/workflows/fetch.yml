@@ -8,14 +8,19 @@ on:
         required: true
         type: string
       mode:
-        description: "auto=先找字幕 / audio=强制语音识别"
+        description: "auto=取字幕（快） / audio=并行语音识别"
         required: false
         default: "auto"
         type: string
       model:
-        description: "whisper 模型 tiny/base/small/medium"
+        description: "whisper 模型（留空自动：en→base.en，其他→small）"
         required: false
-        default: "small"
+        default: ""
+        type: string
+      lang:
+        description: "语言 en / zh / auto"
+        required: false
+        default: "en"
         type: string
 
 permissions:
@@ -25,20 +30,107 @@ concurrency:
   group: fetch-video-text
   cancel-in-progress: false
 
+env:
+  SCRIPTS: https://raw.githubusercontent.com
+
 jobs:
-  fetch:
+  fast:
+    if: inputs.mode == 'auto'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
-      - name: 取件
+      - name: 取字幕
         env:
           TARGET_URL: ${{ inputs.url }}
-          MODE: ${{ inputs.mode }}
+          MODE: auto
           ASR_MODEL: ${{ inputs.model }}
+          ASR_LANG: ${{ inputs.lang }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           curl -sSL -H "Authorization: Bearer $GITHUB_TOKEN" \
-            "https://raw.githubusercontent.com/${{ github.repository }}/main/fetch_video.py" \
-            -o /tmp/f.py
+            "$SCRIPTS/${{ github.repository }}/main/fetch_video.py" -o /tmp/f.py
           python3 /tmp/f.py
+
+  prep:
+    if: inputs.mode == 'audio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      chunks: ${{ steps.slice.outputs.chunks }}
+    steps:
+      - name: 下载音轨并切片
+        id: slice
+        env:
+          STAGE: prep
+          TARGET_URL: ${{ inputs.url }}
+          ASR_LANG: ${{ inputs.lang }}
+          CHUNK_SEC: "240"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          curl -sSL -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "$SCRIPTS/${{ github.repository }}/main/cloud_asr.py" -o /tmp/c.py
+          python3 /tmp/c.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunks
+          path: /tmp/work/chunks
+          retention-days: 1
+
+  asr:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      max-parallel: 20
+      matrix:
+        chunk: ${{ fromJSON(needs.prep.outputs.chunks) }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: chunks
+          path: /tmp/work/chunks
+      - name: 识别第 ${{ matrix.chunk }} 片
+        env:
+          STAGE: asr
+          CHUNK_INDEX: ${{ matrix.chunk }}
+          TARGET_URL: ${{ inputs.url }}
+          ASR_MODEL: ${{ inputs.model }}
+          ASR_LANG: ${{ inputs.lang }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          curl -sSL -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "$SCRIPTS/${{ github.repository }}/main/cloud_asr.py" -o /tmp/c.py
+          python3 /tmp/c.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.chunk }}
+          path: /tmp/work/parts
+          retention-days: 1
+
+  merge:
+    needs: asr
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          merge-multiple: true
+          path: /tmp/work/parts
+      - uses: actions/download-artifact@v4
+        with:
+          name: chunks
+          path: /tmp/work/chunks
+      - name: 合并出稿
+        env:
+          STAGE: merge
+          TARGET_URL: ${{ inputs.url }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          curl -sSL -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "$SCRIPTS/${{ github.repository }}/main/cloud_asr.py" -o /tmp/c.py
+          cd /tmp/work && python3 /tmp/c.py
