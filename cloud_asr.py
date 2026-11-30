@@ -123,6 +123,11 @@ def stage_prep():
     pathlib.Path("decode.py").write_text('''
 import sys, wave, pathlib
 import av
+def fb(f):
+    try:
+        return f.to_ndarray().tobytes()
+    except Exception:
+        return bytes(f.planes[0])
 src, chunk_sec = sys.argv[1], int(sys.argv[2])
 pcm = bytearray()
 with av.open(src) as container:
@@ -130,9 +135,9 @@ with av.open(src) as container:
     rs = av.AudioResampler(format="s16", layout="mono", rate=16000)
     for frame in container.decode(st):
         for f in rs.resample(frame):
-            pcm += f.to_ndarray().tobytes()
+            pcm += fb(f)
     for f in rs.resample(None):
-        pcm += f.to_bytes()
+        pcm += fb(f)
 total = len(pcm) // 2
 dur = total / 16000
 n = max(1, min(20, -(-int(dur) // chunk_sec)))
