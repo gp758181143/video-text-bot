@@ -488,20 +488,25 @@ def main():
         if audio is None:
             raise SystemExit("音轨下载失败（该平台在海外机器上也拿不到）")
         log("音频:", audio.name, f"{audio.stat().st_size/1e6:.1f}MB")
-        ok = False
-        for cmd in ["python3 -m pip install --break-system-packages -q faster-whisper",
-                    "python3 -m pip install -q faster-whisper"]:
-            sh(cmd, timeout=900)
-            if sh("python3 -c 'import faster_whisper'").returncode == 0:
-                ok = True
-                break
-        if not ok:
-            raise SystemExit("whisper 装不上")
-        from faster_whisper import WhisperModel
-        m = WhisperModel(ASR_MODEL, device="cpu", compute_type="int8", cpu_threads=4)
-        segs, mi = m.transcribe(str(audio), vad_filter=True, beam_size=1,
-                                condition_on_previous_text=False)
-        cues = [x.text.strip() for x in segs if x.text.strip()]
+        venv = "/tmp/venv"
+        sh(f"python3 -m venv {venv}", timeout=300)
+        sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
+        sh(f"{venv}/bin/pip install -q faster-whisper", timeout=900)
+        pathlib.Path("asr.py").write_text('''
+import json, sys
+from faster_whisper import WhisperModel
+audio, model = sys.argv[1], sys.argv[2]
+m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=4)
+segs, info = m.transcribe(audio, vad_filter=True, beam_size=1, condition_on_previous_text=False)
+out = [s.text.strip() for s in segs if s.text.strip()]
+json.dump({"lang": getattr(info, "language", "?"), "segs": out}, open("asr.json", "w"), ensure_ascii=False)
+print("ASR_SEGS", len(out), "LANG", getattr(info, "language", "?"))
+''')
+        r = sh(f'{venv}/bin/python asr.py "{audio}" {ASR_MODEL}', timeout=3000)
+        if r.returncode != 0:
+            raise SystemExit("语音识别失败")
+        j = json.loads(pathlib.Path("asr.json").read_text(encoding="utf-8"))
+        cues = j["segs"]
         engine = f"whisper:{ASR_MODEL}"
         log("识别段数:", len(cues), "语言:", getattr(mi, "language", "?"))
 
