@@ -491,7 +491,7 @@ def main():
         venv = "/tmp/venv"
         sh(f"python3 -m venv {venv}", timeout=300)
         sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
-        sh(f"{venv}/bin/pip install -q faster-whisper", timeout=900)
+        sh(f"{venv}/bin/pip install -q faster-whisper \"av<16\"", timeout=900)
         pathlib.Path("asr.py").write_text('''
 import json, sys
 from faster_whisper import WhisperModel
