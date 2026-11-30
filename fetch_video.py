@@ -176,16 +176,16 @@ def try_transcript_api(u):
     if not vid:
         return []
     sh("python3 -m pip install -q --disable-pip-version-check youtube-transcript-api", timeout=300)
-    code = f"""
+    code = """
 import json
 from youtube_transcript_api import YouTubeTranscriptApi
-vid="{vid}"
-items=None
+vid = "__VID__"
+items = None
 try:
-    api=YouTubeTranscriptApi()
+    api = YouTubeTranscriptApi()
     for t in api.list(vid):
         try:
-            items=[{"t":s.text} for s in t.fetch()]
+            items = [{"t": s.text} for s in t.fetch()]
             print("OK", t.language_code); break
         except Exception as e:
             print("skip", t.language_code, e)
@@ -194,13 +194,14 @@ except Exception as e:
     try:
         for t in YouTubeTranscriptApi.list_transcripts(vid):
             try:
-                items=[{"t":s["text"]} for s in t.fetch()]; print("OK", t.language_code); break
+                items = [{"t": s["text"]} for s in t.fetch()]
+                print("OK", t.language_code); break
             except Exception as e2:
                 print("skip2", e2)
     except Exception as e3:
         print("FAIL", e3)
 print("JSON::", json.dumps(items or [], ensure_ascii=False))
-"""
+""".replace("__VID__", vid)
     pathlib.Path("t.py").write_text(code)
     r = sh("python3 t.py")
     m = re.search(r"JSON::\s*(\[.*\])", r.stdout, re.S)
