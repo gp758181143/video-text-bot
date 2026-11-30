@@ -270,11 +270,93 @@ def try_piped(u):
     return [], None
 
 
+
+def probe(u):
+    """一次性诊断：哪些第三方通道在该机房 IP 上真的可用。"""
+    import urllib.error
+    vid = yt_id(u) or "aircAruvnKk"
+    UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+
+    def get(url, data=None, hdr=None, timeout=12):
+        req = urllib.request.Request(url, data=(json.dumps(data).encode() if data else None),
+                                     headers={**UA, **(hdr or {})})
+        return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
+
+    def report(name, ok, extra=""):
+        print(f"PROBE {name}: {'OK' if ok else 'FAIL'} {extra}"[:300], flush=True)
+
+    # 1 notegpt
+    try:
+        r = get(f"https://notegpt.io/api/v2/video-transcript?platform=youtube&video_id={vid}")
+        j = json.loads(r); n = len(j.get("data", {}).get("transcripts", {}).get("transcripts", []) or [])
+        report("notegpt", n > 0, f"seg={n}")
+    except Exception as e:
+        report("notegpt", False, str(e)[:80])
+
+    # 2 tactiq
+    try:
+        r = get("https://tactiq-apps-prod.tactiq.io/transcript",
+                data={"videoUrl": f"https://www.youtube.com/watch?v={vid}", "langCode": "en"})
+        n = len(json.loads(r).get("captions", []) or [])
+        report("tactiq", n > 0, f"seg={n}")
+    except Exception as e:
+        report("tactiq", False, str(e)[:80])
+
+    # 3 kome
+    try:
+        r = get("https://kome.ai/api/transcript", data={"video_id": f"https://www.youtube.com/watch?v={vid}", "format": True},
+                hdr={"Content-Type": "application/json"})
+        report("kome", len(r) > 200, f"len={len(r)}")
+    except Exception as e:
+        report("kome", False, str(e)[:80])
+
+    # 4 cobalt 实例（只要音轨）
+    for inst in ["https://cobalt-api.kwiatekmiki.com", "https://co.eepy.today", "https://api.cobalt.tools"]:
+        try:
+            r = get(inst + "/", data={"url": f"https://www.youtube.com/watch?v={vid}", "downloadMode": "audio"},
+                    hdr={"Content-Type": "application/json", "Accept": "application/json"})
+            j = json.loads(r); report(f"cobalt:{inst}", j.get("status") in ("tunnel", "redirect", "stream"), str(j.get("status")) + " " + str(j.get("url", ""))[:40])
+        except Exception as e:
+            report(f"cobalt:{inst}", False, str(e)[:80])
+
+    # 5 invidious 实例字幕
+    try:
+        lst = json.loads(get("https://api.invidious.io/instances.json?pretty=1", timeout=15))
+        ok = 0
+        for name, meta in lst[:12]:
+            try:
+                base = meta.get("uri") if isinstance(meta, dict) else None
+                if not base:
+                    continue
+                r = get(f"{base}/api/v1/captions/{vid}", timeout=8)
+                if "captions" in r or len(r) > 50:
+                    ok += 1
+                    report(f"invidious:{base}", True, f"len={len(r)}")
+                    if ok >= 2:
+                        break
+            except Exception:
+                continue
+        report("invidious-total", ok > 0, f"ok={ok}")
+    except Exception as e:
+        report("invidious-list", False, str(e)[:80])
+
+    # 6 直接 timedtext
+    try:
+        r = get(f"https://www.youtube.com/api/timedtext?lang=en&v={vid}")
+        report("timedtext", len(r) > 100, f"len={len(r)}")
+    except Exception as e:
+        report("timedtext", False, str(e)[:80])
+
+
 def main():
     work = pathlib.Path("/tmp/work"); work.mkdir(exist_ok=True); os.chdir(work)
     sh("python3 -m pip install -q --disable-pip-version-check yt-dlp", timeout=600)
 
     info, cues, engine, audio = {}, [], "", None
+
+    if MODE == "probe":
+        probe(URL)
+        return
 
     if MODE == "auto":
         if is_youtube(URL):
