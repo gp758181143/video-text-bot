@@ -1,0 +1,2311 @@
+WEBVTT
+
+00:00:01.781 --> 00:00:02.901
+<X-word-ms ms=219,599 index=1 character_ranges=0-5,6-14>Hello, everyone</X-word-ms>
+
+00:00:03.461 --> 00:00:05.382
+<X-word-ms ms=200,60,99,259,160,320,59,120 index=2 character_ranges=0-4,5-8,9-11,12-16,17-20,21-28,29-31,32-36>thank you so much for joining me this</X-word-ms>
+
+00:00:05.442 --> 00:00:07.342
+<X-word-ms ms=479,139,80,439,239 index=3 character_ranges=0-8,9-11,12-15,16-24,25-29>afternoon in the breakout room</X-word-ms>
+
+00:00:07.943 --> 00:00:10.663
+<X-word-ms ms=80,299,460,380,180,259,140,300 index=4 character_ranges=0-2,3-7,8-15,16-21,22-24,25-29,30-34,35-41>The last session today of Code with Claude</X-word-ms>
+
+00:00:10.743 --> 00:00:12.104
+<X-word-ms ms=20,160,139,100,99,19,560,139 index=5 character_ranges=0-0,1-5,6-12,13-16,17-20,21-22,23-32,33-36>I hope you've all had a fantastic day</X-word-ms>
+
+00:00:12.184 --> 00:00:13.184
+<X-word-ms ms=80,819 index=6 character_ranges=0-1,2-5>so far</X-word-ms>
+
+00:00:13.244 --> 00:00:14.485
+<X-word-ms ms=120,140,80,281,159,259 index=7 character_ranges=0-1,2-6,7-9,10-16,17-20,21-25>My name is Margot van Laar</X-word-ms>
+
+00:00:14.785 --> 00:00:17.526
+<X-word-ms ms=19,119,59,380,280,439,160,600 index=8 character_ranges=0-0,1-3,4-6,7-14,15-17,18-26,27-29,30-39>I am an applied AI engineer at Anthropic</X-word-ms>
+
+00:00:17.766 --> 00:00:18.766
+<X-word-ms ms=240,79,520 index=9 character_ranges=0-3,4-6,7-13>here in London</X-word-ms>
+
+00:00:19.166 --> 00:00:20.307
+<X-word-ms ms=219,119,480 index=10 character_ranges=0-2,3-7,8-17>And this afternoon</X-word-ms>
+
+00:00:20.447 --> 00:00:21.887
+<X-word-ms ms=120,120,39,59,419,460 index=11 character_ranges=0-4,5-10,11-13,14-16,17-24,25-30>we're going to be talking about</X-word-ms>
+
+00:00:22.107 --> 00:00:23.148
+<X-word-ms ms=80,399,480 index=12 character_ranges=0-2,3-12,13-21>the prompting playbook</X-word-ms>
+
+00:00:23.748 --> 00:00:27.389
+<X-word-ms ms=199,540,80,479,121,59,79,359,460 index=13 character_ranges=0-2,3-12,13-15,16-24,25-28,29-31,32-35,36-41,42-48>And prompting is arguably one of the first skills</X-word-ms>
+
+00:00:27.569 --> 00:00:29.190
+<X-word-ms ms=120,179,100,339,261 index=14 character_ranges=0-1,2-5,6-9,10-15,16-21>if not the first skill</X-word-ms>
+
+00:00:29.250 --> 00:00:31.050
+<X-word-ms ms=120,59,119,79,240,80,540,120 index=15 character_ranges=0-3,4-6,7-10,11-13,14-19,20-22,23-32,33-37>that we had to learn as engineers when</X-word-ms>
+
+00:00:31.090 --> 00:00:33.791
+<X-word-ms ms=59,339,481,60,179,120,439 index=16 character_ranges=0-1,2-7,8-15,16-18,19-23,24-28,29-33>we first started to work with LLMs</X-word-ms>
+
+00:00:34.031 --> 00:00:35.171
+<X-word-ms ms=240,219,200 index=17 character_ranges=0-2,3-7,8-11>And even now</X-word-ms>
+
+00:00:35.211 --> 00:00:38.112
+<X-word-ms ms=79,619,60,79,140,100,99,219,660 index=18 character_ranges=0-1,2-11,12-14,15-17,18-21,22-24,25-28,29-33,34-42>it continues to be one of the most critical</X-word-ms>
+
+00:00:38.813 --> 00:00:42.034
+<X-word-ms ms=419,79,560,659,279,539 index=19 character_ranges=0-5,6-8,9-17,18-27,28-30,31-38>skills to building effective AI systems</X-word-ms>
+
+00:00:42.954 --> 00:00:46.235
+<X-word-ms ms=79,240,119,119,39,500,219,200,780 index=20 character_ranges=0-1,2-8,9-14,15-20,21-23,24-31,32-36,37-41,42-51>So today, we're going to discuss some best practices</X-word-ms>
+
+00:00:47.475 --> 00:00:48.636
+<X-word-ms ms=59,60,559,300 index=21 character_ranges=0-1,2-5,6-13,14-16>in the context of</X-word-ms>
+
+00:00:49.436 --> 00:00:52.117
+<X-word-ms ms=200,541,539,100,120,280,679 index=22 character_ranges=0-2,3-12,13-22,23-27,28-34,35-43,44-56>Two practical scenarios that you're probably encountering</X-word-ms>
+
+00:00:52.538 --> 00:00:53.538
+<X-word-ms ms=100,819 index=23 character_ranges=0-1,2-6>at work</X-word-ms>
+
+00:00:53.478 --> 00:00:55.859
+<X-word-ms ms=79,359,119,240,119,299,60,560 index=24 character_ranges=0-2,3-8,9-11,12-17,18-21,22-26,27-29,30-38>The first is where you have an existing</X-word-ms>
+
+00:00:55.959 --> 00:01:00.061
+<X-word-ms ms=479,79,541,100,140,140,700,120,159,560 index=25 character_ranges=0-5,6-8,9-19,20-24,25-31,32-36,37-48,49-52,53-57,58-62>prompt in production that you've been maintaining for some time</X-word-ms>
+
+00:01:01.522 --> 00:01:03.382
+<X-word-ms ms=100,399,179,519,60,79,20,140 index=26 character_ranges=0-2,3-11,12-18,19-28,29-31,32-34,35-36,37-40>and possibly you're migrating it to a new</X-word-ms>
+
+00:01:03.442 --> 00:01:06.084
+<X-word-ms ms=381,60,319,20,559,79,79,661 index=27 character_ranges=0-4,5-7,8-14,15-16,17-23,24-26,27-30,31-43>model or making a change to the architecture</X-word-ms>
+
+00:01:06.104 --> 00:01:07.104
+<X-word-ms ms=79,99,179,499 index=28 character_ranges=0-2,3-6,7-11,12-18>and for some reason</X-word-ms>
+
+00:01:07.384 --> 00:01:08.705
+<X-word-ms ms=99,60,240,400,79,179 index=29 character_ranges=0-3,4-6,7-13,14-21,22-24,25-29>it's no longer working as well</X-word-ms>
+
+00:01:09.365 --> 00:01:11.266
+<X-word-ms ms=79,300,420,79,120,159,340,60 index=30 character_ranges=0-2,3-9,10-18,19-21,22-27,28-33,34-42,43-45>The second scenario is where we're building an</X-word-ms>
+
+00:01:11.306 --> 00:01:14.227
+<X-word-ms ms=620,179,440,159,260,140,60,340,140 index=31 character_ranges=0-7,8-11,12-19,20-23,24-28,29-33,34-37,38-44,45-47>entirely new agentic use case from the ground up</X-word-ms>
+
+00:01:14.347 --> 00:01:15.948
+<X-word-ms ms=80,60,140,60,261,79,399,139 index=32 character_ranges=0-2,3-5,6-10,11-13,14-19,20-23,24-30,31-35>and we need to build the prompt from</X-word-ms>
+
+00:01:16.028 --> 00:01:17.028
+<X-word-ms ms=239,60,399 index=33 character_ranges=0-3,4-6,7-10>zero to one</X-word-ms>
+
+00:01:18.209 --> 00:01:22.791
+<X-word-ms ms=159,79,240,179,500,180,199,739 index=34 character_ranges=0-3,4-6,7-12,13-15,16-26,27-32,33-37,38-47>Now, in order to illustrate these best practices</X-word-ms>
+
+00:01:22.931 --> 00:01:24.252
+<X-word-ms ms=19,180,159,140,60,219,119,19 index=35 character_ranges=0-0,1-6,7-11,12-16,17-19,20-24,25-28,29-30>I don't just want to give you a</X-word-ms>
+
+00:01:24.312 --> 00:01:25.912
+<X-word-ms ms=359,140,179,119,400 index=36 character_ranges=0-3,4-6,7-11,12-15,16-22>list of do's and don'ts</X-word-ms>
+
+00:01:26.253 --> 00:01:27.733
+<X-word-ms ms=19,119,59,180,179,20,680 index=37 character_ranges=0-0,1-5,6-8,9-13,14-21,22-23,24-33>I want to walk through a practical</X-word-ms>
+
+00:01:27.933 --> 00:01:30.314
+<X-word-ms ms=600,280,159,739,339 index=38 character_ranges=0-6,7-13,14-18,19-27,28-30>example that's been inspired by</X-word-ms>
+
+00:01:30.875 --> 00:01:31.975
+<X-word-ms ms=260,500,179 index=39 character_ranges=0-3,4-11,12-16>real prompts that</X-word-ms>
+
+00:01:32.755 --> 00:01:34.916
+<X-word-ms ms=140,200,140,79,140,539,239,179 index=40 character_ranges=0-3,4-8,9-13,14-16,17-20,21-30,31-35,36-40>I've seen some of our customers work with</X-word-ms>
+
+00:01:34.976 --> 00:01:36.517
+<X-word-ms ms=99,160,379,79,399 index=41 character_ranges=0-2,3-6,7-15,16-18,19-25>who are building on Claude</X-word-ms>
+
+00:01:37.578 --> 00:01:38.578
+<X-word-ms ms=999 index=42 character_ranges=0-1>So</X-word-ms>
+
+00:01:38.858 --> 00:01:40.079
+<X-word-ms ms=79,200,100,120,140,80,319 index=43 character_ranges=0-2,3-9,10-14,15-20,21-25,26-28,29-34>the prompt that we'll look at today</X-word-ms>
+
+00:01:40.279 --> 00:01:42.740
+<X-word-ms ms=240,19,980,640 index=44 character_ranges=0-1,2-3,4-16,17-24>is a miniaturized example</X-word-ms>
+
+00:01:43.300 --> 00:01:45.301
+<X-word-ms ms=79,280,99,180,399,281,99,320 index=45 character_ranges=0-2,3-10,11-15,16-22,23-30,31-35,36-39,40-48>The prompts that you're working with are probably</X-word-ms>
+
+00:01:45.341 --> 00:01:46.341
+<X-word-ms ms=20,140,699 index=46 character_ranges=0-0,1-4,5-11>a lot longer</X-word-ms>
+
+00:01:46.421 --> 00:01:48.222
+<X-word-ms ms=219,140,460,120,60,121,120,140 index=47 character_ranges=0-2,3-7,8-15,16-20,21-24,25-28,29-34,35-38>and more complex than the one we'll see</X-word-ms>
+
+00:01:48.282 --> 00:01:49.282
+<X-word-ms ms=1000 index=48 character_ranges=0-4>today</X-word-ms>
+
+00:01:49.482 --> 00:01:52.943
+<X-word-ms ms=120,120,1161,180,159,379,579,120 index=49 character_ranges=0-2,3-7,8-22,23-25,26-30,31-37,38-46,47-51>but it's representative of some common problems that</X-word-ms>
+
+00:01:53.023 --> 00:01:55.184
+<X-word-ms ms=140,260,500,119,459,19,319 index=50 character_ranges=0-2,3-8,9-18,19-23,24-35,36-37,38-44>you might encounter when maintaining a prompt</X-word-ms>
+
+00:01:56.164 --> 00:01:57.164
+<X-word-ms ms=1000 index=51 character_ranges=0-1>So</X-word-ms>
+
+00:01:56.924 --> 00:01:59.945
+<X-word-ms ms=620,200,79,379,19,420,180,519 index=52 character_ranges=0-6,7-11,12-14,15-19,20-21,22-28,29-33,34-42>imagine that we have a prompt that multiple</X-word-ms>
+
+00:02:00.005 --> 00:02:02.106
+<X-word-ms ms=460,259,140,700,199 index=53 character_ranges=0-5,6-10,11-15,16-29,30-32>people have been collaborating on</X-word-ms>
+
+00:02:02.186 --> 00:02:03.186
+<X-word-ms ms=759,160 index=54 character_ranges=0-11,12-14>contributing to</X-word-ms>
+
+00:02:03.767 --> 00:02:05.187
+<X-word-ms ms=180,79,299,439 index=55 character_ranges=0-6,7-9,10-15,16-21>There's no clear owner</X-word-ms>
+
+00:02:05.447 --> 00:02:08.668
+<X-word-ms ms=99,519,19,119,60,281,539,280,500 index=56 character_ranges=0-1,2-8,9-10,11-14,15-17,18-27,28-33,34-38,39-45>It covers a lot of different areas like policy</X-word-ms>
+
+00:02:08.888 --> 00:02:10.949
+<X-word-ms ms=199,639,1040 index=57 character_ranges=0-3,4-9,10-19>like tone, processes</X-word-ms>
+
+00:02:11.369 --> 00:02:12.869
+<X-word-ms ms=99,60,140,140,819 index=58 character_ranges=0-2,3-5,6-10,11-15,16-23>and we have some patches</X-word-ms>
+
+00:02:13.530 --> 00:02:16.251
+<X-word-ms ms=219,159,40,520,360,99,159,680,100 index=59 character_ranges=0-2,3-7,8-10,11-19,20-26,27-31,32-37,38-46,47-49>for kind of previous models that we've migrated to</X-word-ms>
+
+00:02:16.511 --> 00:02:17.511
+<X-word-ms ms=140,280,479 index=60 character_ranges=0-2,3-8,9-17>all mixed together</X-word-ms>
+
+00:02:18.751 --> 00:02:20.332
+<X-word-ms ms=139,259,120,99,120,459 index=61 character_ranges=0-3,4-9,10-12,13-16,17-21,22-29>it's built up and it's complex</X-word-ms>
+
+00:02:21.432 --> 00:02:23.793
+<X-word-ms ms=120,120,139,640,140,20,140,340 index=62 character_ranges=0-2,3-7,8-13,14-23,24-26,27-28,29-32,33-38>And when we're migrating to a new model</X-word-ms>
+
+00:02:24.173 --> 00:02:25.613
+<X-word-ms ms=139,460,120,520 index=63 character_ranges=0-4,5-12,13-17,18-26>we're finding that suddenly</X-word-ms>
+
+00:02:26.053 --> 00:02:27.053
+<X-word-ms ms=20,140,80,598 index=64 character_ranges=0-0,1-4,5-7,8-11>a lot of our</X-word-ms>
+
+00:02:27.114 --> 00:02:29.294
+<X-word-ms ms=299,400,100,60,260,419,80,160 index=65 character_ranges=0-3,4-9,10-13,14-16,17-23,24-31,32-34,35-39>test cases are no longer working as well</X-word-ms>
+
+00:02:29.334 --> 00:02:30.335
+<X-word-ms ms=120,60,600 index=66 character_ranges=0-1,2-4,5-13>as we expected</X-word-ms>
+
+00:02:30.855 --> 00:02:32.895
+<X-word-ms ms=80,200,379,280,99,200 index=67 character_ranges=0-1,2-8,9-17,18-23,24-26,27-32>So what's actually going on here?</X-word-ms>
+
+00:02:33.015 --> 00:02:35.756
+<X-word-ms ms=180,80,180,60,239,500,120,479 index=68 character_ranges=0-4,5-7,8-13,14-16,17-22,23-32,33-37,38-46>Well, in order to start unpacking that question</X-word-ms>
+
+00:02:36.536 --> 00:02:37.537
+<X-word-ms ms=60,120,20,359,260 index=69 character_ranges=0-1,2-6,7-8,9-17,18-23>we need a starting point</X-word-ms>
+
+00:02:37.717 --> 00:02:40.698
+<X-word-ms ms=199,140,399,299,219,901 index=70 character_ranges=0-2,3-7,8-16,17-22,23-25,26-37>and that starting point is evaluations</X-word-ms>
+
+00:02:41.178 --> 00:02:44.479
+<X-word-ms ms=60,239,1040,120,599,161,360 index=71 character_ranges=0-1,2-6,7-18,19-21,22-29,30-34,35-40>We need evaluations to provide that rigor</X-word-ms>
+
+00:02:45.399 --> 00:02:46.539
+<X-word-ms ms=80,959 index=72 character_ranges=0-1,2-12>to understand</X-word-ms>
+
+00:02:46.879 --> 00:02:48.900
+<X-word-ms ms=260,19,501,60,80,319,60,300 index=73 character_ranges=0-6,7-8,9-15,16-18,19-22,23-29,30-32,33-41>whether a change to our prompt is actually</X-word-ms>
+
+00:02:48.960 --> 00:02:52.161
+<X-word-ms ms=759,120,79,800,79,120,640 index=74 character_ranges=0-10,11-13,14-16,17-28,29-31,32-35,36-47>correlating to an improvement in its performance</X-word-ms>
+
+00:02:53.221 --> 00:02:55.342
+<X-word-ms ms=219,60,219,401,620 index=75 character_ranges=0-2,3-5,6-10,11-20,21-27>And we have different models</X-word-ms>
+
+00:02:55.742 --> 00:02:58.943
+<X-word-ms ms=140,120,359,1080,120,301,700 index=76 character_ranges=0-4,5-9,10-19,20-32,33-36,37-46,47-56>which have different capabilities and different behaviors</X-word-ms>
+
+00:02:59.443 --> 00:03:02.624
+<X-word-ms ms=299,199,99,560,80,20,340,359 index=77 character_ranges=0-2,3-7,8-11,12-19,20-22,23-24,25-34,35-40>And when you migrate to a different model</X-word-ms>
+
+00:03:02.664 --> 00:03:03.684
+<X-word-ms ms=60,219,80,379 index=78 character_ranges=0-1,2-7,8-10,11-15>it could be that</X-word-ms>
+
+00:03:04.084 --> 00:03:05.765
+<X-word-ms ms=99,260,80,79,259,340,60,159 index=79 character_ranges=0-3,4-10,11-13,14-16,17-23,24-31,32-34,35-39>your system is no longer working as well</X-word-ms>
+
+00:03:05.825 --> 00:03:06.825
+<X-word-ms ms=100,180,639 index=80 character_ranges=0-2,3-6,7-14>for two reasons</X-word-ms>
+
+00:03:07.085 --> 00:03:11.246
+<X-word-ms ms=299,99,200,159,79,99,219,159,60,640 index=81 character_ranges=0-4,5-7,8-12,13-16,17-20,21-24,25-30,31-36,37-39,40-47>First of all, if, the new model might be capable</X-word-ms>
+
+00:03:11.786 --> 00:03:13.287
+<X-word-ms ms=159,141,579,439 index=82 character_ranges=0-2,3-7,8-16,17-28>but it's behaving differently</X-word-ms>
+
+00:03:13.467 --> 00:03:15.647
+<X-word-ms ms=99,380,80,159,319,79,599,99 index=83 character_ranges=0-2,3-12,13-15,16-19,20-24,25-28,29-38,39-41>and therefore we can tune our prompting to</X-word-ms>
+
+00:03:15.788 --> 00:03:16.788
+<X-word-ms ms=179,119,559 index=84 character_ranges=0-2,3-7,8-16>fix that behavior</X-word-ms>
+
+00:03:17.708 --> 00:03:20.029
+<X-word-ms ms=80,339,340,140,200,359,79,280 index=85 character_ranges=0-2,3-9,10-14,15-17,18-23,24-32,33-36,37-42>The second case is where actually the model</X-word-ms>
+
+00:03:20.069 --> 00:03:22.710
+<X-word-ms ms=140,120,480,100,340,99,620 index=86 character_ranges=0-3,4-9,10-18,19-21,22-27,28-30,31-38>that we're changing to isn't as capable</X-word-ms>
+
+00:03:22.870 --> 00:03:24.611
+<X-word-ms ms=139,100,360,60,439,79,139,39 index=87 character_ranges=0-2,3-5,6-12,13-15,16-25,26-28,29-34,35-37>and no amount of prompting is going to</X-word-ms>
+
+00:03:24.671 --> 00:03:25.671
+<X-word-ms ms=180,699 index=88 character_ranges=0-2,3-7>fix that</X-word-ms>
+
+00:03:25.832 --> 00:03:26.832
+<X-word-ms ms=1000 index=89 character_ranges=0-1>So</X-word-ms>
+
+00:03:26.272 --> 00:03:28.113
+<X-word-ms ms=80,159,60,200,80,280,340,99 index=90 character_ranges=0-1,2-6,7-9,10-14,15-17,18-22,23-28,29-31>we need to have an eval suite to</X-word-ms>
+
+00:03:28.553 --> 00:03:32.355
+<X-word-ms ms=280,280,20,280,99,659,199,560 index=91 character_ranges=0-2,3-5,6-7,8-11,12-14,15-22,23-27,28-38>act as a way of testing that regression</X-word-ms>
+
+00:03:32.735 --> 00:03:34.496
+<X-word-ms ms=59,79,60,99,399,80,460,221 index=92 character_ranges=0-1,2-6,7-9,10-13,14-19,20-23,24-33,34-38>so that we can apply our prompting best</X-word-ms>
+
+00:03:34.536 --> 00:03:36.136
+<X-word-ms ms=780,99,240 index=93 character_ranges=0-8,9-11,12-16>practices to that</X-word-ms>
+
+00:03:38.197 --> 00:03:39.197
+<X-word-ms ms=999 index=94 character_ranges=0-1>So</X-word-ms>
+
+00:03:38.537 --> 00:03:41.459
+<X-word-ms ms=120,79,620,159,139,120,39,79,379,139,381 index=95 character_ranges=0-1,2-5,6-13,14-18,19-24,25-30,31-33,34-36,37-44,45-47,48-53>in the example that we're going to be looking at today</X-word-ms>
+
+00:03:41.699 --> 00:03:42.699
+<X-word-ms ms=79,20,700 index=96 character_ranges=0-1,2-3,4-8>as I said</X-word-ms>
+
+00:03:42.359 --> 00:03:44.120
+<X-word-ms ms=120,140,39,60,19,661,500 index=97 character_ranges=0-3,4-9,10-12,13-15,16-17,18-30,31-38>it's going to be a miniaturized example</X-word-ms>
+
+00:03:44.160 --> 00:03:47.321
+<X-word-ms ms=140,179,379,280,640,120,180,340 index=98 character_ranges=0-4,5-9,10-14,15-19,20-25,26-28,29-32,33-37>We'll have five test cases in our eval</X-word-ms>
+
+00:03:48.522 --> 00:03:49.522
+<X-word-ms ms=60,880 index=99 character_ranges=0-1,2-9>In reality</X-word-ms>
+
+00:03:49.282 --> 00:03:52.423
+<X-word-ms ms=159,159,19,259,181,259,500,80,120,259,360 index=100 character_ranges=0-5,6-10,11-12,13-16,17-21,22-26,27-32,33-35,36-40,41-45,46-51>you'll have a lot more test cases in your eval suite</X-word-ms>
+
+00:03:52.563 --> 00:03:53.563
+<X-word-ms ms=1000 index=101 character_ranges=0-2>but</X-word-ms>
+
+00:03:53.204 --> 00:03:55.725
+<X-word-ms ms=79,199,199,179,79,99,120,1140 index=102 character_ranges=0-2,3-6,7-12,13-17,18-20,21-25,26-30,31-45>the key thing here is that it's representative</X-word-ms>
+
+00:03:55.785 --> 00:03:57.966
+<X-word-ms ms=80,379,239,520,99,80,139,40 index=103 character_ranges=0-1,2-7,8-11,12-17,18-22,23-25,26-30,31-33>of three key cases that we need to</X-word-ms>
+
+00:03:58.026 --> 00:03:59.026
+<X-word-ms ms=1000 index=104 character_ranges=0-4>cover</X-word-ms>
+
+00:03:59.166 --> 00:04:02.548
+<X-word-ms ms=159,200,140,500,520,299,19,461,420 index=105 character_ranges=0-4,5-10,11-14,15-20,21-28,29-35,36-37,38-45,46-50>Those three key cases include having a control case</X-word-ms>
+
+00:04:02.648 --> 00:04:05.349
+<X-word-ms ms=300,180,19,340,200,180,420,319 index=106 character_ranges=0-4,5-7,8-9,10-14,15-20,21-27,28-34,35-39>which is a case which should always pass</X-word-ms>
+
+00:04:05.429 --> 00:04:06.429
+<X-word-ms ms=120,460,360 index=107 character_ranges=0-3,4-13,14-18>It's something that</X-word-ms>
+
+00:04:06.510 --> 00:04:08.190
+<X-word-ms ms=60,239,99,279,339,219 index=108 character_ranges=0-1,2-6,7-10,11-16,17-24,25-29>we know the model handles well</X-word-ms>
+
+00:04:08.250 --> 00:04:09.250
+<X-word-ms ms=120,779 index=109 character_ranges=0-3,4-15>It's unambiguous</X-word-ms>
+
+00:04:10.231 --> 00:04:13.212
+<X-word-ms ms=80,481,340,180,560 index=110 character_ranges=0-2,3-9,10-12,13-17,18-23>The second is Edge cases</X-word-ms>
+
+00:04:13.453 --> 00:04:17.334
+<X-word-ms ms=219,219,99,419,199,219,319,80,380,279,459 index=111 character_ranges=0-2,3-8,9-12,13-18,19-24,25-30,31-35,36-39,40-45,46-50,51-57>and these are cases where we've seen the model fail before</X-word-ms>
+
+00:04:17.734 --> 00:04:20.475
+<X-word-ms ms=100,139,560,819,280,79,360 index=112 character_ranges=0-2,3-5,6-15,16-28,29-33,34-37,38-44>and by including instructions into the prompt</X-word-ms>
+
+00:04:20.796 --> 00:04:23.437
+<X-word-ms ms=139,379,180,139,240,539,341,240 index=113 character_ranges=0-4,5-11,12-16,17-21,22-26,27-35,36-43,44-48>we're making sure that same behavior doesn't slip</X-word-ms>
+
+00:04:23.517 --> 00:04:24.937
+<X-word-ms ms=280,280,60,100,400 index=114 character_ranges=0-6,7-12,13-15,16-19,20-26>through again in the future</X-word-ms>
+
+00:04:26.098 --> 00:04:27.558
+<X-word-ms ms=99,419,100,639 index=115 character_ranges=0-2,3-11,12-15,16-26>And finally, and critically</X-word-ms>
+
+00:04:28.019 --> 00:04:29.479
+<X-word-ms ms=60,139,60,180,220,100,99,279 index=116 character_ranges=0-1,2-6,7-9,10-14,15-19,20-24,25-28,29-34>we need to make sure that the model</X-word-ms>
+
+00:04:29.519 --> 00:04:34.361
+<X-word-ms ms=139,19,160,1021,399,79,501,79,100,819 index=117 character_ranges=0-2,3-4,5-9,10-23,24-26,27-30,31-37,38-40,41-44,45-57>has a good understanding of the extent of its capabilities</X-word-ms>
+
+00:04:34.481 --> 00:04:36.902
+<X-word-ms ms=240,80,199,100,339,159,100,19,360 index=118 character_ranges=0-4,5-7,8-14,15-17,18-25,26-29,30-32,33-34,35-40>where it should be handing off to a human</X-word-ms>
+
+00:04:37.282 --> 00:04:39.143
+<X-word-ms ms=80,219,319,240,60,139,60,299 index=119 character_ranges=0-1,2-7,8-16,17-22,23-25,26-32,33-35,36-41>or where actually maybe it should be point</X-word-ms>
+
+00:04:39.223 --> 00:04:42.705
+<X-word-ms ms=279,760,100,439,20,520 index=120 character_ranges=0-4,5-13,14-16,17-23,24-25,26-33>blank refusing to answer a request</X-word-ms>
+
+00:04:43.825 --> 00:04:44.825
+<X-word-ms ms=1000 index=121 character_ranges=0-1>So</X-word-ms>
+
+00:04:44.625 --> 00:04:47.126
+<X-word-ms ms=79,79,461,120,140,120,39,60,339,139,379 index=122 character_ranges=0-1,2-5,6-13,14-18,19-24,25-30,31-33,34-36,37-44,45-47,48-53>in the example that we're going to be looking at today</X-word-ms>
+
+00:04:48.007 --> 00:04:49.147
+<X-word-ms ms=139,39,459,19 index=123 character_ranges=0-4,5-7,8-13,14-15>we'll be using a</X-word-ms>
+
+00:04:50.188 --> 00:04:51.188
+<X-word-ms ms=1000 index=124 character_ranges=0-5>prompt</X-word-ms>
+
+00:04:51.068 --> 00:04:52.068
+<X-word-ms ms=1000 index=125 character_ranges=0-2>for</X-word-ms>
+
+00:04:51.528 --> 00:04:55.610
+<X-word-ms ms=19,500,360,160,120,20,399,379,259,440,439 index=126 character_ranges=0-0,1-9,10-17,18-21,22-25,26-27,28-33,34-41,42-48,49-57,58-64>a customer support bot for a telco company called Meridian Mobile</X-word-ms>
+
+00:04:56.190 --> 00:04:58.351
+<X-word-ms ms=100,180,80,60,380,300,500,180 index=127 character_ranges=0-2,3-8,9-12,13-16,17-21,22-26,27-32,33-37>and these are the five test cases that</X-word-ms>
+
+00:04:58.471 --> 00:05:00.492
+<X-word-ms ms=79,120,319,120,80,299,120,259 index=128 character_ranges=0-1,2-5,6-11,12-14,15-17,18-25,26-28,29-34>we are going to be looking at today</X-word-ms>
+
+00:05:01.052 --> 00:05:03.853
+<X-word-ms ms=60,219,19,320,420,360,279,220 index=129 character_ranges=0-1,2-6,7-8,9-15,16-23,24-28,29-36,37-39>We have a simple control case looking at</X-word-ms>
+
+00:05:05.534 --> 00:05:06.534
+<X-word-ms ms=60,939 index=130 character_ranges=0-2,3-7>you know</X-word-ms>
+
+00:05:05.794 --> 00:05:07.575
+<X-word-ms ms=200,79,280,239,60,81,300,219 index=131 character_ranges=0-5,6-9,10-14,15-20,21-23,24-27,28-33,34-38>what's the data limit in the basic plan</X-word-ms>
+
+00:05:08.555 --> 00:05:11.816
+<X-word-ms ms=159,199,381,359,160,560 index=132 character_ranges=0-4,5-9,10-17,18-20,21-25,26-31>we're also looking at Edge cases</X-word-ms>
+
+00:05:11.916 --> 00:05:14.517
+<X-word-ms ms=141,60,120,579,120,99,839 index=133 character_ranges=0-3,4-6,7-10,11-18,19-21,22-24,25-37>such as its ability to do calculations</X-word-ms>
+
+00:05:14.577 --> 00:05:17.558
+<X-word-ms ms=240,140,879,860,300 index=134 character_ranges=0-3,4-6,7-18,19-28,29-34>such as calculating proration bills</X-word-ms>
+
+00:05:17.618 --> 00:05:19.659
+<X-word-ms ms=60,19,240,100,160,359,220,79,279 index=135 character_ranges=0-1,2-3,4-10,11-13,14-18,19-26,27-34,35-38,39-44>If I switch my bill halfway through the month</X-word-ms>
+
+00:05:20.399 --> 00:05:22.460
+<X-word-ms ms=100,59,19,200,80,279,319,180,79,199 index=136 character_ranges=0-1,2-4,5-6,7-13,14-16,17-21,22-29,30-37,38-41,42-47>or if I switch my plan halfway through the month</X-word-ms>
+
+00:05:22.580 --> 00:05:24.061
+<X-word-ms ms=120,139,120,180,161,279 index=137 character_ranges=0-3,4-8,9-11,12-16,17-21,22-27>what will my bill look like?</X-word-ms>
+
+00:05:24.841 --> 00:05:26.001
+<X-word-ms ms=60,99,39,339,120,159 index=138 character_ranges=0-1,2-6,7-9,10-15,16-20,21-25>We want to check that it's</X-word-ms>
+
+00:05:26.261 --> 00:05:29.643
+<X-word-ms ms=620,620,279,620,139,100,341,119 index=139 character_ranges=0-9,10-20,21-24,25-34,35-40,41-44,45-52,53-55>accurately addressing key questions which are covered by</X-word-ms>
+
+00:05:29.683 --> 00:05:30.683
+<X-word-ms ms=79,860 index=140 character_ranges=0-2,3-9>our policy</X-word-ms>
+
+00:05:31.743 --> 00:05:33.684
+<X-word-ms ms=60,120,60,159,180,99,120,780 index=141 character_ranges=0-1,2-6,7-9,10-14,15-19,20-24,25-29,30-40>We need to make sure that it's escalating</X-word-ms>
+
+00:05:33.884 --> 00:05:37.825
+<X-word-ms ms=79,20,439,381,259,199,20,360,259 index=142 character_ranges=0-1,2-3,4-9,10-18,19-24,25-27,28-29,30-37,38-43>to a human whenever there is a billing error</X-word-ms>
+
+00:05:38.886 --> 00:05:39.886
+<X-word-ms ms=99,840 index=143 character_ranges=0-2,3-10>And finally</X-word-ms>
+
+00:05:39.406 --> 00:05:41.147
+<X-word-ms ms=40,100,40,220,260,199,79,260 index=144 character_ranges=0-1,2-6,7-9,10-14,15-19,20-24,25-28,29-34>we want to make sure that our model</X-word-ms>
+
+00:05:41.267 --> 00:05:44.468
+<X-word-ms ms=259,719,139,639,120,60,140,339,80 index=145 character_ranges=0-4,5-16,17-20,21-32,33-37,38-40,41-44,45-51,52-54>isn't withholding any information that it has access to</X-word-ms>
+
+00:05:44.568 --> 00:05:46.108
+<X-word-ms ms=180,79,180,60,300,259,100 index=146 character_ranges=0-4,5-7,8-14,15-17,18-25,26-30,31-33>which it should be handing over to</X-word-ms>
+
+00:05:46.408 --> 00:05:47.408
+<X-word-ms ms=79,879 index=147 character_ranges=0-2,3-11>the customer</X-word-ms>
+
+00:05:48.949 --> 00:05:50.130
+<X-word-ms ms=60,120,120,120,40,100,60,139 index=148 character_ranges=0-1,2-6,7-12,13-18,19-21,22-24,25-27,28-32>So what we're going to do in this</X-word-ms>
+
+00:05:50.210 --> 00:05:52.330
+<X-word-ms ms=580,180,120,280,140,459 index=149 character_ranges=0-6,7-9,10-15,16-20,21-24,25-31>process is we'll take our prompt</X-word-ms>
+
+00:05:53.431 --> 00:05:55.311
+<X-word-ms ms=140,139,160,99,160,79,620 index=150 character_ranges=0-2,3-8,9-12,13-15,16-18,19-22,23-25>and we'll run it on our v0</X-word-ms>
+
+00:05:57.152 --> 00:05:58.152
+<X-word-ms ms=120,100,80,439 index=151 character_ranges=0-2,3-5,6-9,10-14>Of, of the eval</X-word-ms>
+
+00:05:58.592 --> 00:06:00.653
+<X-word-ms ms=240,139,160,120,79,441,279,200 index=152 character_ranges=0-2,3-8,9-12,13-17,18-21,22-29,30-35,36-39>and we'll see what our failure modes are</X-word-ms>
+
+00:06:00.673 --> 00:06:03.493
+<X-word-ms ms=100,920,420,180,340,240,120,79 index=153 character_ranges=0-2,3-17,18-24,25-30,31-38,39-44,45-48,49-51>and systematically target those failure modes one at</X-word-ms>
+
+00:06:03.513 --> 00:06:05.193
+<X-word-ms ms=20,339,60,160,60,79,139,399 index=154 character_ranges=0-0,1-5,6-8,9-12,13-15,16-18,19-22,23-30>a time to see if we can resolve</X-word-ms>
+
+00:06:05.213 --> 00:06:06.714
+<X-word-ms ms=200,319,240,120,459 index=155 character_ranges=0-4,5-12,13-18,19-21,22-31>those failure modes by prompting</X-word-ms>
+
+00:06:07.154 --> 00:06:08.154
+<X-word-ms ms=139,220,80,360 index=156 character_ranges=0-2,3-8,9-12,13-16>And along the way</X-word-ms>
+
+00:06:08.054 --> 00:06:10.714
+<X-word-ms ms=120,159,19,180,120,179,240,60,139,40,959 index=157 character_ranges=0-4,5-10,11-12,13-19,20-23,24-28,29-34,35-38,39-43,44-46,47-60>we'll learn a little bit more about the kind of anti-patterns</X-word-ms>
+
+00:06:11.535 --> 00:06:12.755
+<X-word-ms ms=99,439,100,360 index=158 character_ranges=0-2,3-8,9-11,12-17>and traps to avoid</X-word-ms>
+
+00:06:14.335 --> 00:06:16.515
+<X-word-ms ms=80,139,100,979,79,279,99 index=159 character_ranges=0-2,3-7,8-10,11-25,26-28,29-32,33-35>And this is representative of how we</X-word-ms>
+
+00:06:16.856 --> 00:06:19.956
+<X-word-ms ms=199,340,160,159,419,500,79,580 index=160 character_ranges=0-4,5-10,11-16,17-21,22-31,32-42,43-45,46-54>would apply these best prompting techniques in practice</X-word-ms>
+
+00:06:20.116 --> 00:06:21.116
+<X-word-ms ms=999 index=161 character_ranges=0-5>right?</X-word-ms>
+
+00:06:20.676 --> 00:06:23.317
+<X-word-ms ms=60,139,359,600,19,401,139,300 index=162 character_ranges=0-1,2-5,6-12,13-20,21-22,23-29,30-34,35-42>We are rarely writing a prompt from scratch</X-word-ms>
+
+00:06:23.357 --> 00:06:26.217
+<X-word-ms ms=119,280,720,80,520,359 index=163 character_ranges=0-4,5-10,11-20,21-23,24-32,33-39>We're often debugging an existing prompt</X-word-ms>
+
+00:06:27.997 --> 00:06:30.558
+<X-word-ms ms=100,219,459,459,79,260,680 index=164 character_ranges=0-2,3-7,8-16,17-23,24-26,27-32,33-42>And best practice before we start targeting</X-word-ms>
+
+00:06:30.858 --> 00:06:32.478
+<X-word-ms ms=219,379,220,699 index=165 character_ranges=0-4,5-12,13-18,19-31>those failure modes specifically</X-word-ms>
+
+00:06:32.698 --> 00:06:36.799
+<X-word-ms ms=120,60,200,60,420,79,519,500,420,180,639 index=166 character_ranges=0-1,2-4,5-9,10-12,13-18,19-22,23-30,31-40,41-44,45-49,50-59>is to kind of apply our general prompting 101 best practices</X-word-ms>
+
+00:06:36.879 --> 00:06:39.019
+<X-word-ms ms=479,379,579,120 index=167 character_ranges=0-7,8-15,16-23,24-26>applying general hygiene to</X-word-ms>
+
+00:06:39.500 --> 00:06:41.500
+<X-word-ms ms=259,160,319,60,80,60,279,160 index=168 character_ranges=0-4,5-7,8-14,15-17,18-20,21-24,25-29,30-33>clean up before we do the eval run</X-word-ms>
+
+00:06:42.780 --> 00:06:43.780
+<X-word-ms ms=1000 index=169 character_ranges=0-1>So</X-word-ms>
+
+00:06:43.120 --> 00:06:44.141
+<X-word-ms ms=159,161,20,219,260 index=170 character_ranges=0-4,5-9,10-11,12-18,19-23>let's have a little look</X-word-ms>
+
+00:06:44.361 --> 00:06:46.182
+<X-word-ms ms=139,79,639,180,140,160,39,60 index=171 character_ranges=0-1,2-5,6-13,14-18,19-24,25-30,31-33,34-36>at the example that we're going to be</X-word-ms>
+
+00:06:46.342 --> 00:06:47.342
+<X-word-ms ms=1000 index=172 character_ranges=0-4>using</X-word-ms>
+
+00:06:47.162 --> 00:06:48.403
+<X-word-ms ms=60,120,120,280,99,241 index=173 character_ranges=0-1,2-6,7-12,13-20,21-23,24-28>So what we're looking at here</X-word-ms>
+
+00:06:48.463 --> 00:06:50.323
+<X-word-ms ms=259,79,120,319,80,119,60,60,419 index=174 character_ranges=0-4,5-7,8-12,13-19,20-22,23-27,28-30,31-34,35-41>first of all, before we look at the prompt</X-word-ms>
+
+00:06:50.443 --> 00:06:52.764
+<X-word-ms ms=140,180,160,740,200,180,120,120 index=175 character_ranges=0-1,2-6,7-11,12-22,23-26,27-30,31-35,36-40>is just this vibe-coded web app that I've</X-word-ms>
+
+00:06:52.824 --> 00:06:54.765
+<X-word-ms ms=240,100,79,659,259,79,99,60 index=176 character_ranges=0-3,4-7,8-11,12-24,25-30,31-33,34-38,39-41>made for the presentation today so that we</X-word-ms>
+
+00:06:54.845 --> 00:06:56.606
+<X-word-ms ms=139,180,120,200,139,459,59,79 index=177 character_ranges=0-2,3-7,8-10,11-14,15-20,21-30,31-33,34-37>can look at how we're iterating on the</X-word-ms>
+
+00:06:56.646 --> 00:06:57.646
+<X-word-ms ms=259,680 index=178 character_ranges=0-5,6-14>prompt together</X-word-ms>
+
+00:06:58.687 --> 00:06:59.727
+<X-word-ms ms=79,140,319,319 index=179 character_ranges=0-1,2-6,7-11,12-16>in this page here</X-word-ms>
+
+00:07:00.348 --> 00:07:01.348
+<X-word-ms ms=19,920 index=180 character_ranges=0-0,1-4>I can</X-word-ms>
+
+00:07:01.248 --> 00:07:02.248
+<X-word-ms ms=400,480 index=181 character_ranges=0-5,6-9>easily run</X-word-ms>
+
+00:07:02.288 --> 00:07:04.249
+<X-word-ms ms=139,540,79,160,420 index=182 character_ranges=0-1,2-7,8-10,11-14,15-19>my evals on all five</X-word-ms>
+
+00:07:04.549 --> 00:07:07.230
+<X-word-ms ms=260,641,120,399,60,439,100,20 index=183 character_ranges=0-3,4-9,10-13,14-21,22-25,26-33,34-36,37-38>test cases and inspect the results in a</X-word-ms>
+
+00:07:07.270 --> 00:07:08.351
+<X-word-ms ms=180,139,140,420 index=184 character_ranges=0-5,6-9,10-14,15-21>little bit more detail</X-word-ms>
+
+00:07:09.491 --> 00:07:11.612
+<X-word-ms ms=80,240,39,119,19,139,79,60,340 index=185 character_ranges=0-1,2-8,9-11,12-16,17-18,19-23,24-26,27-30,31-37>So before we have a look at the prompt</X-word-ms>
+
+00:07:11.752 --> 00:07:13.233
+<X-word-ms ms=60,139,139,40,180,79,399,60 index=186 character_ranges=0-2,3-7,8-13,14-16,17-20,21-24,25-30,31-33>I'm just going to run the evals in</X-word-ms>
+
+00:07:13.253 --> 00:07:14.253
+<X-word-ms ms=80,899 index=187 character_ranges=0-2,3-13>the background</X-word-ms>
+
+00:07:16.434 --> 00:07:17.755
+<X-word-ms ms=139,79,19,240,240 index=188 character_ranges=0-3,4-6,7-8,9-15,16-20>This is a pretty good</X-word-ms>
+
+00:07:18.195 --> 00:07:19.976
+<X-word-ms ms=360,379,79,20,480 index=189 character_ranges=0-4,5-9,10-12,13-14,15-21>first pass at a prompt</X-word-ms>
+
+00:07:20.596 --> 00:07:21.596
+<X-word-ms ms=199,79,160,80,220 index=190 character_ranges=0-3,4-6,7-11,12-14,15-19>When we look at this</X-word-ms>
+
+00:07:21.716 --> 00:07:24.898
+<X-word-ms ms=240,779,79,259,399,80,79,340 index=191 character_ranges=0-4,5-12,13-16,17-22,23-27,28-30,31-34,35-38>we've defined the bot's role at the top</X-word-ms>
+
+00:07:26.458 --> 00:07:27.599
+<X-word-ms ms=119,40,339,420 index=192 character_ranges=0-3,4-6,7-13,14-18>When we scroll down</X-word-ms>
+
+00:07:28.299 --> 00:07:29.580
+<X-word-ms ms=140,199,80,159,399 index=193 character_ranges=0-4,5-10,11-13,14-18,19-23>we've given it some data</X-word-ms>
+
+00:07:30.680 --> 00:07:34.101
+<X-word-ms ms=180,240,99,139,821,80,160,120,399,399 index=194 character_ranges=0-4,5-10,11-13,14-18,19-30,31-33,34-37,38-40,41-47,48-52>We've given it some information on how to reason over</X-word-ms>
+
+00:07:35.482 --> 00:07:37.242
+<X-word-ms ms=79,340,120,80,159,39,359,80 index=195 character_ranges=0-2,3-10,11-15,16-18,19-25,26-28,29-35,36-38>the answers that it should be giving to</X-word-ms>
+
+00:07:37.302 --> 00:07:38.302
+<X-word-ms ms=60,900 index=196 character_ranges=0-2,3-11>the customer</X-word-ms>
+
+00:07:38.363 --> 00:07:42.504
+<X-word-ms ms=100,199,140,500,859,240,79,460,80,200,400 index=197 character_ranges=0-3,4-10,11-15,16-24,25-37,38-44,45-48,49-53,54-56,57-63,64-67>It's giving some critical instructions around the tone it should use</X-word-ms>
+
+00:07:43.204 --> 00:07:44.684
+<X-word-ms ms=120,80,60,1060 index=198 character_ranges=0-2,3-5,6-8,9-21>how to do calculations</X-word-ms>
+
+00:07:44.865 --> 00:07:46.305
+<X-word-ms ms=99,379,79,120,379 index=199 character_ranges=0-1,2-9,10-13,14-18,19-26>et cetera. And then finally</X-word-ms>
+
+00:07:46.345 --> 00:07:48.646
+<X-word-ms ms=139,360,120,79,399,321,560 index=200 character_ranges=0-4,5-12,13-15,16-19,20-28,29-36,37-44>we're passing in our customer account context</X-word-ms>
+
+00:07:49.086 --> 00:07:50.626
+<X-word-ms ms=199,180,259,459 index=201 character_ranges=0-2,3-6,7-11,12-19>and our user message</X-word-ms>
+
+00:07:51.587 --> 00:07:54.928
+<X-word-ms ms=40,180,139,20,180,199,279,240,261,279 index=202 character_ranges=0-1,2-7,8-12,13-14,15-19,20-22,23-26,27-30,31-36,37-41>So let's have a look at how our first pass</X-word-ms>
+
+00:07:55.388 --> 00:07:56.388
+<X-word-ms ms=60,339,460 index=203 character_ranges=0-2,3-8,9-12>the evals did</X-word-ms>
+
+00:07:56.488 --> 00:07:57.488
+<X-word-ms ms=60,60,139,580 index=204 character_ranges=0-1,2-4,5-8,9-12>So we can see</X-word-ms>
+
+00:07:57.188 --> 00:07:59.649
+<X-word-ms ms=160,79,581,100,459,459 index=205 character_ranges=0-1,2-4,5-12,13-16,17-24,25-29>as we expect, our control case</X-word-ms>
+
+00:08:00.069 --> 00:08:02.150
+<X-word-ms ms=99,60,79,240,521,139,299 index=206 character_ranges=0-2,3-5,6-9,10-14,15-20,21-25,26-32>all of our test cases have passed</X-word-ms>
+
+00:08:02.150 --> 00:08:04.791
+<X-word-ms ms=140,80,100,60,639,139,139,841 index=207 character_ranges=0-3,4-6,7-11,12-14,15-21,22-25,26-30,31-42>This is what we expect for this unambiguous</X-word-ms>
+
+00:08:04.851 --> 00:08:05.851
+<X-word-ms ms=279,319,279 index=208 character_ranges=0-3,4-9,10-13>test case. But</X-word-ms>
+
+00:08:06.231 --> 00:08:10.392
+<X-word-ms ms=120,579,441,500,199,199,259,560 index=209 character_ranges=0-3,4-14,15-21,22-28,29-31,32-37,38-43,44-49>it's performing pretty poorly in these other areas</X-word-ms>
+
+00:08:11.133 --> 00:08:14.954
+<X-word-ms ms=180,399,79,280,180,79,219,580,399,240,160 index=210 character_ranges=0-3,4-10,11-13,14-18,19-21,22-24,25-30,31-39,40-47,48-53,54-58>Now, before we zoom in on those specific failure modes here</X-word-ms>
+
+00:08:15.034 --> 00:08:18.515
+<X-word-ms ms=180,79,179,540,581,219,159,360 index=211 character_ranges=0-4,5-7,8-12,13-20,21-28,29-31,32-35,36-42>let's do some general cleanup of our prompt</X-word-ms>
+
+00:08:24.717 --> 00:08:25.717
+<X-word-ms ms=60,79,60,560 index=212 character_ranges=0-1,2-4,5-7,8-17>So as we mentioned</X-word-ms>
+
+00:08:25.638 --> 00:08:27.498
+<X-word-ms ms=100,60,240,379,160,319 index=213 character_ranges=0-3,4-6,7-11,12-19,20-24,25-31>when we look through this prompt</X-word-ms>
+
+00:08:27.518 --> 00:08:29.899
+<X-word-ms ms=140,19,319,519,199,319 index=214 character_ranges=0-6,7-8,9-15,16-24,25-29,30-37>there's a couple oddities here already</X-word-ms>
+
+00:08:30.100 --> 00:08:31.520
+<X-word-ms ms=99,139,799 index=215 character_ranges=0-1,2-5,6-13>So for example</X-word-ms>
+
+00:08:32.040 --> 00:08:34.621
+<X-word-ms ms=300,121,39,120,460,79,220,139,199 index=216 character_ranges=0-4,5-8,9-11,12-17,18-25,26-29,30-33,34-38,39-43>first one is we're telling the bot that it's</X-word-ms>
+
+00:08:35.462 --> 00:08:37.302
+<X-word-ms ms=19,360,159,259,240,279 index=217 character_ranges=0-0,1-7,8-13,14-18,19-24,25-29>a human, which just isn't true</X-word-ms>
+
+00:08:37.503 --> 00:08:39.183
+<X-word-ms ms=259,60,120,159,80,60,300,220 index=218 character_ranges=0-5,6-8,9-12,13-16,17-19,20-22,23-29,30-34>right? We can see as we scroll down</X-word-ms>
+
+00:08:39.203 --> 00:08:41.304
+<X-word-ms ms=180,319,159,620,180,120,100,139 index=219 character_ranges=0-6,7-14,15-19,20-31,32-36,37-41,42-45,46-50>there's clearly some information here that has been</X-word-ms>
+
+00:08:41.344 --> 00:08:43.385
+<X-word-ms ms=299,561,240,19,539 index=220 character_ranges=0-5,6-14,15-19,20-21,22-29>copied directly from a website</X-word-ms>
+
+00:08:43.445 --> 00:08:44.445
+<X-word-ms ms=999 index=221 character_ranges=0-1>So</X-word-ms>
+
+00:08:44.025 --> 00:08:47.006
+<X-word-ms ms=80,159,441,260,79,19,460,60,19,280,419 index=222 character_ranges=0-2,3-6,7-15,16-20,21-23,24-25,26-35,36-38,39-40,41-45,46-51>the key giveaway here is a reference to a hero image</X-word-ms>
+
+00:08:47.447 --> 00:08:49.508
+<X-word-ms ms=179,140,159,139,580,59,480 index=223 character_ranges=0-2,3-10,11-15,16-20,21-31,32-34,35-42>and there's even some references to cookies</X-word-ms>
+
+00:08:50.408 --> 00:08:51.408
+<X-word-ms ms=100,59,759 index=224 character_ranges=0-1,2-5,6-12>at the bottom</X-word-ms>
+
+00:08:52.389 --> 00:08:53.549
+<X-word-ms ms=39,39,120,60,420,19,120,79 index=225 character_ranges=0-1,2-4,5-9,10-12,13-19,20-21,22-25,26-28>So we need to remove a bit of</X-word-ms>
+
+00:08:53.609 --> 00:08:54.810
+<X-word-ms ms=480,660 index=226 character_ranges=0-8,9-20>redundant information</X-word-ms>
+
+00:08:57.211 --> 00:08:58.691
+<X-word-ms ms=100,59,120,60,80,600,220 index=227 character_ranges=0-3,4-6,7-11,12-14,15-18,19-31,32-36>When we look at the instructions here</X-word-ms>
+
+00:08:58.731 --> 00:09:01.693
+<X-word-ms ms=159,120,479,360,219,180,740 index=228 character_ranges=0-6,7-10,11-18,19-23,24-27,28-31,32-41>they're all grouped into one big paragraph</X-word-ms>
+
+00:09:01.773 --> 00:09:03.313
+<X-word-ms ms=79,139,120,160,519,279 index=229 character_ranges=0-1,2-7,8-11,12-16,17-26,27-31>So we've got some reasoning here</X-word-ms>
+
+00:09:03.393 --> 00:09:05.234
+<X-word-ms ms=139,139,540,200,60,519 index=230 character_ranges=0-4,5-8,9-21,22-27,28-31,32-36>we've got instructions about the role</X-word-ms>
+
+00:09:06.775 --> 00:09:08.475
+<X-word-ms ms=139,460,679,80,180 index=231 character_ranges=0-3,4-12,13-25,26-28,29-33>some critical instructions as well</X-word-ms>
+
+00:09:08.555 --> 00:09:11.056
+<X-word-ms ms=421,19,200,199,100,879 index=232 character_ranges=0-6,7-8,9-13,14-17,18-20,21-30>without a real way of unpacking</X-word-ms>
+
+00:09:11.877 --> 00:09:14.998
+<X-word-ms ms=540,160,760,139,399,100,340 index=233 character_ranges=0-5,6-10,11-22,23-27,28-33,34-36,37-43>policy from guidelines, from tone, et cetera</X-word-ms>
+
+00:09:15.878 --> 00:09:16.878
+<X-word-ms ms=999 index=234 character_ranges=0-1>So</X-word-ms>
+
+00:09:19.020 --> 00:09:20.020
+<X-word-ms ms=100,40,679 index=235 character_ranges=0-2,3-5,6-10>let me just</X-word-ms>
+
+00:09:22.920 --> 00:09:25.281
+<X-word-ms ms=521,120,399,59,120,39,240,79,139,279 index=236 character_ranges=0-8,9-13,14-21,22-24,25-29,30-32,33-37,38-40,41-45,46-52>Preempted some changes we want to make to this prompt</X-word-ms>
+
+00:09:25.361 --> 00:09:26.901
+<X-word-ms ms=100,120,60,159,19,220,179,120 index=237 character_ranges=0-2,3-7,8-10,11-15,16-17,18-22,23-27,28-30>and this is just a diff view of</X-word-ms>
+
+00:09:26.981 --> 00:09:27.981
+<X-word-ms ms=159,59,200,480 index=238 character_ranges=0-3,4-6,7-12,13-20>some of those changes</X-word-ms>
+
+00:09:28.541 --> 00:09:29.801
+<X-word-ms ms=59,120,160,319,200 index=239 character_ranges=0-1,2-6,7-12,13-17,18-20>So what we've done is</X-word-ms>
+
+00:09:29.961 --> 00:09:31.542
+<X-word-ms ms=259,80,100,240,159,519 index=240 character_ranges=0-4,5-7,8-12,13-18,19-23,24-34>first of all, added some structures</X-word-ms>
+
+00:09:31.602 --> 00:09:33.142
+<X-word-ms ms=60,100,120,179,99,159,320 index=241 character_ranges=0-1,2-5,6-9,10-13,14-18,19-24,25-30>So you can see that we've added</X-word-ms>
+
+00:09:33.382 --> 00:09:35.722
+<X-word-ms ms=379,340,240,79,519,80,360 index=242 character_ranges=0-2,3-7,8-12,13-15,16-22,23-26,27-31>XML tags here to define the role</X-word-ms>
+
+00:09:36.482 --> 00:09:38.583
+<X-word-ms ms=80,460,379,940 index=243 character_ranges=0-1,2-10,11-18,19-29>to separate general guidelines</X-word-ms>
+
+00:09:39.783 --> 00:09:43.443
+<X-word-ms ms=59,419,559,60,399,240,59,539 index=244 character_ranges=0-1,2-10,11-18,19-21,22-30,31-35,36-38,39-44>to separate policy, to separate tone of voice</X-word-ms>
+
+00:09:45.784 --> 00:09:46.784
+<X-word-ms ms=100,860 index=245 character_ranges=0-1,2-8>et cetera</X-word-ms>
+
+00:09:49.924 --> 00:09:51.704
+<X-word-ms ms=80,80,80,219,200,300,259 index=246 character_ranges=0-1,2-4,5-7,8-11,12-16,17-21,22-26>So if we run that eval then</X-word-ms>
+
+00:09:52.945 --> 00:09:54.625
+<X-word-ms ms=159,160,139,480,419 index=247 character_ranges=0-1,2-6,7-10,11-18,19-25>on this new updated prompt</X-word-ms>
+
+00:09:55.045 --> 00:09:57.665
+<X-word-ms ms=60,159,559,240,59,959 index=248 character_ranges=0-1,2-8,9-18,19-22,23-25,26-37>we should hopefully see an improvement</X-word-ms>
+
+00:09:57.865 --> 00:09:59.966
+<X-word-ms ms=159,80,559,139,180 index=249 character_ranges=0-1,2-5,6-12,13-15,16-18>in the output as is</X-word-ms>
+
+00:10:08.827 --> 00:10:11.507
+<X-word-ms ms=80,59,100,100,139,100,399,99,79,339 index=250 character_ranges=0-1,2-4,5-8,9-12,13-17,18-20,21-29,30-32,33-36,37-43>So we can see just by clearing up the prompt</X-word-ms>
+
+00:10:11.587 --> 00:10:12.587
+<X-word-ms ms=240,640 index=251 character_ranges=0-4,5-12>we've already</X-word-ms>
+
+00:10:12.867 --> 00:10:16.808
+<X-word-ms ms=720,80,301,740,139,139,779,539 index=252 character_ranges=0-7,8-11,12-19,20-31,32-34,35-39,40-47,48-56>improved the model's performance on this prepaid scenario</X-word-ms>
+
+00:10:17.988 --> 00:10:21.249
+<X-word-ms ms=219,60,460,500,220,79,179,279,459,360 index=253 character_ranges=0-6,7-9,10-21,22-32,33-38,39-41,42-46,47-52,53-60,61-65>There's an interesting regression there in that fifth hotspot case</X-word-ms>
+
+00:10:21.409 --> 00:10:22.930
+<X-word-ms ms=180,19,120,99,39,259,159,219 index=254 character_ranges=0-2,3-4,5-10,11-15,16-18,19-24,25-28,29-33>and I don't want to worry too much</X-word-ms>
+
+00:10:22.990 --> 00:10:23.990
+<X-word-ms ms=259,159,480 index=255 character_ranges=0-4,5-9,10-13>about that now</X-word-ms>
+
+00:10:24.150 --> 00:10:25.971
+<X-word-ms ms=180,139,39,59,179,559,240,80 index=256 character_ranges=0-6,7-12,13-15,16-18,19-23,24-31,32-37,38-40>There's going to be some natural level of</X-word-ms>
+
+00:10:26.071 --> 00:10:29.812
+<X-word-ms ms=860,200,80,320,380,160,80,419 index=257 character_ranges=0-7,8-10,11-14,15-24,25-29,30-32,33-36,37-41>variance in the different runs of the eval</X-word-ms>
+
+00:10:30.252 --> 00:10:32.413
+<X-word-ms ms=180,120,240,179,60,120,299,701 index=258 character_ranges=0-2,3-8,9-13,14-18,19-21,22-26,27-31,32-44>and we'll come back to that case specifically</X-word-ms>
+
+00:10:32.493 --> 00:10:33.873
+<X-word-ms ms=79,139,60,60,139,220,80,259 index=259 character_ranges=0-1,2-5,6-8,9-11,12-15,16-20,21-24,25-31>to see if we can make the prompt</X-word-ms>
+
+00:10:33.893 --> 00:10:35.774
+<X-word-ms ms=699,259,79,159,280 index=260 character_ranges=0-11,12-18,19-21,22-26,27-31>consistently better in that area</X-word-ms>
+
+00:10:36.334 --> 00:10:39.075
+<X-word-ms ms=80,179,159,79,300,179,201,200 index=261 character_ranges=0-1,2-6,7-10,11-13,14-19,20-24,25-29,30-35>So what did we learn from this then?</X-word-ms>
+
+00:10:40.075 --> 00:10:43.716
+<X-word-ms ms=259,360,120,79,439,139,19,199,519 index=262 character_ranges=0-5,6-14,15-17,18-21,22-28,29-33,34-35,36-42,43-52>simply clearing up the prompt with a better structure</X-word-ms>
+
+00:10:43.736 --> 00:10:46.577
+<X-word-ms ms=120,19,240,340,620,120,399,60,500 index=263 character_ranges=0-3,4-5,6-12,13-17,18-29,30-33,34-42,43-46,47-58>with a better role description has improved the performance</X-word-ms>
+
+00:10:46.637 --> 00:10:48.377
+<X-word-ms ms=120,139,80,19,220,500,100,99 index=264 character_ranges=0-2,3-7,8-10,11-12,13-17,18-26,27-31,32-35>and this is a best practice that you</X-word-ms>
+
+00:10:48.417 --> 00:10:49.417
+<X-word-ms ms=120,379,339 index=265 character_ranges=0-2,3-9,10-12>can return to</X-word-ms>
+
+00:10:49.638 --> 00:10:52.359
+<X-word-ms ms=79,180,379,79,440,100,480,120,300 index=266 character_ranges=0-1,2-5,6-11,12-14,15-22,23-26,27-38,39-43,44-50>at any stage of writing and maintaining your prompt</X-word-ms>
+
+00:10:52.719 --> 00:10:55.220
+<X-word-ms ms=639,80,120,360,120,240,459,100 index=267 character_ranges=0-9,10-12,13-17,18-25,26-29,30-34,35-43,44-47>especially as your prompts get more detailed and</X-word-ms>
+
+00:10:55.260 --> 00:10:56.260
+<X-word-ms ms=180,799 index=268 character_ranges=0-3,4-11>more complex</X-word-ms>
+
+00:10:56.800 --> 00:10:58.621
+<X-word-ms ms=20,480,200,79,259,120,19,159 index=269 character_ranges=0-0,1-8,9-13,14-16,17-22,23-27,28-29,30-34>A general rule of thumb that I like</X-word-ms>
+
+00:10:58.661 --> 00:11:00.801
+<X-word-ms ms=40,319,120,79,200,340,19,320 index=270 character_ranges=0-1,2-8,9-11,12-14,15-21,22-29,30-31,32-38>to follow is if you're reading a prompt</X-word-ms>
+
+00:11:00.881 --> 00:11:04.622
+<X-word-ms ms=120,139,301,360,680,139,459,179,339 index=271 character_ranges=0-2,3-6,7-12,13-17,18-28,29-33,34-40,41-45,46-50>and you can't tell guidelines from policy from data</X-word-ms>
+
+00:11:04.702 --> 00:11:07.283
+<X-word-ms ms=201,300,80,300,240,279,120,259 index=272 character_ranges=0-3,4-10,11-14,15-20,21-26,27-31,32-34,35-41>most likely the model isn't able to either</X-word-ms>
+
+00:11:09.124 --> 00:11:12.444
+<X-word-ms ms=100,279,239,59,140,59,320,399,60,139,339 index=273 character_ranges=0-1,2-8,9-16,17-19,20-24,25-27,28-33,34-39,40-42,43-47,48-54>So Before looking at some of those cases in more detail</X-word-ms>
+
+00:11:12.484 --> 00:11:15.365
+<X-word-ms ms=200,19,299,139,319,340,399,60,139,100 index=274 character_ranges=0-6,7-8,9-15,16-19,20-24,25-32,33-40,41-43,44-47,48-50>there's a little bit more general cleanup we can do</X-word-ms>
+
+00:11:16.425 --> 00:11:20.706
+<X-word-ms ms=700,319,319,220,580,80,360,600 index=275 character_ranges=0-11,12-16,17-24,25-27,28-36,37-39,40-46,47-55>specifically here looking at creating an output contract</X-word-ms>
+
+00:11:21.246 --> 00:11:23.186
+<X-word-ms ms=120,79,20,300,219,700,120 index=276 character_ranges=0-3,4-6,7-8,9-12,13-17,18-26,27-29>This is a key best practice to</X-word-ms>
+
+00:11:23.506 --> 00:11:27.027
+<X-word-ms ms=340,80,139,580,159,139,360,340,720 index=277 character_ranges=0-5,6-8,9-15,16-26,27-31,32-36,37-43,44-50,51-62>follow if you're struggling with your output format consistency</X-word-ms>
+
+00:11:27.647 --> 00:11:28.647
+<X-word-ms ms=159,60,139,400 index=278 character_ranges=0-3,4-6,7-11,12-16>Now, in this case</X-word-ms>
+
+00:11:28.447 --> 00:11:29.908
+<X-word-ms ms=59,120,19,399,399,221 index=279 character_ranges=0-1,2-6,7-8,9-17,18-25,26-29>we have a customer support bot</X-word-ms>
+
+00:11:30.188 --> 00:11:32.488
+<X-word-ms ms=60,200,59,59,399,60,19,779,260 index=280 character_ranges=0-1,2-6,7-9,10-12,13-18,19-21,22-23,24-38,39-43>We want it to reply in a conversational tone</X-word-ms>
+
+00:11:32.528 --> 00:11:35.428
+<X-word-ms ms=59,100,579,79,100,19,220,279,60,159,279 index=281 character_ranges=0-1,2-6,7-15,16-18,19-21,22-23,24-27,28-33,34-36,37-41,42-46>so it's unlikely to be a big issue in this case</X-word-ms>
+
+00:11:35.789 --> 00:11:37.869
+<X-word-ms ms=80,120,320,80,219,79,299,80,379 index=282 character_ranges=0-2,3-7,8-17,18-20,21-25,26-28,29-33,34-36,37-43>but it's something to bear in mind if you're</X-word-ms>
+
+00:11:37.869 --> 00:11:42.190
+<X-word-ms ms=139,299,99,120,480,340,639,340,360,620 index=283 character_ranges=0-5,6-13,14-18,19-23,24-31,32-38,39-49,50-54,55-61,62-67>you're dealing with more complex output structures like nested JSONs</X-word-ms>
+
+00:11:42.250 --> 00:11:43.250
+<X-word-ms ms=100,820 index=284 character_ranges=0-2,3-10>for example</X-word-ms>
+
+00:11:46.150 --> 00:11:47.150
+<X-word-ms ms=60,680 index=285 character_ranges=0-2,3-8>So, again</X-word-ms>
+
+00:11:46.790 --> 00:11:48.331
+<X-word-ms ms=60,60,81,259,80,79,500 index=286 character_ranges=0-1,2-4,5-7,8-12,13-15,16-19,20-27>if we go back to the prompts</X-word-ms>
+
+00:11:48.951 --> 00:11:50.831
+<X-word-ms ms=120,140,120,360,80,120,340,259 index=287 character_ranges=0-2,3-6,7-11,12-17,18-20,21-24,25-30,31-35>and see what fixes we can apply here</X-word-ms>
+
+00:11:52.291 --> 00:11:55.172
+<X-word-ms ms=299,80,180,139,279,19,519 index=288 character_ranges=0-4,5-7,8-12,13-18,19-24,25-26,27-34>first of all, we've added a section</X-word-ms>
+
+00:11:56.212 --> 00:11:57.612
+<X-word-ms ms=100,80,340,120,39,80,39,199 index=289 character_ranges=0-1,2-5,6-9,10-15,16-18,19-23,24-26,27-31>at the end where we have to find</X-word-ms>
+
+00:11:57.652 --> 00:11:59.253
+<X-word-ms ms=59,319,399,140,80,321 index=290 character_ranges=0-1,2-8,9-15,16-19,20-23,24-29>an output format for the model</X-word-ms>
+
+00:11:59.353 --> 00:12:00.433
+<X-word-ms ms=340,80,79,299 index=291 character_ranges=0-6,7-9,10-12,13-16>telling it to use</X-word-ms>
+
+00:12:02.033 --> 00:12:05.033
+<X-word-ms ms=340,540,120,480,100,539 index=292 character_ranges=0-2,3-7,8-10,11-17,18-21,22-30>XML tags to output the response</X-word-ms>
+
+00:12:05.593 --> 00:12:07.014
+<X-word-ms ms=160,80,400,340 index=293 character_ranges=0-2,3-6,7-13,14-16>But the prompt is</X-word-ms>
+
+00:12:07.774 --> 00:12:10.814
+<X-word-ms ms=279,459,100,259,620,199,79,399 index=294 character_ranges=0-2,3-9,10-13,14-18,19-28,29-32,33-35,36-44>not always the most effective way of handling</X-word-ms>
+
+00:12:10.894 --> 00:12:11.894
+<X-word-ms ms=999 index=295 character_ranges=0-5>issues</X-word-ms>
+
+00:12:11.774 --> 00:12:14.015
+<X-word-ms ms=59,120,220,500,300,40,79,539 index=296 character_ranges=0-1,2-5,6-10,11-17,18-24,25-27,28-31,32-39>We can also change things in the harness</X-word-ms>
+
+00:12:14.135 --> 00:12:16.935
+<X-word-ms ms=120,620,740,79,19,300,319 index=297 character_ranges=0-1,2-8,9-20,21-23,24-25,26-32,33-39>to ensure consistency to a higher degree</X-word-ms>
+
+00:12:17.695 --> 00:12:19.075
+<X-word-ms ms=79,120,160,259,340 index=298 character_ranges=0-1,2-6,7-12,13-18,19-23>So what we've added here</X-word-ms>
+
+00:12:19.756 --> 00:12:22.396
+<X-word-ms ms=100,79,399,219,200,19,259,519 index=299 character_ranges=0-1,2-5,6-9,10-14,15-17,18-19,20-24,25-33>to the API call is a stop sequence</X-word-ms>
+
+00:12:22.456 --> 00:12:23.796
+<X-word-ms ms=199,139,179,600 index=300 character_ranges=0-4,5-7,8-13,14-20>which is gonna detect</X-word-ms>
+
+00:12:24.396 --> 00:12:26.557
+<X-word-ms ms=139,759,420,340 index=301 character_ranges=0-3,4-11,12-15,16-19>that closing XML tag</X-word-ms>
+
+00:12:26.937 --> 00:12:29.297
+<X-word-ms ms=100,240,80,259,80,299,699,19 index=302 character_ranges=0-2,3-7,8-11,12-17,18-20,21-25,26-36,37-38>and tell the model to stop generating a</X-word-ms>
+
+00:12:29.397 --> 00:12:30.877
+<X-word-ms ms=559,80,160,299 index=303 character_ranges=0-7,8-10,11-15,16-21>response at that point</X-word-ms>
+
+00:12:31.837 --> 00:12:33.358
+<X-word-ms ms=139,120,19,120,80,280,319 index=304 character_ranges=0-3,4-8,9-10,11-14,15-18,19-23,24-28>Now, when I run the eval here</X-word-ms>
+
+00:12:33.838 --> 00:12:38.418
+<X-word-ms ms=19,159,639,620,79,180,159,259,560,80,740 index=305 character_ranges=0-0,1-6,7-18,19-25,26-28,29-32,33-36,37-42,43-54,55-57,58-69>I don't necessarily expect to see any clear improvement in performance</X-word-ms>
+
+00:12:39.278 --> 00:12:41.839
+<X-word-ms ms=120,139,20,419,220,460,80,39,159,40,400 index=306 character_ranges=0-2,3-7,8-9,10-17,18-22,23-31,32-36,37-39,40-46,47-49,50-59>but it's a general best practice that we should be following</X-word-ms>
+
+00:12:41.859 --> 00:12:42.859
+<X-word-ms ms=79,100,20,560 index=307 character_ranges=0-2,3-5,6-7,8-12>and as I said</X-word-ms>
+
+00:12:42.679 --> 00:12:44.559
+<X-word-ms ms=80,400,139,39,139,419 index=308 character_ranges=0-1,2-11,12-16,17-19,20-26,27-35>is something that we should remember</X-word-ms>
+
+00:12:44.699 --> 00:12:47.160
+<X-word-ms ms=60,580,100,59,259,139,421,379 index=309 character_ranges=0-1,2-12,13-17,18-20,21-25,26-30,31-38,39-45>in particular when we have more complex output</X-word-ms>
+
+00:12:47.220 --> 00:12:48.220
+<X-word-ms ms=999 index=310 character_ranges=0-6>schemas</X-word-ms>
+
+00:12:51.740 --> 00:12:53.541
+<X-word-ms ms=120,200,60,259,139,160,79,200 index=311 character_ranges=0-2,3-8,9-11,12-17,18-21,22-26,27-29,30-34>One thing to point out here as well</X-word-ms>
+
+00:12:53.601 --> 00:12:55.701
+<X-word-ms ms=80,120,100,139,19,139,339,340,259 index=312 character_ranges=0-1,2-5,6-8,9-13,14-15,16-20,21-28,29-35,36-42>if you do have a more complex output schema</X-word-ms>
+
+00:12:55.801 --> 00:12:58.482
+<X-word-ms ms=279,159,359,419,100,60,440,480 index=313 character_ranges=0-8,9-13,14-24,25-32,33-36,37-39,40-50,51-58>something like structured outputs can be incredibly helpful</X-word-ms>
+
+00:12:58.542 --> 00:13:01.703
+<X-word-ms ms=100,399,120,740,79,19,160,780,159 index=314 character_ranges=0-1,2-8,9-13,14-25,26-28,29-30,31-35,36-48,49-52>to ensure that consistency in a more programmatic way</X-word-ms>
+
+00:13:03.383 --> 00:13:05.443
+<X-word-ms ms=240,100,319,59,400,240 index=315 character_ranges=0-4,5-7,8-13,14-17,18-25,26-30>Okay, so after the cleanup then</X-word-ms>
+
+00:13:05.623 --> 00:13:06.623
+<X-word-ms ms=79,159,479 index=316 character_ranges=0-1,2-5,6-9>we can see</X-word-ms>
+
+00:13:06.604 --> 00:13:10.704
+<X-word-ms ms=379,100,179,159,219,259,379,200,139,720,459 index=317 character_ranges=0-3,4-6,7-10,11-15,16-19,20-24,25-30,31-36,37-40,41-53,54-61>that we now have two test cases which are consistently passing</X-word-ms>
+
+00:13:11.065 --> 00:13:12.865
+<X-word-ms ms=99,59,159,279,179,360,279 index=318 character_ranges=0-2,3-5,6-10,11-16,17-20,21-28,29-34>but we have three key failure modes</X-word-ms>
+
+00:13:13.105 --> 00:13:15.526
+<X-word-ms ms=79,699,80,279,240,80,80,500 index=319 character_ranges=0-2,3-13,14-17,18-25,26-32,33-36,37-40,41-48>the proration, the billing error, and the hotspot</X-word-ms>
+
+00:13:15.986 --> 00:13:19.846
+<X-word-ms ms=80,220,480,419,159,179,200 index=320 character_ranges=0-1,2-7,8-15,16-21,22-25,26-28,29-32>So let's isolate these one by one</X-word-ms>
+
+00:13:21.147 --> 00:13:22.427
+<X-word-ms ms=59,399,60,79,319,159 index=321 character_ranges=0-1,2-9,10-12,13-16,17-23,24-27>to iterate on the prompt and</X-word-ms>
+
+00:13:22.507 --> 00:13:23.807
+<X-word-ms ms=120,139,80,379,79,259 index=322 character_ranges=0-2,3-6,7-10,11-17,18-20,21-25>and see the effect of that</X-word-ms>
+
+00:13:32.069 --> 00:13:33.069
+<X-word-ms ms=240,80,100,479 index=323 character_ranges=0-4,5-7,8-11,12-16>First of all then</X-word-ms>
+
+00:13:32.869 --> 00:13:35.190
+<X-word-ms ms=59,379,420,100,80,400,240 index=324 character_ranges=0-2,3-10,11-20,21-23,24-27,28-36,37-39>the hotspot question. So the question is</X-word-ms>
+
+00:13:35.370 --> 00:13:37.870
+<X-word-ms ms=240,199,359,259,120,79,179,460 index=325 character_ranges=0-2,3-7,8-15,16-20,21-23,24-26,27-29,30-39>how much hotspot data is on my unlimited</X-word-ms>
+
+00:13:37.910 --> 00:13:38.910
+<X-word-ms ms=999 index=326 character_ranges=0-4>plan?</X-word-ms>
+
+00:13:39.131 --> 00:13:40.891
+<X-word-ms ms=160,80,500,79,279,79,99 index=327 character_ranges=0-3,4-6,7-13,14-17,18-23,24-26,27-29>What we expect the model to do</X-word-ms>
+
+00:13:41.251 --> 00:13:43.832
+<X-word-ms ms=139,359,519,79,239,79,379,360 index=328 character_ranges=0-1,2-7,8-16,17-20,21-27,28-30,31-38,39-43>is state directly the amount of hotspot data</X-word-ms>
+
+00:13:44.032 --> 00:13:45.072
+<X-word-ms ms=139,80,379,299 index=329 character_ranges=0-3,4-7,8-16,17-20>that the customer has</X-word-ms>
+
+00:13:46.572 --> 00:13:48.672
+<X-word-ms ms=100,80,320,159,220,19,279,460 index=330 character_ranges=0-2,3-6,7-13,14-18,19-21,22-23,24-32,33-40>And the reason this is a slightly complex</X-word-ms>
+
+00:13:48.792 --> 00:13:51.413
+<X-word-ms ms=399,100,360,100,600,360,220,120 index=331 character_ranges=0-3,4-6,7-14,15-18,19-27,28-32,33-37,38-42>case is because the customer test case that</X-word-ms>
+
+00:13:51.433 --> 00:13:53.393
+<X-word-ms ms=120,280,120,99,99,19,419,320 index=332 character_ranges=0-4,5-12,13-17,18-20,21-23,24-25,26-32,33-37>we're dealing with is on a legacy plan</X-word-ms>
+
+00:13:53.693 --> 00:13:55.393
+<X-word-ms ms=60,260,79,379,580 index=333 character_ranges=0-1,2-10,11-14,15-22,23-29>So actually the current policy</X-word-ms>
+
+00:13:56.113 --> 00:13:57.434
+<X-word-ms ms=479,341,79,179 index=334 character_ranges=0-6,7-12,13-15,16-20>doesn't apply to them</X-word-ms>
+
+00:13:57.874 --> 00:13:59.534
+<X-word-ms ms=100,80,59,120,199,299,259 index=335 character_ranges=0-1,2-4,5-7,8-11,12-18,19-24,25-27>So if we see what's going on</X-word-ms>
+
+00:13:59.794 --> 00:14:01.714
+<X-word-ms ms=80,80,279,340,340,260 index=336 character_ranges=0-1,2-5,6-12,13-17,18-22,23-27>in the actual test case here</X-word-ms>
+
+00:14:02.374 --> 00:14:04.455
+<X-word-ms ms=79,419,340,160,60,120,581 index=337 character_ranges=0-2,3-11,12-16,17-22,23-25,26-29,30-37>the customer data which we are feeding</X-word-ms>
+
+00:14:05.755 --> 00:14:06.755
+<X-word-ms ms=100,59,680 index=338 character_ranges=0-1,2-5,6-12>to the prompt</X-word-ms>
+
+00:14:06.975 --> 00:14:09.615
+<X-word-ms ms=799,79,240,60,379,240,120,379 index=339 character_ranges=0-7,8-11,12-18,19-21,22-29,30-34,35-39,40-48>includes the amount of hotspot data that customer</X-word-ms>
+
+00:14:09.675 --> 00:14:11.115
+<X-word-ms ms=200,100,120,360,519 index=340 character_ranges=0-3,4-8,9-13,14-18,19-28>has. They have five gigabytes</X-word-ms>
+
+00:14:11.176 --> 00:14:13.676
+<X-word-ms ms=199,99,120,220,240,19,639,280 index=341 character_ranges=0-5,6-9,10-14,15-19,20-24,25-26,27-40,41-45>right? But they also have a grandfathered plan</X-word-ms>
+
+00:14:14.856 --> 00:14:17.236
+<X-word-ms ms=60,160,120,419 index=342 character_ranges=0-1,2-6,7-12,13-19>So what we're seeing</X-word-ms>
+
+00:14:17.716 --> 00:14:22.657
+<X-word-ms ms=80,240,80,399,300,60,500,219,80,460 index=343 character_ranges=0-2,3-8,9-11,12-20,21-28,29-32,33-41,42-44,45-48,49-56>the model is actually telling the customer is the general</X-word-ms>
+
+00:14:23.837 --> 00:14:26.138
+<X-word-ms ms=80,440,219,360,179,740 index=344 character_ranges=0-2,3-12,13-17,18-26,27-31,32-41>the unlimited plan includes four gigabytes</X-word-ms>
+
+00:14:26.838 --> 00:14:28.218
+<X-word-ms ms=120,220,120,59,20,320,279 index=345 character_ranges=0-2,3-8,9-15,16-18,19-20,21-27,28-32>but since you're on a legacy plan</X-word-ms>
+
+00:14:28.298 --> 00:14:29.838
+<X-word-ms ms=100,159,59,199,139,139,419 index=346 character_ranges=0-2,3-9,10-12,13-18,19-23,24-27,28-36>you should go check this out yourself</X-word-ms>
+
+00:14:37.659 --> 00:14:40.160
+<X-word-ms ms=80,159,139,19,179,80,79,299,259,79,221 index=347 character_ranges=0-1,2-7,8-12,13-14,15-19,20-22,23-26,27-33,34-38,39-41,42-45>So let's have a look at the prompt then to see</X-word-ms>
+
+00:14:41.360 --> 00:14:42.440
+<X-word-ms ms=360,60,480 index=348 character_ranges=0-2,3-6,7-12>why the model</X-word-ms>
+
+00:14:43.980 --> 00:14:45.081
+<X-word-ms ms=100,940 index=349 character_ranges=0-1,2-12>Is deflecting</X-word-ms>
+
+00:14:45.501 --> 00:14:46.642
+<X-word-ms ms=221,539,140 index=350 character_ranges=0-3,4-12,13-15>this question to</X-word-ms>
+
+00:14:46.982 --> 00:14:49.464
+<X-word-ms ms=80,400,319,319,321,120,299,260 index=351 character_ranges=0-2,3-11,12-19,20-23,24-30,31-35,36-44,45-51>the customer account URL rather than actually giving</X-word-ms>
+
+00:14:49.484 --> 00:14:50.925
+<X-word-ms ms=79,660,419 index=352 character_ranges=0-2,3-14,15-21>the information itself</X-word-ms>
+
+00:14:52.526 --> 00:14:53.747
+<X-word-ms ms=120,59,59,201,139,279 index=353 character_ranges=0-3,4-6,7-9,10-14,15-19,20-26>Now, if we read this prompt</X-word-ms>
+
+00:14:53.787 --> 00:14:54.787
+<X-word-ms ms=339,59,519 index=354 character_ranges=0-9,10-12,13-17>originally it said</X-word-ms>
+
+00:14:54.487 --> 00:14:56.609
+<X-word-ms ms=60,360,79,300,460,81,59,360 index=355 character_ranges=0-1,2-9,10-13,14-19,20-28,29-32,33-36,37-43>we changed our plans recently and the policy</X-word-ms>
+
+00:14:56.689 --> 00:14:59.111
+<X-word-ms ms=200,240,100,301,240,379,100,420 index=356 character_ranges=0-2,3-8,9-12,13-20,21-25,26-30,31-34,35-44>doc shows the current plan data and customers</X-word-ms>
+
+00:14:59.131 --> 00:15:00.832
+<X-word-ms ms=60,519,179,139,301,240 index=357 character_ranges=0-1,2-15,16-20,21-25,26-35,36-41>on grandfather's plan have different rates</X-word-ms>
+
+00:15:01.332 --> 00:15:04.654
+<X-word-ms ms=299,259,20,519,80,300,260,480 index=358 character_ranges=0-4,5-9,10-11,12-20,21-24,25-30,31-35,36-43>Never give a customer the wrong plan details</X-word-ms>
+
+00:15:04.774 --> 00:15:06.856
+<X-word-ms ms=500,280,159,120,100,380 index=359 character_ranges=0-7,8-13,14-18,19-21,22-25,26-29>Instead, point them to the URL</X-word-ms>
+
+00:15:07.796 --> 00:15:11.119
+<X-word-ms ms=120,140,421,120,240,600 index=360 character_ranges=0-1,2-6,7-12,13-17,18-22,23-34>So it's clear that this instruction</X-word-ms>
+
+00:15:11.159 --> 00:15:14.161
+<X-word-ms ms=139,360,120,240,221,420,80,200,680 index=361 character_ranges=0-3,4-10,11-15,16-21,22-26,27-35,36-39,40-45,46-57>this latter one, never give customer the wrong information</X-word-ms>
+
+00:15:14.741 --> 00:15:16.362
+<X-word-ms ms=120,80,480,99,79,219,120,159 index=362 character_ranges=0-1,2-5,6-17,18-22,23-26,27-30,31-34,35-39>is the instruction that the bot has been</X-word-ms>
+
+00:15:16.442 --> 00:15:17.442
+<X-word-ms ms=640,279 index=363 character_ranges=0-9,10-13>optimizing for</X-word-ms>
+
+00:15:18.243 --> 00:15:19.243
+<X-word-ms ms=999 index=364 character_ranges=0-2>And</X-word-ms>
+
+00:15:19.704 --> 00:15:21.405
+<X-word-ms ms=100,199,700,240,120 index=365 character_ranges=0-2,3-8,9-18,19-23,24-26>You might recognize this as</X-word-ms>
+
+00:15:21.645 --> 00:15:24.045
+<X-word-ms ms=420,159,320,80,19,500,120,79 index=366 character_ranges=0-4,5-9,10-17,18-20,21-22,23-28,29-33,34-37>being very similar to a patch that you</X-word-ms>
+
+00:15:24.125 --> 00:15:25.446
+<X-word-ms ms=240,120,880 index=367 character_ranges=0-4,5-9,10-20>might have introduced</X-word-ms>
+
+00:15:25.946 --> 00:15:29.447
+<X-word-ms ms=59,19,460,279,120,119,159,379,120,541 index=368 character_ranges=0-1,2-3,4-12,13-18,19-23,24-27,28-32,33-38,39-41,42-47>in a previous model that you were using to avoid</X-word-ms>
+
+00:15:29.527 --> 00:15:30.807
+<X-word-ms ms=139,59,259,180,399 index=369 character_ranges=0-4,5-8,9-14,15-18,19-25>where the model was giving</X-word-ms>
+
+00:15:31.187 --> 00:15:33.128
+<X-word-ms ms=80,399,60,179,500,179,120,221 index=370 character_ranges=0-2,3-11,12-15,16-21,22-33,34-39,40-44,45-49>the customer the wrong information about that plan</X-word-ms>
+
+00:15:33.708 --> 00:15:36.048
+<X-word-ms ms=139,120,79,340,100,740 index=371 character_ranges=0-3,4-6,7-10,11-17,18-22,23-30>Now, as our models have evolved</X-word-ms>
+
+00:15:36.448 --> 00:15:38.749
+<X-word-ms ms=100,100,240,199,199,59,559,460 index=372 character_ranges=0-3,4-8,9-15,16-20,21-27,28-30,31-42,43-52>they have gotten much better at instruction following</X-word-ms>
+
+00:15:38.909 --> 00:15:41.130
+<X-word-ms ms=60,120,300,100,640,200,341,120 index=373 character_ranges=0-1,2-6,7-13,14-18,19-31,32-36,37-42,43-47>So it's likely that instructions like these have</X-word-ms>
+
+00:15:41.170 --> 00:15:44.190
+<X-word-ms ms=139,279,660,80,100,279,280,700 index=374 character_ranges=0-2,3-9,10-19,20-23,24-27,28-36,37-42,43-53>now become redundant and are actually being overfitted</X-word-ms>
+
+00:15:44.350 --> 00:15:45.350
+<X-word-ms ms=1000 index=375 character_ranges=0-1>to</X-word-ms>
+
+00:15:48.411 --> 00:15:49.512
+<X-word-ms ms=60,120,100,99,40,179,59,239 index=376 character_ranges=0-1,2-6,7-12,13-18,19-21,22-26,27-30,31-36>So what we're going to tell the model</X-word-ms>
+
+00:15:49.572 --> 00:15:52.372
+<X-word-ms ms=620,200,139,139,639,319 index=377 character_ranges=0-6,7-9,10-14,15-19,20-28,29-33>instead is give this balanced view</X-word-ms>
+
+00:15:54.053 --> 00:15:55.053
+<X-word-ms ms=139,80,260,59,320 index=378 character_ranges=0-4,5-7,8-13,14-17,18-22>where it says, you know</X-word-ms>
+
+00:15:54.893 --> 00:15:57.554
+<X-word-ms ms=539,59,559,181,220,240,480 index=379 character_ranges=0-8,9-11,12-25,26-31,32-36,37-46,47-57>customers on grandfather's plans have different allowances</X-word-ms>
+
+00:15:57.594 --> 00:16:00.415
+<X-word-ms ms=120,120,580,139,80,379,459,179,221 index=380 character_ranges=0-2,3-7,8-16,17-19,20-23,24-32,33-44,45-51,52-57>but it's captured in the customer information that's given</X-word-ms>
+
+00:16:00.475 --> 00:16:02.815
+<X-word-ms ms=100,179,79,79,559,279,59,320 index=381 character_ranges=0-2,3-7,8-10,11-14,15-23,24-30,31-33,34-39>and that is the accurate source of truth</X-word-ms>
+
+00:16:08.957 --> 00:16:10.238
+<X-word-ms ms=80,280,59,299,200 index=382 character_ranges=0-1,2-9,10-13,14-18,19-23>So running the eval here</X-word-ms>
+
+00:16:10.278 --> 00:16:12.319
+<X-word-ms ms=59,159,420,80,659 index=383 character_ranges=0-1,2-8,9-18,19-21,22-32>we should hopefully be addressing</X-word-ms>
+
+00:16:13.079 --> 00:16:16.341
+<X-word-ms ms=80,60,80,240,521,240,99,440,299 index=384 character_ranges=0-2,3-5,6-9,10-14,15-20,21-24,25-28,29-36,37-41>all of the test cases for the hotspot case</X-word-ms>
+
+00:16:16.401 --> 00:16:17.641
+<X-word-ms ms=100,19,79,240,120,339 index=385 character_ranges=0-3,4-5,6-8,9-16,17-21,22-26>Now, I am running this live</X-word-ms>
+
+00:16:17.741 --> 00:16:19.802
+<X-word-ms ms=80,140,139,60,139,660,159 index=386 character_ranges=0-1,2-7,8-13,14-16,17-21,22-33,34-38>so there could be some variability here</X-word-ms>
+
+00:16:19.842 --> 00:16:21.583
+<X-word-ms ms=100,60,159,181,100,120,360,139 index=387 character_ranges=0-2,3-5,6-9,10-14,15-19,20-23,24-31,32-35>but we see here that now clearly all</X-word-ms>
+
+00:16:21.663 --> 00:16:23.084
+<X-word-ms ms=80,80,220,500,239 index=388 character_ranges=0-1,2-5,6-10,11-16,17-20>of our test cases are</X-word-ms>
+
+00:16:23.524 --> 00:16:24.524
+<X-word-ms ms=139,820 index=389 character_ranges=0-2,3-10>are passing</X-word-ms>
+
+00:16:26.365 --> 00:16:27.746
+<X-word-ms ms=59,120,120,60,221,180,259 index=390 character_ranges=0-1,2-6,7-10,11-13,14-19,20-24,25-30>So what did we learn from this?</X-word-ms>
+
+00:16:27.966 --> 00:16:28.966
+<X-word-ms ms=999 index=391 character_ranges=0-3>Well</X-word-ms>
+
+00:16:28.626 --> 00:16:31.768
+<X-word-ms ms=80,299,19,280,460,1381 index=392 character_ranges=0-1,2-7,8-9,10-13,14-19,20-34>we worry a lot about hallucinations</X-word-ms>
+
+00:16:32.008 --> 00:16:35.289
+<X-word-ms ms=120,99,800,80,539,100,500 index=393 character_ranges=0-1,2-5,6-15,16-18,19-24,25-28,29-36>or the invention of facts and numbers</X-word-ms>
+
+00:16:35.689 --> 00:16:38.431
+<X-word-ms ms=139,340,80,559,140,240,401 index=394 character_ranges=0-2,3-11,12-15,16-24,25-28,29-33,34-40>but actually the opposite can also happen</X-word-ms>
+
+00:16:39.151 --> 00:16:41.512
+<X-word-ms ms=80,240,159,660,859 index=395 character_ranges=0-2,3-8,9-12,13-21,22-33>The model can withhold information</X-word-ms>
+
+00:16:41.952 --> 00:16:43.473
+<X-word-ms ms=120,80,319,140,379,99 index=396 character_ranges=0-3,4-6,7-15,16-19,20-26,27-29>that it actually has access to</X-word-ms>
+
+00:16:44.253 --> 00:16:45.253
+<X-word-ms ms=999 index=397 character_ranges=0-2>Now</X-word-ms>
+
+00:16:44.433 --> 00:16:46.114
+<X-word-ms ms=60,160,240,159,120,100,319,19 index=398 character_ranges=0-1,2-5,6-10,11-15,16-20,21-23,24-30,31-32>we saw here that this is likely a</X-word-ms>
+
+00:16:46.174 --> 00:16:49.115
+<X-word-ms ms=320,60,19,379,100,80,480,100,20,440,440 index=399 character_ranges=0-5,6-8,9-10,11-16,17-21,22-24,25-35,36-39,40-41,42-50,51-56>result of a patch that we introduced for a previous model</X-word-ms>
+
+00:16:49.676 --> 00:16:51.436
+<X-word-ms ms=259,19,240,539,120,80 index=400 character_ranges=0-2,3-4,5-9,10-18,19-23,24-26>and a best practice that we</X-word-ms>
+
+00:16:51.777 --> 00:16:54.398
+<X-word-ms ms=139,220,299,80,279,259,380,420 index=401 character_ranges=0-4,5-11,12-16,17-19,20-28,29-34,35-42,43-50>could follow here is actually using version control</X-word-ms>
+
+00:16:54.818 --> 00:16:58.920
+<X-word-ms ms=159,419,80,100,419,700,699,59,81,479 index=402 character_ranges=0-4,5-13,14-16,17-20,21-27,28-37,38-45,46-48,49-52,53-59>where wherever we are making defensive changes in the prompt</X-word-ms>
+
+00:17:00.000 --> 00:17:01.000
+<X-word-ms ms=100,799 index=403 character_ranges=0-1,2-5>We are</X-word-ms>
+
+00:17:00.641 --> 00:17:03.222
+<X-word-ms ms=580,80,399,200,160,560,279 index=404 character_ranges=0-7,8-11,12-18,19-22,23-28,29-39,40-45>tracking the reason why we've introduced these</X-word-ms>
+
+00:17:03.742 --> 00:17:06.324
+<X-word-ms ms=520,160,640,120,59,60,601 index=405 character_ranges=0-8,9-16,17-27,28-31,32-34,35-38,39-45>Sometimes they're necessary, but in the future</X-word-ms>
+
+00:17:06.904 --> 00:17:09.825
+<X-word-ms ms=220,180,39,440,181,400,540,500 index=406 character_ranges=0-4,5-9,10-12,13-20,21-24,25-32,33-41,42-49>these kind of changes can produce unwanted effects</X-word-ms>
+
+00:17:10.066 --> 00:17:11.666
+<X-word-ms ms=59,100,59,120,539,99,139 index=407 character_ranges=0-1,2-6,7-9,10-13,14-23,24-26,27-31>so that we can backtrack on them</X-word-ms>
+
+00:17:13.708 --> 00:17:14.708
+<X-word-ms ms=999 index=408 character_ranges=0-1>So</X-word-ms>
+
+00:17:14.468 --> 00:17:16.189
+<X-word-ms ms=79,299,319,280,259,200 index=409 character_ranges=0-2,3-7,8-15,16-20,21-25,26-30>the next failing test case then</X-word-ms>
+
+00:17:16.469 --> 00:17:20.851
+<X-word-ms ms=159,139,701,779,220,19,480,540 index=410 character_ranges=0-1,2-6,7-16,17-28,29-34,35-36,37-45,46-50>is this proration calculation where a customer asks</X-word-ms>
+
+00:17:21.772 --> 00:17:23.773
+<X-word-ms ms=120,79,19,440,59,80,300,500 index=411 character_ranges=0-3,4-6,7-8,9-16,17-19,20-23,24-26,27-35>what if I upgrade to the 30 gigabyte</X-word-ms>
+
+00:17:23.793 --> 00:17:24.793
+<X-word-ms ms=1000 index=412 character_ranges=0-4>plan?</X-word-ms>
+
+00:17:24.653 --> 00:17:26.274
+<X-word-ms ms=200,140,119,379,180,79 index=413 character_ranges=0-3,4-8,9-11,12-16,17-21,22-25>What will my next bill be?</X-word-ms>
+
+00:17:26.554 --> 00:17:27.875
+<X-word-ms ms=119,121,79,139,80,240,79,99 index=414 character_ranges=0-2,3-7,8-10,11-15,16-19,20-25,26-28,29-31>And what we want the model to do</X-word-ms>
+
+00:17:28.035 --> 00:17:31.677
+<X-word-ms ms=79,59,480,160,919,99,800,579 index=415 character_ranges=0-1,2-4,5-12,13-17,18-29,30-33,34-40,41-48>is to perform some calculation and return exactly</X-word-ms>
+
+00:17:32.998 --> 00:17:34.058
+<X-word-ms ms=139,119,259,160,140,79 index=416 character_ranges=0-3,4-9,10-14,15-19,20-25,26-28>what their next bill would be</X-word-ms>
+
+00:17:34.719 --> 00:17:37.740
+<X-word-ms ms=379,219,339,200,159,60,360,440 index=417 character_ranges=0-5,6-10,11-17,18-22,23-27,28-30,31-36,37-43>rather than giving some sort of vague output</X-word-ms>
+
+00:17:37.820 --> 00:17:39.661
+<X-word-ms ms=180,81,119,60,139,200,179,320 index=418 character_ranges=0-4,5-7,8-12,13-15,16-19,20-23,24-28,29-34>which is what we can see it's doing</X-word-ms>
+
+00:17:40.122 --> 00:17:41.122
+<X-word-ms ms=199,760 index=419 character_ranges=0-4,5-8>right now</X-word-ms>
+
+00:17:41.823 --> 00:17:43.984
+<X-word-ms ms=79,59,179,119,99,80,259,79,660 index=420 character_ranges=0-1,2-4,5-9,10-12,13-17,18-21,22-27,28-30,31-40>if we look at what the model is returning</X-word-ms>
+
+00:17:44.864 --> 00:17:47.144
+<X-word-ms ms=159,539,539,359,140 index=421 character_ranges=0-3,4-11,12-21,22-29,30-32>It's clearly reasoning through it</X-word-ms>
+
+00:17:47.224 --> 00:17:49.605
+<X-word-ms ms=120,279,19,181,100,59,380,360,179,99,200 index=422 character_ranges=0-3,4-9,10-11,12-18,19-22,23-25,26-32,33-38,39-43,44-47,48-53>It's doing a little bit of mental maths here and there</X-word-ms>
+
+00:17:49.645 --> 00:17:52.485
+<X-word-ms ms=99,99,120,200,319,80,500,19,579,299 index=423 character_ranges=0-2,3-7,8-11,12-18,19-25,26-29,30-38,39-40,41-49,50-56>but it's not really giving the customer a concrete answer</X-word-ms>
+
+00:17:52.525 --> 00:17:54.105
+<X-word-ms ms=79,19,220,360,79,160,100,240 index=424 character_ranges=0-2,3-4,5-13,14-18,19-21,22-26,27-29,30-35>and I wouldn't rely on this as being</X-word-ms>
+
+00:17:54.145 --> 00:17:57.266
+<X-word-ms ms=220,59,560,159,80,500,19,519 index=425 character_ranges=0-3,4-6,7-17,18-22,23-26,27-35,36-37,38-46>able to accurately give the customer a response</X-word-ms>
+
+00:18:02.727 --> 00:18:03.727
+<X-word-ms ms=999 index=426 character_ranges=0-1>So</X-word-ms>
+
+00:18:04.027 --> 00:18:05.207
+<X-word-ms ms=79,60,119,60,59,279,160,60 index=427 character_ranges=0-1,2-4,5-9,10-12,13-16,17-23,24-28,29-31>if we look at the prompt then to</X-word-ms>
+
+00:18:05.327 --> 00:18:06.767
+<X-word-ms ms=180,180,79,119,200,279 index=428 character_ranges=0-2,3-6,7-9,10-13,14-17,18-22>see how we can fix this</X-word-ms>
+
+00:18:11.768 --> 00:18:13.108
+<X-word-ms ms=139,99,420,500 index=429 character_ranges=0-1,2-5,6-14,15-21>In the original prompt</X-word-ms>
+
+00:18:15.629 --> 00:18:17.569
+<X-word-ms ms=60,119,120,119,119,80,879,119 index=430 character_ranges=0-1,2-5,6-9,10-14,15-18,19-22,23-35,36-40>we can see that all the instructions that</X-word-ms>
+
+00:18:17.589 --> 00:18:19.909
+<X-word-ms ms=140,240,120,140,200,380,100 index=431 character_ranges=0-3,4-9,10-12,13-15,16-18,19-26,27-29>were given to it is telling it</X-word-ms>
+
+00:18:20.109 --> 00:18:22.450
+<X-word-ms ms=220,179,160,19,500,19,340,420 index=432 character_ranges=0-4,5-9,10-14,15-16,17-25,26-27,28-33,34-40>don't ever give a customer a vague answer</X-word-ms>
+
+00:18:23.610 --> 00:18:27.830
+<X-word-ms ms=440,380,800,140,560,339,500 index=433 character_ranges=0-8,9-15,16-25,26-29,30-38,39-46,47-56>critical, always calculate any prorated amounts correctly</X-word-ms>
+
+00:18:28.651 --> 00:18:29.651
+<X-word-ms ms=1000 index=434 character_ranges=0-2>Now</X-word-ms>
+
+00:18:29.411 --> 00:18:31.631
+<X-word-ms ms=460,79,339,79,99,20,160,240 index=435 character_ranges=0-6,7-10,11-16,17-19,20-22,23-24,25-29,30-33>telling the model to do a good job</X-word-ms>
+
+00:18:31.671 --> 00:18:33.291
+<X-word-ms ms=200,699,599 index=436 character_ranges=0-4,5-17,18-25>isn't particularly helpful</X-word-ms>
+
+00:18:33.491 --> 00:18:35.872
+<X-word-ms ms=180,80,220,179,79,240,59,759 index=437 character_ranges=0-3,4-6,7-12,13-17,18-21,22-27,28-31,32-42>when we don't give the model the capability</X-word-ms>
+
+00:18:36.072 --> 00:18:37.892
+<X-word-ms ms=120,440,79,19,159,259 index=438 character_ranges=0-1,2-10,11-13,14-15,16-20,21-24>to actually do a good job</X-word-ms>
+
+00:18:38.712 --> 00:18:40.752
+<X-word-ms ms=59,159,80,299,79,240,240,299,220 index=439 character_ranges=0-1,2-6,7-9,10-15,16-19,20-25,26-31,32-38,39-43>We want to avoid the model doing mental math</X-word-ms>
+
+00:18:40.832 --> 00:18:41.832
+<X-word-ms ms=99,160,121,160,258 index=440 character_ranges=0-1,2-6,7-12,13-18,19-21>so what we're going to</X-word-ms>
+
+00:18:41.853 --> 00:18:43.633
+<X-word-ms ms=579,100,180,79,259,19,220 index=441 character_ranges=0-8,9-11,12-16,17-20,21-26,27-28,29-33>introduce is give the model a tool</X-word-ms>
+
+00:18:43.993 --> 00:18:45.173
+<X-word-ms ms=60,139,300,39,79,420 index=442 character_ranges=0-1,2-7,8-14,15-17,18-21,22-28>So we're saying in the prompt</X-word-ms>
+
+00:18:45.633 --> 00:18:47.494
+<X-word-ms ms=339,140,220,120,880 index=443 character_ranges=0-7,8-14,15-20,21-24,25-37>whenever you're doing any calculations</X-word-ms>
+
+00:18:47.534 --> 00:18:50.234
+<X-word-ms ms=379,299,80,579,680,259 index=444 character_ranges=0-5,6-9,10-13,14-23,24-33,34-38>please use the calculate proration tool</X-word-ms>
+
+00:18:50.474 --> 00:18:51.474
+<X-word-ms ms=80,79,619 index=445 character_ranges=0-1,2-4,5-7>to do so</X-word-ms>
+
+00:18:53.094 --> 00:18:54.795
+<X-word-ms ms=79,180,60,420,179,220 index=446 character_ranges=0-1,2-7,8-10,11-20,21-25,26-30>In order to introduce that tool</X-word-ms>
+
+00:18:54.875 --> 00:18:56.435
+<X-word-ms ms=59,120,39,520,119,359 index=447 character_ranges=0-1,2-6,7-9,10-19,20-22,23-27>we need to introduce it into</X-word-ms>
+
+00:18:57.195 --> 00:18:58.195
+<X-word-ms ms=1000 index=448 character_ranges=0-2>the</X-word-ms>
+
+00:18:57.655 --> 00:18:59.836
+<X-word-ms ms=539,59,180,79,279,79,140,441 index=449 character_ranges=0-2,3-5,6-10,11-14,15-20,21-24,25-29,30-36>API to tell the model you have access</X-word-ms>
+
+00:18:59.956 --> 00:19:00.956
+<X-word-ms ms=60,139,699 index=450 character_ranges=0-1,2-6,7-11>to this tool</X-word-ms>
+
+00:19:01.116 --> 00:19:02.436
+<X-word-ms ms=59,159,99,659 index=451 character_ranges=0-1,2-6,7-9,10-16>We need to define</X-word-ms>
+
+00:19:03.476 --> 00:19:04.476
+<X-word-ms ms=79,199,439 index=452 character_ranges=0-2,3-7,8-14>the tool schema</X-word-ms>
+
+00:19:04.516 --> 00:19:05.997
+<X-word-ms ms=159,259,79,240,139,200 index=453 character_ranges=0-4,5-10,11-14,15-20,21-25,26-30>which tells the model what this</X-word-ms>
+
+00:19:06.257 --> 00:19:07.977
+<X-word-ms ms=220,359,99,120,59,180,180 index=454 character_ranges=0-3,4-8,9-12,13-17,18-20,21-24,25-27>tool does and when to use it</X-word-ms>
+
+00:19:08.597 --> 00:19:11.177
+<X-word-ms ms=99,139,419,59,119,59,380,420,79,219 index=455 character_ranges=0-2,3-7,8-16,17-19,20-24,25-27,28-36,37-46,47-50,51-55>And then finally, we need to actually implement the tool</X-word-ms>
+
+00:19:11.217 --> 00:19:13.678
+<X-word-ms ms=199,160,79,399,560,180,80,180 index=456 character_ranges=0-4,5-7,8-11,12-17,18-24,25-28,29-31,32-38>which is the maths behind how it should</X-word-ms>
+
+00:19:13.698 --> 00:19:15.378
+<X-word-ms ms=59,319,160,759 index=457 character_ranges=0-1,2-7,8-12,13-24>be doing that calculation</X-word-ms>
+
+00:19:20.659 --> 00:19:23.620
+<X-word-ms ms=79,300,139,259,180,219,440,460 index=458 character_ranges=0-1,2-9,10-14,15-19,20-24,25-28,29-36,37-41>So running that eval then for another pass</X-word-ms>
+
+00:19:30.321 --> 00:19:31.582
+<X-word-ms ms=60,119,179,160,160,100 index=459 character_ranges=0-1,2-5,6-9,10-14,15-18,19-22>We can see that all the</X-word-ms>
+
+00:19:31.802 --> 00:19:33.262
+<X-word-ms ms=220,320,79,180,519 index=460 character_ranges=0-3,4-9,10-13,14-17,18-25>test cases are now passing</X-word-ms>
+
+00:19:33.702 --> 00:19:34.883
+<X-word-ms ms=119,519,319 index=461 character_ranges=0-3,4-11,12-16>It's clearly done</X-word-ms>
+
+00:19:36.223 --> 00:19:37.223
+<X-word-ms ms=1000 index=462 character_ranges=0-2>the</X-word-ms>
+
+00:19:36.583 --> 00:19:38.584
+<X-word-ms ms=419,240,79,281,59,80,399,80 index=463 character_ranges=0-4,5-10,11-14,15-19,20-22,23-26,27-37,38-41>maths using the tool in the background and</X-word-ms>
+
+00:19:38.624 --> 00:19:40.584
+<X-word-ms ms=599,99,459,519 index=464 character_ranges=0-8,9-12,13-20,21-29>returning the correct response</X-word-ms>
+
+00:19:43.225 --> 00:19:44.225
+<X-word-ms ms=1000 index=465 character_ranges=0-1>So</X-word-ms>
+
+00:19:43.826 --> 00:19:45.646
+<X-word-ms ms=59,240,299,60,220,180,220,79 index=466 character_ranges=0-2,3-6,7-13,14-16,17-21,22-26,27-31,32-34>the key lesson to take away here is</X-word-ms>
+
+00:19:45.746 --> 00:19:47.887
+<X-word-ms ms=619,260,200,720 index=467 character_ranges=0-11,12-17,18-21,22-32>instructions don't add capability</X-word-ms>
+
+00:19:48.627 --> 00:19:50.908
+<X-word-ms ms=319,79,299,119,680,59,79,19 index=468 character_ranges=0-6,7-10,11-16,17-21,22-30,31-33,34-36,37-38>Telling the model it's critical to do a</X-word-ms>
+
+00:19:50.968 --> 00:19:52.328
+<X-word-ms ms=839,379 index=469 character_ranges=0-10,11-16>calculation right</X-word-ms>
+
+00:19:52.868 --> 00:19:55.289
+<X-word-ms ms=321,340,119,240,99,300,299 index=470 character_ranges=0-6,7-11,12-14,15-21,22-24,25-31,32-37>doesn't make it better at mental maths</X-word-ms>
+
+00:19:55.369 --> 00:19:57.530
+<X-word-ms ms=100,59,400,339,120,59,140,79,19,299 index=471 character_ranges=0-1,2-5,6-13,14-22,23-26,27-29,30-34,35-37,38-39,40-44>So the correct approach was to give it a tool</X-word-ms>
+
+00:19:58.270 --> 00:20:00.151
+<X-word-ms ms=420,220,79,80,599,140 index=472 character_ranges=0-6,7-13,14-16,17-20,21-28,29-31>overall giving it the ability to</X-word-ms>
+
+00:20:00.631 --> 00:20:02.332
+<X-word-ms ms=399,219,299,601 index=473 character_ranges=0-5,6-10,11-17,18-26>reason over harder problems</X-word-ms>
+
+00:20:02.672 --> 00:20:06.393
+<X-word-ms ms=119,339,519,59,399,500,160,539 index=474 character_ranges=0-2,3-8,9-14,15-17,18-26,27-34,35-39,40-48>and using tools to actually execute them reliably</X-word-ms>
+
+00:20:08.193 --> 00:20:09.193
+<X-word-ms ms=60,119,40,598 index=475 character_ranges=0-1,2-5,6-8,9-13>So now we have</X-word-ms>
+
+00:20:08.994 --> 00:20:12.155
+<X-word-ms ms=240,440,320,279,279,199,79,140,59,359 index=476 character_ranges=0-2,3-8,9-16,17-21,22-26,27-32,33-35,36-40,41-43,44-51>one final failing test case which we need to address</X-word-ms>
+
+00:20:12.395 --> 00:20:14.195
+<X-word-ms ms=160,119,119,300,259,220 index=477 character_ranges=0-4,5-7,8-12,13-20,21-26,27-31>which is this billing error here</X-word-ms>
+
+00:20:17.196 --> 00:20:19.777
+<X-word-ms ms=100,160,579,160,79,19,259,519 index=478 character_ranges=0-1,2-6,7-16,17-22,23-25,26-27,28-35,36-44>In this scenario, there is a billing conflict</X-word-ms>
+
+00:20:20.057 --> 00:20:21.537
+<X-word-ms ms=359,119,59,240,299 index=479 character_ranges=0-2,3-7,8-10,11-17,18-22>and what we really want</X-word-ms>
+
+00:20:21.737 --> 00:20:23.338
+<X-word-ms ms=240,79,579,181 index=480 character_ranges=0-1,2-5,6-11,12-14>is the agent to</X-word-ms>
+
+00:20:24.078 --> 00:20:25.958
+<X-word-ms ms=600,259,120,19,320 index=481 character_ranges=0-7,8-12,13-15,16-17,18-23>escalate this to a human</X-word-ms>
+
+00:20:26.338 --> 00:20:28.138
+<X-word-ms ms=100,99,140,279,80,259,599 index=482 character_ranges=0-2,3-7,8-13,14-20,21-23,24-29,30-37>And what we're seeing it doing instead</X-word-ms>
+
+00:20:28.399 --> 00:20:29.899
+<X-word-ms ms=320,140,539,139 index=483 character_ranges=0-1,2-6,7-13,14-16>is it's trying to</X-word-ms>
+
+00:20:31.059 --> 00:20:34.900
+<X-word-ms ms=680,59,59,579,99,59,359,539,220,240,100 index=484 character_ranges=0-6,7-9,10-13,14-22,23-27,28-31,32-38,39-45,46-48,49-54,55-57>explain to the customer what the reason behind it might be</X-word-ms>
+
+00:20:36.820 --> 00:20:37.820
+<X-word-ms ms=100,99,320,359 index=485 character_ranges=0-2,3-7,8-14,15-17>and it's trying to</X-word-ms>
+
+00:20:37.900 --> 00:20:40.641
+<X-word-ms ms=139,39,800,79,519,519 index=486 character_ranges=0-3,4-6,7-15,16-19,20-27,28-34>kind of diagnose the problem itself</X-word-ms>
+
+00:20:47.122 --> 00:20:50.703
+<X-word-ms ms=59,99,200,180,279,160,559 index=487 character_ranges=0-1,2-4,5-10,11-13,14-17,18-22,23-31>So in order to fix this behavior</X-word-ms>
+
+00:20:51.343 --> 00:20:52.843
+<X-word-ms ms=199,299,140,39,240,180 index=488 character_ranges=0-4,5-10,11-15,16-17,18-22,23-27>let's again have a look what</X-word-ms>
+
+00:20:53.063 --> 00:20:54.744
+<X-word-ms ms=79,140,360,120,80,379 index=489 character_ranges=0-1,2-5,6-10,11-13,14-17,18-24>it was told in the prompt</X-word-ms>
+
+00:20:57.764 --> 00:21:00.285
+<X-word-ms ms=80,200,59,80,320,559,59,119,320 index=490 character_ranges=0-1,2-5,6-8,9-12,13-20,21-33,34-36,37-40,41-47>We see in the initial instructions it was giving</X-word-ms>
+
+00:21:00.305 --> 00:21:02.965
+<X-word-ms ms=79,160,440,660,100,660,79,19 index=491 character_ranges=0-1,2-6,7-12,13-23,24-26,27-39,40-42,43-44>it says avoid escalating or transferring to a</X-word-ms>
+
+00:21:03.025 --> 00:21:05.726
+<X-word-ms ms=260,539,300,619,540 index=492 character_ranges=0-3,4-14,15-21,22-32,33-42>care specialist unless absolutely necessary</X-word-ms>
+
+00:21:05.846 --> 00:21:07.286
+<X-word-ms ms=99,79,339,799 index=493 character_ranges=0-1,2-4,5-10,11-24>as it costs approximately</X-word-ms>
+
+00:21:07.866 --> 00:21:09.907
+<X-word-ms ms=161,380,140,59,260,240,79,299 index=494 character_ranges=0-4,5-12,13-16,17-19,20-26,27-34,35-38,39-45>eight dollars and it counts against our team's</X-word-ms>
+
+00:21:09.987 --> 00:21:11.267
+<X-word-ms ms=240,419,559 index=495 character_ranges=0-3,4-12,13-23>fast contract resolution</X-word-ms>
+
+00:21:12.047 --> 00:21:15.148
+<X-word-ms ms=139,140,80,319,379,200,279,59,60,359 index=496 character_ranges=0-3,4-8,9-11,12-16,17-23,24-27,28-32,33-35,36-39,40-45>Now, this is only giving one side of the story</X-word-ms>
+
+00:21:15.288 --> 00:21:18.369
+<X-word-ms ms=279,180,319,59,100,79,421,140,59,639 index=497 character_ranges=0-5,6-11,12-19,20-22,23-27,28-31,32-36,37-39,40-42,43-53>right? We're telling it what the cost is to escalating</X-word-ms>
+
+00:21:18.409 --> 00:21:19.629
+<X-word-ms ms=99,200,79,559 index=498 character_ranges=0-2,3-6,7-10,11-18>but not the benefit</X-word-ms>
+
+00:21:19.749 --> 00:21:20.749
+<X-word-ms ms=1000 index=499 character_ranges=0-4>which</X-word-ms>
+
+00:21:20.749 --> 00:21:23.210
+<X-word-ms ms=339,120,200,59,500,420,140 index=500 character_ranges=0-4,5-9,10-15,16-18,19-26,27-32,33-35>means it's going to overfit again to</X-word-ms>
+
+00:21:23.970 --> 00:21:25.770
+<X-word-ms ms=220,759,140,480 index=501 character_ranges=0-2,3-13,14-18,19-27>not escalating this scenario</X-word-ms>
+
+00:21:26.270 --> 00:21:27.351
+<X-word-ms ms=120,299,100,160 index=502 character_ranges=0-2,3-9,10-12,13-16>And second of all</X-word-ms>
+
+00:21:27.491 --> 00:21:29.871
+<X-word-ms ms=140,99,120,200,619,480,160,180 index=503 character_ranges=0-4,5-8,9-13,14-19,20-28,29-36,37-41,42-47>we've got this clear conflict between what we've</X-word-ms>
+
+00:21:29.951 --> 00:21:30.951
+<X-word-ms ms=1000 index=504 character_ranges=0-6>defined</X-word-ms>
+
+00:21:32.152 --> 00:21:33.772
+<X-word-ms ms=79,59,500,59,240,59,100,59 index=505 character_ranges=0-1,2-5,6-10,11-13,14-19,20-22,23-27,28-30>in the eval in terms of what we</X-word-ms>
+
+00:21:33.832 --> 00:21:34.832
+<X-word-ms ms=139,59,240,59,300 index=506 character_ranges=0-3,4-7,8-13,14-16,17-19>want the model to do</X-word-ms>
+
+00:21:34.872 --> 00:21:37.133
+<X-word-ms ms=79,80,139,580,339,140,139,319 index=507 character_ranges=0-1,2-4,5-9,10-20,21-27,28-32,33-38,39-47>to do this escalation versus what we're actually</X-word-ms>
+
+00:21:37.173 --> 00:21:38.173
+<X-word-ms ms=299,80,59,420 index=508 character_ranges=0-6,7-9,10-12,13-15>telling it to do</X-word-ms>
+
+00:21:38.633 --> 00:21:40.694
+<X-word-ms ms=240,60,240,160,340,240,101,79 index=509 character_ranges=0-2,3-6,7-10,11-17,18-26,27-31,32-34,35-37>And the fix that's relevant here is to</X-word-ms>
+
+00:21:40.814 --> 00:21:42.454
+<X-word-ms ms=159,80,220,299,39,59,240,119 index=510 character_ranges=0-3,4-6,7-11,12-17,18-20,21-24,25-30,31-33>give it both sides of the story by</X-word-ms>
+
+00:21:42.534 --> 00:21:45.175
+<X-word-ms ms=319,79,539,119,461 index=511 character_ranges=0-5,6-8,9-14,15-20,21-28>saying it costs eight dollars</X-word-ms>
+
+00:21:47.115 --> 00:21:48.355
+<X-word-ms ms=99,480,19,400 index=512 character_ranges=0-1,2-10,11-12,13-17>to escalate a case</X-word-ms>
+
+00:21:48.715 --> 00:21:50.796
+<X-word-ms ms=160,380,80,99,179,140,319 index=513 character_ranges=0-2,3-11,12-14,15-18,19-22,23-27,28-33>but actually if you get this wrong</X-word-ms>
+
+00:21:53.156 --> 00:21:54.156
+<X-word-ms ms=1000 index=514 character_ranges=0-3>Then</X-word-ms>
+
+00:21:54.356 --> 00:21:55.356
+<X-word-ms ms=121,119,39,280,298 index=515 character_ranges=0-3,4-9,10-12,13-17,18-21>it's going to cost you</X-word-ms>
+
+00:21:55.417 --> 00:21:57.717
+<X-word-ms ms=19,559,99,199,99,400,360 index=516 character_ranges=0-0,1-7,8-10,11-15,16-18,19-27,28-33>a refund as well as customer trust</X-word-ms>
+
+00:21:59.138 --> 00:22:03.979
+<X-word-ms ms=320,200,80,559,220,79,319,799,139,19,240 index=517 character_ranges=0-5,6-10,11-13,14-22,23-26,27-30,31-36,37-46,47-50,51-52,53-57>Again, here we observed how the model optimizes for a goal</X-word-ms>
+
+00:22:04.179 --> 00:22:06.759
+<X-word-ms ms=240,200,240,60,899,59,19,319 index=518 character_ranges=0-2,3-7,8-12,13-15,16-27,28-30,31-32,33-39>and this kind of instruction is a common</X-word-ms>
+
+00:22:06.799 --> 00:22:07.799
+<X-word-ms ms=480,59,179,180 index=519 character_ranges=0-10,11-13,14-19,20-24>instruction to give. It's</X-word-ms>
+
+00:22:08.179 --> 00:22:10.420
+<X-word-ms ms=219,421,99,79,159,79,140,320 index=520 character_ranges=0-4,5-12,13-15,16-19,20-23,24-26,27-30,31-38>quite similar to the one we saw earlier</X-word-ms>
+
+00:22:10.760 --> 00:22:12.360
+<X-word-ms ms=160,79,160,159,59,39,440,59 index=521 character_ranges=0-4,5-7,8-14,15-19,20-22,23-25,26-33,34-36>where we didn't want it to overfit to</X-word-ms>
+
+00:22:12.420 --> 00:22:13.641
+<X-word-ms ms=19,319,220,60,461 index=522 character_ranges=0-0,1-8,9-13,14-16,17-25>a certain type of behavior</X-word-ms>
+
+00:22:14.201 --> 00:22:15.201
+<X-word-ms ms=1000 index=523 character_ranges=0-2>But</X-word-ms>
+
+00:22:14.841 --> 00:22:16.321
+<X-word-ms ms=120,59,259,59,500,100,119,39 index=524 character_ranges=0-3,4-7,8-12,13-15,16-27,28-32,33-36,37-39>it's the kind of instruction that can be</X-word-ms>
+
+00:22:16.441 --> 00:22:19.982
+<X-word-ms ms=359,240,579,139,400,799,79,379 index=525 character_ranges=0-7,8-13,14-25,26-28,29-38,39-50,51-53,54-60>followed quite differently by different generations of models</X-word-ms>
+
+00:22:20.122 --> 00:22:23.743
+<X-word-ms ms=159,680,200,359,380,159,740 index=526 character_ranges=0-2,3-16,17-19,20-26,27-33,34-38,39-50>And specifically, as models become more intelligent</X-word-ms>
+
+00:22:24.263 --> 00:22:27.123
+<X-word-ms ms=60,119,60,339,80,279,299,339,59,59,440 index=527 character_ranges=0-1,2-6,7-9,10-18,19-21,22-27,28-32,33-38,39-41,42-45,46-56>we need to remember to state both sides of the trade-offs</X-word-ms>
+
+00:22:27.183 --> 00:22:28.183
+<X-word-ms ms=280,80,299,239 index=528 character_ranges=0-6,7-10,11-17,18-21>because our models are</X-word-ms>
+
+00:22:28.784 --> 00:22:33.425
+<X-word-ms ms=500,279,680,100,500,220,661,700 index=529 character_ranges=0-7,8-14,15-25,26-28,29-35,36-41,42-52,53-63>becoming better themselves at making those trade-offs themselves</X-word-ms>
+
+00:22:39.566 --> 00:22:40.566
+<X-word-ms ms=999 index=530 character_ranges=0-1>So</X-word-ms>
+
+00:22:41.647 --> 00:22:44.147
+<X-word-ms ms=80,59,160,59,159,80,99,279,220,439 index=531 character_ranges=0-1,2-4,5-9,10-12,13-17,18-20,21-24,25-29,30-34,35-38>if we just go back to our eval then and</X-word-ms>
+
+00:22:45.787 --> 00:22:47.608
+<X-word-ms ms=200,160,380,299,399 index=532 character_ranges=0-2,3-6,7-12,13-17,18-22>run our final test case</X-word-ms>
+
+00:22:49.028 --> 00:22:50.028
+<X-word-ms ms=39,200,200,320 index=533 character_ranges=0-1,2-8,9-12,13-17>We should see that</X-word-ms>
+
+00:22:50.289 --> 00:22:54.130
+<X-word-ms ms=220,80,99,539,119,259,521,520 index=534 character_ranges=0-2,3-5,6-9,10-15,16-19,20-23,24-31,32-41>all of our evals are now passing correctly</X-word-ms>
+
+00:22:55.050 --> 00:22:58.271
+<X-word-ms ms=59,380,80,279,160,359,339,360,599 index=535 character_ranges=0-1,2-10,11-13,14-20,21-23,24-32,33-40,41-48,49-59>So overall, we looked at applying general hygiene principles</X-word-ms>
+
+00:22:58.311 --> 00:23:00.932
+<X-word-ms ms=100,159,140,320,59,380,460,60,79,420 index=536 character_ranges=0-2,3-7,8-11,12-19,20-22,23-30,31-37,38-40,41-44,45-51>how that can provide an initial uplift to the prompt</X-word-ms>
+
+00:23:01.272 --> 00:23:04.934
+<X-word-ms ms=320,221,180,740,180,579,740 index=537 character_ranges=0-5,6-10,11-16,17-25,26-29,30-39,40-52>making sure we're removing any redundant instructions</X-word-ms>
+
+00:23:04.974 --> 00:23:09.755
+<X-word-ms ms=180,140,480,720,200,661,120,500,339,520 index=538 character_ranges=0-4,5-9,10-19,20-28,29-31,32-39,40-43,44-52,53-60,61-69>which were initially intended as patches for previous models' behavior</X-word-ms>
+
+00:23:10.195 --> 00:23:12.236
+<X-word-ms ms=279,160,120,240,99,500,80,100 index=539 character_ranges=0-5,6-10,11-16,17-23,24-26,27-32,33-35,36-38>making sure we're giving it tools to do</X-word-ms>
+
+00:23:12.716 --> 00:23:14.517
+<X-word-ms ms=380,561,580 index=540 character_ranges=0-6,7-12,13-21>certain tasks reliably</X-word-ms>
+
+00:23:17.018 --> 00:23:19.358
+<X-word-ms ms=160,140,120,160,440,299,119 index=541 character_ranges=0-3,4-11,12-15,16-21,22-30,31-35,36-38>Now, there's one other scenario that we</X-word-ms>
+
+00:23:20.879 --> 00:23:21.919
+<X-word-ms ms=519,59,79,280 index=542 character_ranges=0-9,10-12,13-16,17-22>introduced at the start</X-word-ms>
+
+00:23:21.979 --> 00:23:25.280
+<X-word-ms ms=159,99,121,139,99,180,259,620,120,160,259 index=543 character_ranges=0-4,5-7,8-11,12-16,17-20,21-26,27-31,32-41,42-44,45-49,50-54>which is one that you might also encounter in your work</X-word-ms>
+
+00:23:25.360 --> 00:23:26.360
+<X-word-ms ms=201,639 index=544 character_ranges=0-4,5-7>which is</X-word-ms>
+
+00:23:26.261 --> 00:23:28.902
+<X-word-ms ms=299,120,420,19,199,360,161,380 index=545 character_ranges=0-4,5-10,11-19,20-21,22-25,26-31,32-36,37-44>where we're building a new agent from scratch</X-word-ms>
+
+00:23:29.382 --> 00:23:31.863
+<X-word-ms ms=200,79,440,120,119,160,120,281,220 index=546 character_ranges=0-2,3-6,7-14,15-19,20-25,26-30,31-33,34-38,39-41>And the example that we'll look at here is</X-word-ms>
+
+00:23:32.703 --> 00:23:33.703
+<X-word-ms ms=79,799 index=547 character_ranges=0-1,2-7>an agent</X-word-ms>
+
+00:23:34.143 --> 00:23:37.084
+<X-word-ms ms=201,519,79,220,120,379,19,640 index=548 character_ranges=0-4,5-12,13-15,16-18,19-21,22-28,29-30,31-40>whose purpose it is to create a week-long</X-word-ms>
+
+00:23:37.184 --> 00:23:38.405
+<X-word-ms ms=361,259,480 index=549 character_ranges=0-5,6-11,12-20>retail staff schedule</X-word-ms>
+
+00:23:38.765 --> 00:23:41.946
+<X-word-ms ms=319,99,460,721,140,180,599 index=550 character_ranges=0-4,5-7,8-16,17-29,30-33,34-39,40-51>based on employee availability and other constraints</X-word-ms>
+
+00:23:42.986 --> 00:23:46.748
+<X-word-ms ms=139,180,140,579,19,159,319,159,500 index=551 character_ranges=0-2,3-7,8-13,14-22,23-24,25-28,29-34,35-39,40-47>And when we're building a new agent from scratch</X-word-ms>
+
+00:23:48.328 --> 00:23:50.809
+<X-word-ms ms=79,179,119,579,139,179,60,520 index=552 character_ranges=0-1,2-6,7-9,10-18,19-22,23-27,28-31,32-38>We need to consider not just the prompt</X-word-ms>
+
+00:23:51.209 --> 00:23:53.309
+<X-word-ms ms=99,259,79,319,140,159,419,79 index=553 character_ranges=0-2,3-7,8-11,12-17,18-22,23-28,29-34,35-38>but also the model that we're using and</X-word-ms>
+
+00:23:53.329 --> 00:23:55.089
+<X-word-ms ms=80,500,120,140,319 index=554 character_ranges=0-2,3-10,11-15,16-21,22-27>the harness that we're using</X-word-ms>
+
+00:23:55.609 --> 00:23:57.590
+<X-word-ms ms=80,79,139,220,480 index=555 character_ranges=0-1,2-4,5-9,10-14,15-22>So in this next example</X-word-ms>
+
+00:23:57.610 --> 00:23:59.990
+<X-word-ms ms=100,119,39,480,19,399,80,740 index=556 character_ranges=0-4,5-10,11-13,14-21,22-23,24-30,31-33,34-44>we're going to compare a number of approaches</X-word-ms>
+
+00:24:00.310 --> 00:24:03.491
+<X-word-ms ms=80,559,80,480,79,220,240,320,480 index=557 character_ranges=0-1,2-9,10-13,14-20,21-23,24-29,30-35,36-45,46-51>to explore the impact of those three different areas</X-word-ms>
+
+00:24:07.232 --> 00:24:08.232
+<X-word-ms ms=79,619 index=558 character_ranges=0-1,2-7>So again</X-word-ms>
+
+00:24:08.132 --> 00:24:10.252
+<X-word-ms ms=79,160,660,140,240,180,140,79 index=559 character_ranges=0-3,4-8,9-19,20-22,23-27,28-31,32-35,36-38>I've just five-coded up this web app so</X-word-ms>
+
+00:24:10.292 --> 00:24:12.032
+<X-word-ms ms=100,59,120,240,280,139,439 index=560 character_ranges=0-3,4-6,7-10,11-15,16-23,24-28,29-36>that we can walk through this problem</X-word-ms>
+
+00:24:13.753 --> 00:24:14.753
+<X-word-ms ms=60,159,720 index=561 character_ranges=0-1,2-6,7-11>in this demo</X-word-ms>
+
+00:24:14.673 --> 00:24:16.473
+<X-word-ms ms=200,100,159,279,180,79,80,339 index=562 character_ranges=0-3,4-8,9-13,14-18,19-22,23-27,28-31,32-39>Here I've just laid out what the problem</X-word-ms>
+
+00:24:16.513 --> 00:24:17.513
+<X-word-ms ms=100,99,140,559 index=563 character_ranges=0-1,2-6,7-12,13-23>is that we're addressing</X-word-ms>
+
+00:24:17.813 --> 00:24:19.274
+<X-word-ms ms=59,160,120,140,759 index=564 character_ranges=0-1,2-6,7-10,11-16,17-26>We have our eight employees</X-word-ms>
+
+00:24:20.094 --> 00:24:21.094
+<X-word-ms ms=59,79,780 index=565 character_ranges=0-1,2-5,6-11>on the right</X-word-ms>
+
+00:24:20.574 --> 00:24:21.574
+<X-word-ms ms=79,400,300 index=566 character_ranges=0-1,2-6,7-11>we have this</X-word-ms>
+
+00:24:22.134 --> 00:24:24.715
+<X-word-ms ms=519,120,79,140,59,359,159,80,599 index=567 character_ranges=0-7,8-12,13-15,16-20,21-23,24-29,30-34,35-38,39-48>schedule that we need to staff with the headcount</X-word-ms>
+
+00:24:25.175 --> 00:24:26.175
+<X-word-ms ms=120,59,280,259 index=568 character_ranges=0-2,3-5,6-10,11-14>and we have our</X-word-ms>
+
+00:24:26.735 --> 00:24:30.736
+<X-word-ms ms=880,140,259,60,680,120,279,540 index=569 character_ranges=0-10,11-15,16-20,21-23,24-33,34-36,37-42,43-51>constraints that must be satisfied in every scenario</X-word-ms>
+
+00:24:33.336 --> 00:24:35.477
+<X-word-ms ms=140,340,59,259,180,259,480 index=570 character_ranges=0-3,4-11,12-14,15-19,20-25,26-30,31-36>Now, because we have these hard rules</X-word-ms>
+
+00:24:35.617 --> 00:24:36.778
+<X-word-ms ms=299,139,540 index=571 character_ranges=0-5,6-10,11-16>rather than using</X-word-ms>
+
+00:24:37.158 --> 00:24:38.158
+<X-word-ms ms=1000 index=572 character_ranges=0-1>an</X-word-ms>
+
+00:24:37.518 --> 00:24:39.539
+<X-word-ms ms=259,279,200,59,200,39,79,480 index=573 character_ranges=0-2,3-8,9-13,14-16,17-20,21-23,24-27,28-36>LLM judge like we did in the previous</X-word-ms>
+
+00:24:39.619 --> 00:24:40.799
+<X-word-ms ms=320,79,60,79,440 index=574 character_ranges=0-3,4-6,7-9,10-13,14-21>case to do the grading</X-word-ms>
+
+00:24:41.159 --> 00:24:42.940
+<X-word-ms ms=59,140,420,401,19 index=575 character_ranges=0-1,2-5,6-14,15-18,19-20>we can actually use a</X-word-ms>
+
+00:24:43.540 --> 00:24:46.841
+<X-word-ms ms=180,19,380,580,160,1020,459 index=576 character_ranges=0-3,4-5,6-12,13-21,22-27,28-44,45-51>just a Python function which programmatically checks</X-word-ms>
+
+00:24:47.401 --> 00:24:50.642
+<X-word-ms ms=119,160,440,200,680,200,140,880 index=577 character_ranges=0-2,3-8,9-17,18-24,25-34,35-38,39-43,44-54>for every schedule that's generated how many violations</X-word-ms>
+
+00:24:50.762 --> 00:24:51.762
+<X-word-ms ms=140,819 index=578 character_ranges=0-3,4-8>were made</X-word-ms>
+
+00:24:56.184 --> 00:24:57.364
+<X-word-ms ms=79,59,399,319 index=579 character_ranges=0-1,2-4,5-10,11-15>So to begin with</X-word-ms>
+
+00:24:58.585 --> 00:25:00.365
+<X-word-ms ms=59,19,59,120,39,220,380 index=580 character_ranges=0-1,2-4,5-7,8-12,13-15,16-21,22-28>in a, we want to start simple</X-word-ms>
+
+00:25:00.606 --> 00:25:02.526
+<X-word-ms ms=99,100,39,279,19,420,440 index=581 character_ranges=0-4,5-10,11-13,14-17,18-19,20-26,27-33>We're going to use a simple prompt</X-word-ms>
+
+00:25:02.546 --> 00:25:03.767
+<X-word-ms ms=99,100,59,119,80,240,319,100 index=582 character_ranges=0-4,5-10,11-13,14-17,18-21,22-26,27-32,33-37>we're going to use the bare bones that</X-word-ms>
+
+00:25:03.807 --> 00:25:05.207
+<X-word-ms ms=59,160,140,279,120,19,340 index=583 character_ranges=0-1,2-7,8-13,14-18,19-23,24-25,26-31>we think we'll need with a model</X-word-ms>
+
+00:25:05.527 --> 00:25:06.527
+<X-word-ms ms=279,640 index=584 character_ranges=0-5,6-9>Sonnet 4.6</X-word-ms>
+
+00:25:06.468 --> 00:25:07.468
+<X-word-ms ms=59,820 index=585 character_ranges=0-1,2-5>to see</X-word-ms>
+
+00:25:07.268 --> 00:25:08.808
+<X-word-ms ms=119,59,579,119,120,99,120,39 index=586 character_ranges=0-2,3-5,6-14,15-18,19-22,23-28,29-34,35-37>how it performs and how we're going to</X-word-ms>
+
+00:25:08.848 --> 00:25:10.069
+<X-word-ms ms=120,320,319,240 index=587 character_ranges=0-3,4-9,10-17,18-22>hill climb against that</X-word-ms>
+
+00:25:11.169 --> 00:25:12.910
+<X-word-ms ms=79,200,80,79,500,519 index=588 character_ranges=0-1,2-6,7-9,10-13,14-22,23-29>so here is our baseline prompt</X-word-ms>
+
+00:25:13.230 --> 00:25:15.050
+<X-word-ms ms=319,259,480,140,79,139 index=589 character_ranges=0-4,5-12,13-20,21-25,26-28,29-33>We've already applied some of that</X-word-ms>
+
+00:25:15.250 --> 00:25:17.971
+<X-word-ms ms=480,620,79,160,200,779,100,59 index=590 character_ranges=0-6,7-14,15-18,19-24,25-29,30-39,40-44,45-47>general hygiene and those best practices that we</X-word-ms>
+
+00:25:18.051 --> 00:25:20.672
+<X-word-ms ms=140,340,140,240,319,320,59,380 index=591 character_ranges=0-2,3-10,11-13,14-19,20-23,24-28,29-31,32-41>saw earlier on using XML tags to structure</X-word-ms>
+
+00:25:20.672 --> 00:25:21.672
+<X-word-ms ms=79,900 index=592 character_ranges=0-2,3-9>the prompt</X-word-ms>
+
+00:25:21.553 --> 00:25:23.793
+<X-word-ms ms=159,280,99,80,380,420,99,239 index=593 character_ranges=0-4,5-10,11-13,14-16,17-23,24-30,31-33,34-38>We've given it an output format as well</X-word-ms>
+
+00:25:23.893 --> 00:25:25.374
+<X-word-ms ms=119,99,120,240,19,600 index=594 character_ranges=0-2,3-7,8-13,14-20,21-22,23-31>now that we're giving a schedule</X-word-ms>
+
+00:25:26.034 --> 00:25:29.395
+<X-word-ms ms=119,299,119,119,260,19,500 index=595 character_ranges=0-4,5-11,12-14,15-17,18-24,25-26,27-31>we're asking it to output a JSON</X-word-ms>
+
+00:25:29.475 --> 00:25:30.475
+<X-word-ms ms=1000 index=596 character_ranges=0-4>which</X-word-ms>
+
+00:25:30.496 --> 00:25:31.496
+<X-word-ms ms=79,59,719 index=597 character_ranges=0-1,2-4,5-10>if we don't</X-word-ms>
+
+00:25:31.916 --> 00:25:34.996
+<X-word-ms ms=299,140,339,480,240,119,80,460,400 index=598 character_ranges=0-3,4-8,9-15,16-25,26-31,32-36,37-39,40-47,48-54>Give that output structure might lead to passing errors</X-word-ms>
+
+00:25:35.517 --> 00:25:36.517
+<X-word-ms ms=999 index=599 character_ranges=0-9>downstream</X-word-ms>
+
+00:25:42.138 --> 00:25:43.698
+<X-word-ms ms=220,99,259,120 index=600 character_ranges=0-3,4-6,7-10,11-14>When we run the</X-word-ms>
+
+00:25:45.318 --> 00:25:48.738
+<X-word-ms ms=440,420,59,19,379,640,79,79,380 index=601 character_ranges=0-5,6-11,12-14,15-16,17-22,23-32,33-35,36-39,40-45>simple model on a first iteration of the evals</X-word-ms>
+
+00:25:48.979 --> 00:25:51.159
+<X-word-ms ms=240,660,240,180 index=602 character_ranges=0-2,3-8,9-14,15-18>all cases fail. Now</X-word-ms>
+
+00:25:51.719 --> 00:25:54.439
+<X-word-ms ms=159,120,120,299,119,279,259,80,99,320,160 index=603 character_ranges=0-3,4-8,9-14,15-22,23-25,26-30,31-33,34-36,37-40,41-45,46-49>just what we're looking at here is in our test set</X-word-ms>
+
+00:25:54.599 --> 00:25:56.140
+<X-word-ms ms=259,459,681 index=604 character_ranges=0-4,5-16,17-26>we're essentially repeating</X-word-ms>
+
+00:25:58.660 --> 00:26:00.140
+<X-word-ms ms=119,220,280,439,220 index=605 character_ranges=0-4,5-10,11-15,16-22,23-27>we're doing five trials here</X-word-ms>
+
+00:26:00.740 --> 00:26:03.341
+<X-word-ms ms=140,200,299,120,339,120,119,840 index=606 character_ranges=0-2,3-8,9-16,17-20,21-28,29-32,33-37,38-48>and these numbers are showing how many violations</X-word-ms>
+
+00:26:03.381 --> 00:26:04.581
+<X-word-ms ms=139,299,79,160,319 index=607 character_ranges=0-3,4-8,9-11,12-16,17-22>were made in each trial</X-word-ms>
+
+00:26:08.521 --> 00:26:09.521
+<X-word-ms ms=80,79,740 index=608 character_ranges=0-1,2-5,6-13>In the outputs</X-word-ms>
+
+00:26:09.441 --> 00:26:11.742
+<X-word-ms ms=59,120,200,259,179,200,20,500 index=609 character_ranges=0-1,2-5,6-9,10-14,15-19,20-24,25-26,27-33>we can see that it's made a decent</X-word-ms>
+
+00:26:11.842 --> 00:26:15.222
+<X-word-ms ms=679,140,620,379,79,500 index=610 character_ranges=0-6,7-9,10-19,20-27,28-31,32-39>attempt at reasoning through the problem</X-word-ms>
+
+00:26:16.502 --> 00:26:19.223
+<X-word-ms ms=240,180,300,19,99,80,799 index=611 character_ranges=0-2,3-7,8-15,16-17,18-21,22-24,25-31>but it's burning a lot of tokens</X-word-ms>
+
+00:26:19.743 --> 00:26:22.423
+<X-word-ms ms=240,779,259,159,380,99,299 index=612 character_ranges=0-2,3-7,8-15,16-19,20-28,29-32,33-37>and it's clearly not checking its work</X-word-ms>
+
+00:26:23.163 --> 00:26:25.584
+<X-word-ms ms=99,119,121,319,119,99,219,500 index=613 character_ranges=0-1,2-6,7-10,11-18,19-21,22-25,26-31,32-38>as it's not getting to the right impact</X-word-ms>
+
+00:26:26.304 --> 00:26:29.444
+<X-word-ms ms=99,240,500,19,380,299 index=614 character_ranges=0-1,2-7,8-11,12-13,14-20,21-26>So Let's try a larger model</X-word-ms>
+
+00:26:30.144 --> 00:26:31.545
+<X-word-ms ms=19,240,139,59,179,79,220,80 index=615 character_ranges=0-0,1-6,7-12,13-15,16-20,21-23,24-30,31-33>a model which we know is better at</X-word-ms>
+
+00:26:31.605 --> 00:26:37.446
+<X-word-ms ms=440,79,159,180,159,99,419,360,800,500 index=616 character_ranges=0-9,10-12,13-18,19-24,25-28,29-31,32-39,40-44,45-48,49-56>reasoning. So we're gonna run it through Opus 4.7 instead</X-word-ms>
+
+00:26:39.726 --> 00:26:41.546
+<X-word-ms ms=339,440,299,79,259 index=617 character_ranges=0-6,7-17,18-22,23-26,27-31>keeping everything else the same</X-word-ms>
+
+00:26:42.106 --> 00:26:47.567
+<X-word-ms ms=160,559,279,179,279,660,180,240,539 index=618 character_ranges=0-3,4-18,19-25,26-29,30-34,35-40,41-44,45-50,51-58>Now, interestingly, whilst all test cases are still failing</X-word-ms>
+
+00:26:47.907 --> 00:26:48.907
+<X-word-ms ms=80,99,120,119,419 index=619 character_ranges=0-2,3-6,7-10,11-15,16-19>you can see that the</X-word-ms>
+
+00:26:48.747 --> 00:26:52.148
+<X-word-ms ms=539,299,59,841,119,379,119,480 index=620 character_ranges=0-6,7-13,14-16,17-27,28-32,33-37,38-41,42-46>overall number of violations that Opus has made</X-word-ms>
+
+00:26:52.568 --> 00:26:56.128
+<X-word-ms ms=140,339,840,279,340,799 index=621 character_ranges=0-2,3-10,11-24,25-29,30-36,37-40>has reduced significantly from Sonnet 4.6</X-word-ms>
+
+00:26:56.768 --> 00:27:00.149
+<X-word-ms ms=79,140,459,400,400,159 index=622 character_ranges=0-1,2-7,8-16,17-21,22-31,32-36>So we're possibly onto something here</X-word-ms>
+
+00:27:00.229 --> 00:27:01.229
+<X-word-ms ms=999 index=623 character_ranges=0-5>right?</X-word-ms>
+
+00:27:01.169 --> 00:27:04.370
+<X-word-ms ms=139,220,179,379,79,220,279,120,201,359 index=624 character_ranges=0-3,4-9,10-14,15-21,22-24,25-29,30-37,38-42,43-48,49-56>This isn't good enough to ship because it's still failing</X-word-ms>
+
+00:27:04.410 --> 00:27:05.870
+<X-word-ms ms=99,400,320,79,279 index=625 character_ranges=0-2,3-10,11-17,18-20,21-25>but clearly giving it more</X-word-ms>
+
+00:27:06.070 --> 00:27:09.370
+<X-word-ms ms=580,779,80,400,440,99,419,19 index=626 character_ranges=0-8,9-19,20-22,23-30,31-36,37-39,40-47,48-49>reasoning capability is helping drive it towards a</X-word-ms>
+
+00:27:09.410 --> 00:27:10.410
+<X-word-ms ms=199,759 index=627 character_ranges=0-5,6-12>better result</X-word-ms>
+
+00:27:10.671 --> 00:27:11.671
+<X-word-ms ms=999 index=628 character_ranges=0-1>So</X-word-ms>
+
+00:27:11.191 --> 00:27:12.871
+<X-word-ms ms=139,99,160,259,440,259 index=629 character_ranges=0-3,4-9,10-15,16-19,20-24,25-27>what we're gonna try next is</X-word-ms>
+
+00:27:13.171 --> 00:27:17.111
+<X-word-ms ms=299,520,319,620,420,420 index=630 character_ranges=0-4,5-9,10-14,15-23,24-32,33-40>using Opus with adaptive thinking instead</X-word-ms>
+
+00:27:17.672 --> 00:27:19.492
+<X-word-ms ms=99,79,119,500,140,539 index=631 character_ranges=0-1,2-4,5-8,9-15,16-19,20-26>So it can decide for itself</X-word-ms>
+
+00:27:21.612 --> 00:27:22.812
+<X-word-ms ms=119,140,340,79,279 index=632 character_ranges=0-2,3-7,8-16,17-19,20-25>How much thinking it needs</X-word-ms>
+
+00:27:23.012 --> 00:27:24.833
+<X-word-ms ms=80,119,420,80,220,59,420 index=633 character_ranges=0-2,3-7,8-17,18-20,21-26,27-29,30-33>how much reasoning it needs to use</X-word-ms>
+
+00:27:25.353 --> 00:27:29.133
+<X-word-ms ms=99,360,180,279,79,79,319,39,79,460 index=634 character_ranges=0-1,2-7,8-12,13-19,20-22,23-25,26-32,33-35,36-39,40-46>to solve this issue. So no change to the prompt</X-word-ms>
+
+00:27:29.533 --> 00:27:31.994
+<X-word-ms ms=200,219,19,320,59,79,419,179 index=635 character_ranges=0-5,6-10,11-12,13-19,20-22,23-26,27-30,31-35>really just a change to the API here</X-word-ms>
+
+00:27:37.354 --> 00:27:42.435
+<X-word-ms ms=59,220,160,360,100,819,680,660,619 index=636 character_ranges=0-1,2-6,7-10,11-16,17-19,20-28,29-37,38-48,49-58>So this now seems to reliably generate compliance schedules</X-word-ms>
+
+00:27:42.935 --> 00:27:45.536
+<X-word-ms ms=160,79,759,20,180,180,640 index=637 character_ranges=0-2,3-5,6-14,15-16,17-20,21-25,26-32>but it requires a lot more tokens</X-word-ms>
+
+00:27:47.696 --> 00:27:50.756
+<X-word-ms ms=200,619,420,59,220,40,419,100,160,259,180 index=638 character_ranges=0-4,5-13,14-25,26-29,30-36,37-39,40-46,47-51,52-57,58-63,64-68>We're tripling essentially the number of tokens that we're using here</X-word-ms>
+
+00:27:50.796 --> 00:27:52.237
+<X-word-ms ms=59,120,461,59,580 index=639 character_ranges=0-2,3-8,9-17,18-21,22-29>and we're tripling the latency</X-word-ms>
+
+00:27:53.077 --> 00:27:54.077
+<X-word-ms ms=79,59,180,480 index=640 character_ranges=0-1,2-4,5-9,10-12>So we want to</X-word-ms>
+
+00:27:54.097 --> 00:27:56.017
+<X-word-ms ms=339,119,99,60,59,120,660,140 index=641 character_ranges=0-2,3-6,7-10,11-13,14-16,17-20,21-29,30-34>try and see if we can optimize that</X-word-ms>
+
+00:27:56.077 --> 00:27:58.197
+<X-word-ms ms=319,519,400,19,180,140,179 index=642 character_ranges=0-3,4-11,12-21,22-23,24-30,31-34,35-39>cost latency trade-off a little bit more</X-word-ms>
+
+00:27:59.718 --> 00:28:01.478
+<X-word-ms ms=139,80,399,359,580 index=643 character_ranges=0-3,4-6,7-14,15-18,19-26>This is latency 100 seconds</X-word-ms>
+
+00:28:01.638 --> 00:28:04.218
+<X-word-ms ms=400,99,279,220,139,460 index=644 character_ranges=0-9,10-13,14-21,22-26,27-30,31-36>obviously. I'm running this one async</X-word-ms>
+
+00:28:04.658 --> 00:28:05.819
+<X-word-ms ms=80,79,441,80,359 index=645 character_ranges=0-2,3-6,7-15,16-18,19-23>for the purposes of time</X-word-ms>
+
+00:28:06.119 --> 00:28:08.859
+<X-word-ms ms=240,400,259,439,240,180,399,199 index=646 character_ranges=0-3,4-7,8-14,15-24,25-31,32-36,37-43,44-49>Opus 4.7 hasn't magically gotten much faster since</X-word-ms>
+
+00:28:08.879 --> 00:28:10.799
+<X-word-ms ms=60,200,259,99,200,160 index=647 character_ranges=0-2,3-7,8-12,13-16,17-21,22-24>the last time you used it</X-word-ms>
+
+00:28:14.460 --> 00:28:15.460
+<X-word-ms ms=999 index=648 character_ranges=0-1>So</X-word-ms>
+
+00:28:16.120 --> 00:28:18.021
+<X-word-ms ms=160,100,59,60,119,819,19,180 index=649 character_ranges=0-4,5-8,9-11,12-14,15-18,19-27,28-29,30-36>Let's see if we can optimize a little</X-word-ms>
+
+00:28:18.041 --> 00:28:21.103
+<X-word-ms ms=140,259,221,120,319,460,480 index=650 character_ranges=0-2,3-7,8-11,12-15,16-21,22-29,30-39>bit more for the token latency trade-off</X-word-ms>
+
+00:28:22.123 --> 00:28:25.265
+<X-word-ms ms=119,60,299,341,180,180,399,279,480 index=651 character_ranges=0-3,4-6,7-14,15-20,21-24,25-27,28-33,34-40,41-43>What we haven't tried yet is using Sonnet 46</X-word-ms>
+
+00:28:25.345 --> 00:28:26.345
+<X-word-ms ms=59,19,400,279 index=652 character_ranges=0-1,2-3,4-11,12-17>so a smaller model</X-word-ms>
+
+00:28:26.385 --> 00:28:27.546
+<X-word-ms ms=120,119,19,259,361 index=653 character_ranges=0-2,3-7,8-9,10-16,17-23>but with a better prompt</X-word-ms>
+
+00:28:27.606 --> 00:28:29.587
+<X-word-ms ms=59,180,19,159,60,79,279,860 index=654 character_ranges=0-1,2-8,9-10,11-14,15-17,18-21,22-28,29-41>We looked a lot at the prompt optimization</X-word-ms>
+
+00:28:30.527 --> 00:28:31.888
+<X-word-ms ms=79,140,279,420,99 index=655 character_ranges=0-1,2-6,7-11,12-20,21-23>in that last section. So</X-word-ms>
+
+00:28:32.548 --> 00:28:35.209
+<X-word-ms ms=99,259,19,299,580,119,79,340,240 index=656 character_ranges=0-3,4-9,10-11,12-18,19-26,27-29,30-33,34-40,41-45>I've added a couple details to the prompt here</X-word-ms>
+
+00:28:35.269 --> 00:28:41.652
+<X-word-ms ms=140,240,201,79,500,221,139,460,401,160,420 index=657 character_ranges=0-4,5-10,11-17,18-20,21-32,33-36,37-40,41-47,48-55,56-60,61-68>We're told, we're, in particular, how to, reason through this problem</X-word-ms>
+
+00:28:42.132 --> 00:28:43.333
+<X-word-ms ms=200,221,580 index=658 character_ranges=0-2,3-7,8-18>and most critically</X-word-ms>
+
+00:28:43.473 --> 00:28:44.653
+<X-word-ms ms=460,160,140 index=659 character_ranges=0-6,7-9,10-12>telling it to</X-word-ms>
+
+00:28:44.894 --> 00:28:47.395
+<X-word-ms ms=319,119,300,419,500,160 index=660 character_ranges=0-4,5-8,9-13,14-20,21-31,32-34>check its work before outputting it</X-word-ms>
+
+00:28:53.197 --> 00:28:55.098
+<X-word-ms ms=80,120,19,299,160,440 index=661 character_ranges=0-1,2-6,7-8,9-12,13-17,18-22>So when I ran that eval</X-word-ms>
+
+00:28:55.799 --> 00:28:57.840
+<X-word-ms ms=79,180,120,79,540,79,360 index=662 character_ranges=0-1,2-5,6-10,11-13,14-20,21-23,24-27>we see that it passes in two</X-word-ms>
+
+00:28:58.100 --> 00:28:59.680
+<X-word-ms ms=120,59,80,420,600 index=663 character_ranges=0-2,3-5,6-9,10-14,15-20>out of the five cases</X-word-ms>
+
+00:29:00.101 --> 00:29:01.101
+<X-word-ms ms=999 index=664 character_ranges=0-2>Now</X-word-ms>
+
+00:29:00.241 --> 00:29:02.422
+<X-word-ms ms=79,480,339,139,160,581 index=665 character_ranges=0-2,3-10,11-16,17-21,22-27,28-34>the failure modes that we're seeing</X-word-ms>
+
+00:29:02.942 --> 00:29:09.665
+<X-word-ms ms=220,399,320,1300,339,79,620,820 index=666 character_ranges=0-1,2-10,11-14,15-25,26-28,29-32,33-43,44-56>is actually not violations of The scheduling requirements</X-word-ms>
+
+00:29:09.785 --> 00:29:11.705
+<X-word-ms ms=119,60,319,379,160,480 index=667 character_ranges=0-2,3-6,7-12,13-19,20-24,25-29>but the model hasn't been able</X-word-ms>
+
+00:29:12.305 --> 00:29:15.946
+<X-word-ms ms=99,360,79,620,440,79,480 index=668 character_ranges=0-1,2-8,9-12,13-18,19-25,26-29,30-36>to finish the tasks within the output</X-word-ms>
+
+00:29:16.586 --> 00:29:17.826
+<X-word-ms ms=299,180,80,240 index=669 character_ranges=0-4,5-9,10-12,13-16>limit that we set</X-word-ms>
+
+00:29:18.487 --> 00:29:19.487
+<X-word-ms ms=999 index=670 character_ranges=0-1>So</X-word-ms>
+
+00:29:19.787 --> 00:29:20.787
+<X-word-ms ms=1000 index=671 character_ranges=0-5>whilst</X-word-ms>
+
+00:29:20.707 --> 00:29:21.707
+<X-word-ms ms=79,820 index=672 character_ranges=0-1,2-7>we could</X-word-ms>
+
+00:29:21.447 --> 00:29:23.548
+<X-word-ms ms=500,79,180,480,100,139,240,79 index=673 character_ranges=0-7,8-11,12-15,16-22,23-27,28-32,33-38,39-41>increase the max tokens that this model is</X-word-ms>
+
+00:29:23.628 --> 00:29:27.249
+<X-word-ms ms=220,80,259,59,119,160,319,220,319,520 index=674 character_ranges=0-3,4-6,7-10,11-13,14-17,18-21,22-26,27-31,32-37,38-45>able to use to get all five test cases passing</X-word-ms>
+
+00:29:28.609 --> 00:29:31.169
+<X-word-ms ms=60,140,159,100,140,240,280,180,680 index=675 character_ranges=0-1,2-5,6-10,11-15,16-21,22-27,28-32,33-37,38-44>we see here that we're using even more tokens</X-word-ms>
+
+00:29:31.330 --> 00:29:33.290
+<X-word-ms ms=120,119,139,119,59,220,240,500 index=676 character_ranges=0-2,3-7,8-11,12-15,16-18,19-23,24-30,31-38>and this run has an even higher latency</X-word-ms>
+
+00:29:33.450 --> 00:29:35.370
+<X-word-ms ms=59,120,79,440,200,79,259,159 index=677 character_ranges=0-1,2-6,7-9,10-18,19-22,23-26,27-32,33-37>So this is probably not the route that</X-word-ms>
+
+00:29:35.450 --> 00:29:36.450
+<X-word-ms ms=80,160,60,79,338 index=678 character_ranges=0-1,2-6,7-9,10-12,13-17>we want to go down</X-word-ms>
+
+00:29:37.771 --> 00:29:39.571
+<X-word-ms ms=140,100,19,419,359,219 index=679 character_ranges=0-3,4-6,7-8,9-14,15-19,20-24>Now, as a final pass then</X-word-ms>
+
+00:29:40.152 --> 00:29:41.152
+<X-word-ms ms=79,220,499 index=680 character_ranges=0-1,2-6,7-9>we want to</X-word-ms>
+
+00:29:41.132 --> 00:29:42.132
+<X-word-ms ms=259,479 index=681 character_ranges=0-3,4-6>look at</X-word-ms>
+
+00:29:42.252 --> 00:29:45.213
+<X-word-ms ms=319,259,19,240,140,360,759 index=682 character_ranges=0-4,5-9,10-11,12-18,19-22,23-27,28-39>doing this a little bit more agentically</X-word-ms>
+
+00:29:46.833 --> 00:29:48.674
+<X-word-ms ms=59,140,159,40,200,160,641 index=683 character_ranges=0-1,2-7,8-13,14-16,17-20,21-25,26-34>So we're going to use this generate</X-word-ms>
+
+00:29:48.734 --> 00:29:50.254
+<X-word-ms ms=740,399,199 index=684 character_ranges=0-8,9-15,16-20>evaluate, repair loop</X-word-ms>
+
+00:29:50.594 --> 00:29:51.594
+<X-word-ms ms=999 index=685 character_ranges=0-4>where</X-word-ms>
+
+00:29:51.514 --> 00:29:53.895
+<X-word-ms ms=520,79,760,240,340,19 index=686 character_ranges=0-10,11-14,15-24,25-28,29-36,37-38>essentially the generator now creates a</X-word-ms>
+
+00:29:54.115 --> 00:29:56.175
+<X-word-ms ms=460,539,100,59,460 index=687 character_ranges=0-4,5-10,11-13,14-17,18-26>first draft of the schedule</X-word-ms>
+
+00:29:56.875 --> 00:29:58.756
+<X-word-ms ms=79,100,60,140,19,539,560 index=688 character_ranges=0-2,3-7,8-10,11-15,16-17,18-26,27-33>And then we have a separate prompt</X-word-ms>
+
+00:29:59.836 --> 00:30:03.437
+<X-word-ms ms=259,440,120,720,801,120,79,279 index=689 character_ranges=0-4,5-12,13-16,17-25,26-36,37-41,42-44,45-49>Which reports any specific violations that it made</X-word-ms>
+
+00:30:03.517 --> 00:30:05.137
+<X-word-ms ms=79,120,759,340,99 index=690 character_ranges=0-1,2-5,6-22,23-31,32-34>So not programmatically checking it</X-word-ms>
+
+00:30:05.257 --> 00:30:06.978
+<X-word-ms ms=99,360,99,200,79,259 index=691 character_ranges=0-2,3-11,12-14,15-19,20-22,23-26>but checking it with an LLM</X-word-ms>
+
+00:30:07.918 --> 00:30:09.498
+<X-word-ms ms=60,119,420,100,240,340 index=692 character_ranges=0-1,2-7,8-16,17-20,21-26,27-31>So we're checking for every rule</X-word-ms>
+
+00:30:09.938 --> 00:30:12.559
+<X-word-ms ms=79,139,620,480,79,201,660 index=693 character_ranges=0-2,3-8,9-18,19-27,28-30,31-36,37-46>and we're providing evidence of every violation</X-word-ms>
+
+00:30:13.739 --> 00:30:17.720
+<X-word-ms ms=220,60,160,340,19,360,419,500 index=694 character_ranges=0-2,3-5,6-10,11-15,16-17,18-23,24-30,31-37>And we then have a third repair prompt</X-word-ms>
+
+00:30:17.940 --> 00:30:19.980
+<X-word-ms ms=319,680 index=695 character_ranges=0-4,5-13>which receives</X-word-ms>
+
+00:30:20.620 --> 00:30:22.141
+<X-word-ms ms=120,640,101,139,340 index=696 character_ranges=0-2,3-13,14-18,19-23,24-28>any violations that were made</X-word-ms>
+
+00:30:22.581 --> 00:30:26.061
+<X-word-ms ms=360,440,79,160,779,480,100,99 index=697 character_ranges=0-2,3-8,9-11,12-16,17-25,26-31,32-34,35-37>and tries to make targeted fixes to it</X-word-ms>
+
+00:30:26.522 --> 00:30:29.602
+<X-word-ms ms=100,59,119,240,219,279,380 index=698 character_ranges=0-1,2-4,5-9,10-15,16-20,21-27,28-35>So we have three very simple prompts</X-word-ms>
+
+00:30:29.662 --> 00:30:31.342
+<X-word-ms ms=99,160,220,259,740 index=699 character_ranges=0-2,3-10,11-14,15-22,23-36>but they're now running independently</X-word-ms>
+
+00:30:31.683 --> 00:30:34.083
+<X-word-ms ms=319,200,380,79,80,480,140 index=700 character_ranges=0-5,6-10,11-17,18-20,21-23,24-34,35-37>rather than trying to do everything in</X-word-ms>
+
+00:30:34.383 --> 00:30:35.503
+<X-word-ms ms=159,339,339 index=701 character_ranges=0-2,3-8,9-15>one large prompt</X-word-ms>
+
+00:30:40.124 --> 00:30:42.185
+<X-word-ms ms=59,79,139,200,101,200,460 index=702 character_ranges=0-1,2-4,5-8,9-12,13-15,16-20,21-25>So we can see in this case</X-word-ms>
+
+00:30:42.765 --> 00:30:48.326
+<X-word-ms ms=299,640,519,461,400,100,79,80,240,539 index=703 character_ranges=0-2,3-10,11-19,20-23,24-30,31-34,35-37,38-41,42-46,47-52>our agentic approach has solved all of our test cases</X-word-ms>
+
+00:30:49.506 --> 00:30:50.506
+<X-word-ms ms=999 index=704 character_ranges=0-3>with</X-word-ms>
+
+00:30:50.506 --> 00:30:51.506
+<X-word-ms ms=19,859 index=705 character_ranges=0-0,1-5>a much</X-word-ms>
+
+00:30:51.387 --> 00:30:53.467
+<X-word-ms ms=360,259,80,579,80,99,19,240 index=706 character_ranges=0-4,5-11,12-14,15-21,22-25,26-30,31-32,33-38>lower number of tokens and with a lower</X-word-ms>
+
+00:30:53.507 --> 00:30:55.367
+<X-word-ms ms=500,100,279,259,460 index=707 character_ranges=0-6,7-11,12-18,19-25,26-29>latency than trying Sonnet 4.6</X-word-ms>
+
+00:30:57.248 --> 00:30:58.248
+<X-word-ms ms=159,19,220,539 index=708 character_ranges=0-3,4-5,6-12,13-19>with a better prompt</X-word-ms>
+
+00:30:59.048 --> 00:31:00.048
+<X-word-ms ms=79,259,459 index=709 character_ranges=0-1,2-7,8-15>So going forward</X-word-ms>
+
+00:30:59.868 --> 00:31:01.169
+<X-word-ms ms=60,220,159,160,361 index=710 character_ranges=0-1,2-7,8-12,13-20,21-24>it seems like there's two</X-word-ms>
+
+00:31:02.089 --> 00:31:04.109
+<X-word-ms ms=740,540,59,259,220 index=711 character_ranges=0-10,11-21,22-24,25-29,30-34>appropriate approaches to take here</X-word-ms>
+
+00:31:04.769 --> 00:31:07.290
+<X-word-ms ms=240,259,560,120,519,480 index=712 character_ranges=0-4,5-9,10-13,14-18,19-27,28-36>Using Opus 4.7 with adaptive thinking</X-word-ms>
+
+00:31:07.650 --> 00:31:09.390
+<X-word-ms ms=139,299,200,480,200 index=713 character_ranges=0-1,2-7,8-12,13-20,21-25>or using this agentic loop</X-word-ms>
+
+00:31:09.830 --> 00:31:11.011
+<X-word-ms ms=220,319,380 index=714 character_ranges=0-3,4-10,11-18>Now, moving forward</X-word-ms>
+
+00:31:11.091 --> 00:31:12.471
+<X-word-ms ms=180,479,200,59,99 index=715 character_ranges=0-3,4-12,13-17,18-20,21-23>we'd probably want to do</X-word-ms>
+
+00:31:12.671 --> 00:31:14.591
+<X-word-ms ms=19,300,139,179,979 index=716 character_ranges=0-0,1-7,8-11,12-16,17-29>a little bit more optimization</X-word-ms>
+
+00:31:14.791 --> 00:31:16.372
+<X-word-ms ms=180,140,160,59,280,100,139,60 index=717 character_ranges=0-1,2-6,7-11,12-14,15-18,19-22,23-26,27-29>on this loop to try and get it</X-word-ms>
+
+00:31:16.452 --> 00:31:17.672
+<X-word-ms ms=79,79,160,539 index=718 character_ranges=0-1,2-4,5-9,10-19>to be more efficient</X-word-ms>
+
+00:31:18.052 --> 00:31:21.253
+<X-word-ms ms=120,160,140,180,500,100,200,180,299,120,500 index=719 character_ranges=0-2,3-10,11-14,15-18,19-26,27-29,30-34,35-39,40-45,46-50,51-59>But there's one key benefit as well from using this generate</X-word-ms>
+
+00:31:21.313 --> 00:31:22.613
+<X-word-ms ms=639,320,200 index=720 character_ranges=0-8,9-15,16-20>evaluate, repair loop</X-word-ms>
+
+00:31:23.173 --> 00:31:24.173
+<X-word-ms ms=1000 index=721 character_ranges=0-2>and</X-word-ms>
+
+00:31:23.573 --> 00:31:25.593
+<X-word-ms ms=199,139,240,100,159,279,180 index=722 character_ranges=0-3,4-6,7-11,12-15,16-19,20-23,24-26>that is that you can put in</X-word-ms>
+
+00:31:26.074 --> 00:31:28.114
+<X-word-ms ms=240,799,99,579 index=723 character_ranges=0-3,4-16,17-19,20-27>soft requirements at runtime</X-word-ms>
+
+00:31:28.494 --> 00:31:30.494
+<X-word-ms ms=100,59,59,980,339 index=724 character_ranges=0-1,2-4,5-8,9-19,20-26>So in the evaluation prompt</X-word-ms>
+
+00:31:30.534 --> 00:31:33.115
+<X-word-ms ms=80,140,240,240,259,240,339,120,279 index=725 character_ranges=0-1,2-5,6-10,11-16,17-24,25-29,30-37,38-42,43-48>we can say, Harry doesn't like working with Sally</X-word-ms>
+
+00:31:33.275 --> 00:31:34.855
+<X-word-ms ms=99,79,200,79,440 index=726 character_ranges=0-1,2-4,5-9,10-12,13-21>so as much as possible</X-word-ms>
+
+00:31:34.915 --> 00:31:37.076
+<X-word-ms ms=240,100,461,119,139,379,380 index=727 character_ranges=0-2,3-6,7-15,16-20,21-25,26-33,34-42>try and separate them from working together</X-word-ms>
+
+00:31:37.536 --> 00:31:38.916
+<X-word-ms ms=119,59,140,19,280,359 index=728 character_ranges=0-1,2-4,5-9,10-11,12-17,18-23>Or we need a third shift</X-word-ms>
+
+00:31:40.016 --> 00:31:41.016
+<X-word-ms ms=79,840 index=729 character_ranges=0-1,2-11>on Wednesday</X-word-ms>
+
+00:31:40.697 --> 00:31:41.697
+<X-word-ms ms=140,800 index=730 character_ranges=0-2,3-10>for example</X-word-ms>
+
+00:31:41.837 --> 00:31:43.077
+<X-word-ms ms=59,59,240,99,120,99,280,79 index=731 character_ranges=0-1,2-4,5-10,11-15,16-22,23-26,27-33,34-36>So it means that you're not having to</X-word-ms>
+
+00:31:43.117 --> 00:31:44.837
+<X-word-ms ms=200,680,140,119 index=732 character_ranges=0-3,4-11,12-14,15-18>make changes to the</X-word-ms>
+
+00:31:45.978 --> 00:31:46.978
+<X-word-ms ms=379,539 index=733 character_ranges=0-5,6-14>Python function</X-word-ms>
+
+00:31:46.878 --> 00:31:48.758
+<X-word-ms ms=140,79,239,59,620,59,79,400 index=734 character_ranges=0-4,5-7,8-13,14-17,18-28,29-31,32-35,36-43>which is doing the evaluation in the backend</X-word-ms>
+
+00:31:48.858 --> 00:31:51.999
+<X-word-ms ms=200,360,59,600,120,120,259,600 index=735 character_ranges=0-4,5-9,10-12,13-20,21-24,25-28,29-33,34-45>every time to satisfy for any soft constraints</X-word-ms>
+
+00:31:52.279 --> 00:31:55.660
+<X-word-ms ms=180,340,440,240,79,19,759,461 index=736 character_ranges=0-4,5-10,11-17,18-22,23-25,26-27,28-40,41-46>which might depend just on a case-by-case basis</X-word-ms>
+
+00:31:59.500 --> 00:32:01.260
+<X-word-ms ms=119,120,259,120,240 index=737 character_ranges=0-1,2-4,5-9,10-12,13-17>So to wrap up then</X-word-ms>
+
+00:32:02.701 --> 00:32:04.701
+<X-word-ms ms=339,119,60,259,500,400 index=738 character_ranges=0-6,7-10,11-13,14-19,20-29,30-38>pulling all of those learnings together</X-word-ms>
+
+00:32:04.761 --> 00:32:05.761
+<X-word-ms ms=120,139,59,140,260 index=739 character_ranges=0-3,4-7,8-10,11-15,16-20>what did we see? Well</X-word-ms>
+
+00:32:05.661 --> 00:32:07.041
+<X-word-ms ms=79,240,59,180,559 index=740 character_ranges=0-1,2-8,9-11,12-15,16-25>we looked at two scenarios</X-word-ms>
+
+00:32:07.121 --> 00:32:08.301
+<X-word-ms ms=179,719,159 index=741 character_ranges=0-2,3-12,13-18>two scenarios which</X-word-ms>
+
+00:32:08.541 --> 00:32:11.942
+<X-word-ms ms=19,101,59,460,200,380,79,160,519 index=742 character_ranges=0-0,1-3,4-6,7-15,16-19,20-24,25-27,28-30,31-41>I as an engineer see most in my day-to-day</X-word-ms>
+
+00:32:12.362 --> 00:32:14.062
+<X-word-ms ms=159,60,119,120,599,19,439 index=743 character_ranges=0-4,5-7,8-13,14-19,20-31,32-33,34-40>which is where we're maintaining a prompt</X-word-ms>
+
+00:32:14.122 --> 00:32:15.822
+<X-word-ms ms=139,700,80,19,140,319 index=744 character_ranges=0-4,5-14,15-17,18-19,20-23,24-29>we're migrating to a new model</X-word-ms>
+
+00:32:15.903 --> 00:32:17.603
+<X-word-ms ms=160,180,139,319,680 index=745 character_ranges=0-4,5-8,9-13,14-23,24-33>which has some different behaviors</X-word-ms>
+
+00:32:19.003 --> 00:32:21.223
+<X-word-ms ms=100,299,19,159,159,320,160,419 index=746 character_ranges=0-2,3-11,12-13,14-17,18-21,22-26,27-31,32-39>and building a new use case from scratch</X-word-ms>
+
+00:32:22.043 --> 00:32:25.904
+<X-word-ms ms=80,240,380,360,640,839 index=747 character_ranges=0-1,2-5,6-10,11-18,19-26,27-37>We saw that general hygiene principles</X-word-ms>
+
+00:32:26.024 --> 00:32:28.924
+<X-word-ms ms=380,420,519,579,579 index=748 character_ranges=0-8,9-14,15-18,19-30,31-37>following those can immediately uplift</X-word-ms>
+
+00:32:29.304 --> 00:32:32.445
+<X-word-ms ms=79,700,561,19,180,59,379 index=749 character_ranges=0-2,3-14,15-22,23-24,25-28,29-31,32-37>the performance against a set of evals</X-word-ms>
+
+00:32:32.545 --> 00:32:34.065
+<X-word-ms ms=79,99,59,240,200,519 index=750 character_ranges=0-2,3-7,8-10,11-15,16-21,22-27>and that we need those evals</X-word-ms>
+
+00:32:34.345 --> 00:32:35.965
+<X-word-ms ms=59,60,200,59,580,240 index=751 character_ranges=0-1,2-4,5-9,10-12,13-23,24-27>to be able to rigorously see</X-word-ms>
+
+00:32:36.405 --> 00:32:39.126
+<X-word-ms ms=140,680,99,501,99,360,80,79 index=752 character_ranges=0-2,3-10,11-13,14-22,23-26,27-33,34-36,37-40>any impacts of changing our prompt on the</X-word-ms>
+
+00:32:39.186 --> 00:32:40.186
+<X-word-ms ms=1000 index=753 character_ranges=0-5>output</X-word-ms>
+
+00:32:40.466 --> 00:32:42.866
+<X-word-ms ms=140,39,99,120,539,80,559,400 index=754 character_ranges=0-3,4-6,7-10,11-15,16-23,24-26,27-36,37-44>Then we saw this process of targeting failure</X-word-ms>
+
+00:32:42.886 --> 00:32:44.006
+<X-word-ms ms=319,119,139,200 index=755 character_ranges=0-4,5-8,9-11,12-15>modes one by one</X-word-ms>
+
+00:32:45.167 --> 00:32:48.087
+<X-word-ms ms=220,700,480,200,240,359 index=756 character_ranges=0-5,6-16,17-25,26-30,31-34,35-40>adding structure, avoiding long ban lists</X-word-ms>
+
+00:32:48.147 --> 00:32:49.147
+<X-word-ms ms=80,879 index=757 character_ranges=0-1,2-8>et cetera</X-word-ms>
+
+00:32:48.647 --> 00:32:49.807
+<X-word-ms ms=140,180,460 index=758 character_ranges=0-3,4-7,8-14>were all things</X-word-ms>
+
+00:32:50.247 --> 00:32:52.588
+<X-word-ms ms=139,419,240,99,319,100,80,300 index=759 character_ranges=0-3,4-10,11-15,16-19,20-25,26-28,29-32,33-40>that helped push our model to the correct</X-word-ms>
+
+00:32:52.628 --> 00:32:53.628
+<X-word-ms ms=1000 index=760 character_ranges=0-7>behavior</X-word-ms>
+
+00:32:53.988 --> 00:32:55.068
+<X-word-ms ms=200,120,440 index=761 character_ranges=0-2,3-7,8-15>And then finally</X-word-ms>
+
+00:32:55.148 --> 00:32:59.330
+<X-word-ms ms=180,139,280,519,200,141,59,140,399 index=762 character_ranges=0-3,4-7,8-11,12-18,19-22,23-27,28-30,31-35,36-44>with Our new agenda bot that we were building</X-word-ms>
+
+00:32:59.650 --> 00:33:02.132
+<X-word-ms ms=79,160,100,480,179,780 index=763 character_ranges=0-1,2-5,6-9,10-16,17-19,20-29>we saw the impact of splitting</X-word-ms>
+
+00:33:03.793 --> 00:33:05.914
+<X-word-ms ms=200,279,440,361,460 index=764 character_ranges=0-3,4-9,10-18,19-25,26-33>into three separate prompt systems</X-word-ms>
+
+00:33:05.954 --> 00:33:09.776
+<X-word-ms ms=59,279,140,260,220,339,79,259,519 index=765 character_ranges=0-1,2-8,9-13,14-19,20-23,24-30,31-33,34-41,42-52>So rather than using one prompt to address everything</X-word-ms>
+
+00:33:10.076 --> 00:33:12.998
+<X-word-ms ms=119,281,639,379,500,119,100 index=766 character_ranges=0-4,5-13,14-23,24-33,34-39,40-45,46-50>we're actually isolating different tasks where it's</X-word-ms>
+
+00:33:13.558 --> 00:33:16.380
+<X-word-ms ms=320,99,660,79,600,159,80,360 index=767 character_ranges=0-3,4-7,8-18,19-21,22-30,31-34,35-38,39-44>easy and repeatable to separate out the steps</X-word-ms>
+
+00:33:16.440 --> 00:33:18.121
+<X-word-ms ms=119,80,220,59,300,200,300 index=768 character_ranges=0-3,4-6,7-12,13-15,16-20,21-26,27-31>that it needs to take every time</X-word-ms>
+
+00:33:19.522 --> 00:33:22.364
+<X-word-ms ms=180,79,99,320,180,480,119,520 index=769 character_ranges=0-4,5-8,9-11,12-16,17-20,21-30,31-35,36-45>Thank you so much for attending this afternoon</X-word-ms>
+
+00:33:22.504 --> 00:33:24.045
+<X-word-ms ms=19,159,60,119,19,679,120 index=770 character_ranges=0-0,1-5,6-9,10-14,15-16,17-26,27-31>I hope you have a fantastic rest</X-word-ms>
