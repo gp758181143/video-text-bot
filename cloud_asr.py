@@ -115,31 +115,44 @@ def stage_prep():
     except Exception:
         pass
 
-    # 2) 解码成 16k 单声道 PCM 并按时间切片
-    import av
-    pcm = bytearray()
-    with av.open(str(audio)) as container:
-        st = container.streams.audio[0]
-        rs = av.AudioResampler(format="s16", layout="mono", rate=16000)
-        for frame in container.decode(st):
-            for f in rs.resample(frame):
-                pcm += f.to_bytes()
-        for f in rs.resample(None):
+    # 2) 在独立 venv 里解码成 16k 单声道 PCM 并按时间切片（系统 python 未必装得上 av）
+    venv = "/tmp/venv"
+    sh(f"python3 -m venv {venv}", timeout=300)
+    sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
+    sh(f'{venv}/bin/pip install -q "av<16"', timeout=600)
+    pathlib.Path("decode.py").write_text('''
+import sys, wave, pathlib
+import av
+src, chunk_sec = sys.argv[1], int(sys.argv[2])
+pcm = bytearray()
+with av.open(src) as container:
+    st = container.streams.audio[0]
+    rs = av.AudioResampler(format="s16", layout="mono", rate=16000)
+    for frame in container.decode(st):
+        for f in rs.resample(frame):
             pcm += f.to_bytes()
-    total = len(pcm) // 2
-    dur = total / 16000
+    for f in rs.resample(None):
+        pcm += f.to_bytes()
+total = len(pcm) // 2
+dur = total / 16000
+n = max(1, min(20, -(-int(dur) // chunk_sec)))
+per = -(-total // n)
+pathlib.Path("chunks").mkdir(exist_ok=True)
+for i in range(n):
+    a, b = i * per, min((i + 1) * per, total)
+    w = wave.open(f"chunks/chunk_{i:03d}.wav", "wb")
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
+    w.writeframes(bytes(pcm[a * 2:b * 2]))
+    w.close()
+print(f"DUR {dur:.1f} N {n} PER {dur/n:.1f}")
+''')
+    r = sh(f'{venv}/bin/python decode.py "{audio}" {CHUNK_SEC}', timeout=1800)
+    if r.returncode != 0 or not re.search(r"DUR ", r.stdout):
+        raise SystemExit("音轨解码/切片失败")
+    m = re.search(r"DUR ([\d.]+) N (\d+) PER ([\d.]+)", r.stdout)
+    dur, n = float(m.group(1)), int(m.group(2))
     meta["duration"] = meta.get("duration") or round(dur, 1)
-    log("音频时长:", round(dur, 1), "秒，PCM", len(pcm) // 1024, "KB")
-
-    n = max(1, min(20, -(-int(dur) // CHUNK_SEC)))
-    per = -(-total // n)                     # 每片帧数（向上取整）
-    pathlib.Path("chunks").mkdir(exist_ok=True)
-    for i in range(n):
-        a, b = i * per, min((i + 1) * per, total)
-        w = wave.open(f"chunks/chunk_{i:03d}.wav", "wb")
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000)
-        w.writeframes(bytes(pcm[a * 2:b * 2]))
-        w.close()
+    log("音频时长:", round(dur, 1), "秒，切", n, "片，每片约", round(dur / n, 1), "秒")
     pathlib.Path("chunks/meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     pathlib.Path("chunks/index.json").write_text(json.dumps(list(range(n))), encoding="utf-8")
     log("切片完成:", n, "片，每片约", round(dur / n, 1), "秒")
