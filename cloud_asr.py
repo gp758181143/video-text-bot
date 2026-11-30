@@ -203,7 +203,7 @@ def stage_asr():
     sh(f"python3 -m venv {venv}", timeout=300)
     sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
     sh(f"{venv}/bin/pip install -q faster-whisper 'av<16'", timeout=600)
-    model = MODEL or ("base.en" if LANG == "en" else "small")
+    model = MODEL or "small"
     pathlib.Path("run_asr.py").write_text('''
 import json, sys
 from faster_whisper import WhisperModel
