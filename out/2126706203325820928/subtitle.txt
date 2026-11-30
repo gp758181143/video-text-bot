@@ -1,0 +1,197 @@
+And so what I would like to do here rather than make a pitch for growth optimality and its attendant way of achieving it. I'd like to reverse it and just say that the whole theory of growth optimality is a natural mathematical theory and that the pieces fit together. And therefore, for aesthetic reasons, which is always a dangerous reason it is a good theory. You know physicists are always coming up with aesthetically nice principles like.
+
+F equals m a and so on and then getting nice consequences like elliptical orbits and they like to justify physics on the basis of the aesthetic appeal of the mathematics. In fact, people have pointed out isn't it interesting how nice mathematically our physical world is? Well, in physics you try to predict properties and physical events that you can then test experimentally and thus validate the theory. Well, in a mathematical theory you don't there are no events to really predict here in growth optimality but maybe you can predict other properties of it, and therefore validate the theory to at least aesthetically that way here's an example.
+
+You have the real numbers you have the nth degree polynomial and you have a number of roots. It's no larger than n but could be very small maybe none. But if you go to the complex numbers all of a sudden every nth degree polynomial has precisely n roots. So you Feel that the complex numbers are a natural extension of the reals for that reason.
+
+All right. So similarly pi is fundamental because it's the answer to several different questions one in geometry, circumference to diameter one in, number theory. I guess Euler proved this open question after it had been open for many years. And then it comes up in the central limit theorem a different kind of question. So, we'll look at many properties of growth optimal portfolios and they're no moving parts it's just growth optimal and we hope that it predicts other properties.
+
+And I'll try to mention along the way some of the new results. I'll do a setup a slide on the mean variance theory and then, some properties of growth optimality a stability, expected ratio optimality, competitive optimality in the short run the fact that, the growth optimal portfolio acts as a numerare such that any other wealth with respect to it is a martingale or more precisely a super martingale and, then, a probability one behavior of it. Then I'll throw away all statistical assumptions and look to find a portfolio algorithm based solely on the past. That doesn't involve modeling doesn't involve learning, but involves jockeying for position so that no matter what the market does including crashing or going through the roof that you do as well as.
+
+N hat as the best constant rebalance portfolio in hindsight up to first order in the exponent which means asymptotic negligibility of the cost of universality. This parallels in information theory the result that there exist universal data compression algorithms for example you know the. Lempel-Ziv data compression algorithm It takes any file music, text, bit stream and compresses it to its entropy limit. In the limit as the length of the sequence goes to infinity.
+
+In short it does as well as if you had known ahead of time what the underlying stochastic process was associated with that file. So similarly we would like the same thing in the stock market to do as well as if we'd known ahead of time the empirical performance of the stocks as if you could look ahead in the newspaper. And throughout, I'll be mentioning the relationship to the counterpart theorems in information theory. All right, here's the setup There are.
+
+M stocks in general that we'll consider and we'll suppose we know the joint distribution of those stocks. So X1 might be IBM X2 Coca-Cola, and so on. And the typical value of X1 is 1.02 or 0.98 because these. XIs aren't the prices of the stocks but they're the price relatives which are the ratio of the closing price of the stock to the opening price of.
+
+So 1.02 corresponds to a 2% rise in the price of that stock that day. Now a portfolio is nothing more than an allocation of the resources which we normalize to one across the stocks. It's the proportion you invest in each stock. Generally, we will let these proportions be non-negative meaning long-only investments.
+
+But if we let them some of them be negative and some positive they have the precise interpretation as short selling and buying on margin. By the way Buying on margin allows you to leverage and invest more in a stock by shorting cash short selling allows you to invest more in cash and less on the stock by shorting the stock. So, short selling and margin are basically the same thing except that if you if one of the investment opportunities is a risk-free asset say cash, then going long on cash is shorting the stock going short on cash is going long on the on the stock. Okay, or buying it on margin Okay, so there's nothing to investment theory than choosing that portfolio which maximizes the wealth at the end of the day.
+
+So if you start with a dollar you'll end up with a random variable. S at the end of the day which is. B transposed X So you simply choose the largest random variable. But of course you don't know what that one is.
+
+By the way gambling is simply the exchange of one random variable for to, for another. Your random variable going in is a dollar your random variable coming out is whatever happens when you gamble. So, the question is how do you compare these random variables indexed by. B? You want a good basis for action choosing your portfolio.
+
+B So the mean variance theory says let's see a good thing to do in life is to maximize your expected value. So if you maximize the expected return from your investment. B in the stock market where you know the distribution. F you maximize the expected value and you find out that's just putting all of your money in the stock with the highest expected value.
+
+That's not diversified or anything it has a high degree of risk. So you put in by hand a correction term to keep you from doing something clearly stupid and you then decide to include the variance term. And then now you wish to maximize the mean subject to a variance constraint. So here the the portfolios indexed by.
+
+B give you mean variance payoffs on this, and then here's cash and you you get what's called the efficient frontier. These are points that are undominated in the mean variance plane so that would be a good way to invest. The problem is that there's a conflict between mean variance theory and growth optimality. The portfolio, which maximizes the growth rate of wealth which we're yet to get to can be shown to give you a mean variance pair that need not be on the efficient frontier.
+
+It may be dominated in mean and dominated in variance. So, you, what to do? Okay, the general setup is this if you have repeated investment opportunities a stochastic process, market then you need to know on day. I how much to invest in stock. J based on the past and you demand that you never invest more than you have it's self-financing and so now you're left with a random.
+
+S N is still a random variable but now it's the amount of money you have at time. N Here's typically what you would have to invest in this is an old slide. Over, let's see a period of about 20 years of two low-cap stocks called. Kinnark and Iroquois Kinnark, I don't really care which one.
+
+Kinnark is but here it is at the end of 20 years it's gone up by a factor of four and. Iroquois has gone up by a factor of eight. By the way, looking ahead to universal portfolio notice that if we rebalance say, half-half in. Iroquois and Kinnark we go up, say by a factor of 52.
+
+It's one of these curves And in fact this point, which is 70-something is achieved by a constant rebalancing of 52-48. So if you'd known ahead of time how to rebalance you could have achieved. This upper point on the envelope of all these curves indexed by your rebalancing factor. B And in fact a universal portfolio is one that tries to track the maximum of this envelope to within the best factor possible for any pair of sequences of stock price relatives.
+
+All right First, let, so to begin with let's just look at growth optimality for an. IID market independent, identically distributed, you know the distribution. The wealth at time N is the product of the wealth factors at time. I And the product is e to the sum of the logs dividing by n and multiplying by n you see that this quantity here converges with probability one because it's the sum of.
+
+I-I-D random variables to its expected value. Plus, and there's some small random amount of change which is asymptotically negligible in the limit. It's the law of large numbers but this is taking place in the exponent and this expected value should deserve a name we'll call it the growth rate which is the expected value of the logarithm and the maximum value over all portfolios. W star and we believe then that wealth will go to infinity at rate.
+
+W star So people will recognize this that now the relevant theory. For sums of random variables is to maximize the expected value of the terms in the sum and that'll give you the best behavior of the random sum. Well, for products of random variables the relevant thing is to maximize the expected log of the terms in the sum and the exponent. That will give you the highest exponent and the resulting fact will be the law of large numbers for products which is the geometric mean.
+
+In any way so it's the geometric mean rather than the arithmetic mean which is appropriate for compounding assets assets like your wealth in the stock market or the number of rabbits and. Fibonacci's zoo or whatever Here's a quick example. Of how you make money out of nothing. So cause that's essentially what you want to do.
+
+With data compression, you want to compress it to the minimum even though you don't know anything. In the stock market you want to make money even though the stocks themselves behave in a boring way. All right, here are two stocks X has two stocks in the component. The first component is one that's cash only.
+
+The second component is two or a half. The stock either doubles or decreases by a factor of two. And these are with probability half-half If you maximize the expected log that is, if you find a growth rate you find you should rebalance half-half each time. And even though neither stock goes anywhere cash stays constant at one.
+
+And in the hot stock case the twos and the halves cancel out because they each occur roughly half the time. Each stock goes nowhere When you look at it here you find out you're making six percent per investment period essentially with probability one. Here it is cash and the hot stock and. S and star is going up So what's going on?
+
+Basically you're living off the fluctuations in addition to getting the intrinsic value of those two stocks which are essentially one. Okay, first, we'll characterize the optimal portfolio. So you want to maximize the growth rate of wealth. To do it you take the partial derivatives of the expected log.
+
+You find they are this very nice form expected ratio of. X I over B transpose X And taking into account the inequality constraints on your portfolio you get the. Kuntucker conditions for this And the upshot is a portfolio is optimal growth optimal if and only if this is true. And a nice consequence is you could show that if the expected log ratio of someone else's wealth to the log optimal wealth.
+
+S star is less than or equal to zero then the expected ratio is less than or equal to one. So in so in short S star is a maximal element with respect to expected log criterion and an expected ratio criterion some more properties. WBF is concave in B and linear in. F. So when you try to maximize it over.
+
+B there's a unique maximum of a concave function over a convex set. And this leads us down to this question here at the bottom. Let's see Here's an open question. I'd hope to resolve it but. I played around with it a few months ago and then just a week ago preparing, and.
+
+I can't prove it WB is a function of the portfolio. B and of course, the underlying distribution. F I just wonder, is this a transform? What do I mean? Does W of.
+
+B uniquely specify the underlying distribution F of. X? Wouldn't that be nice? Notice, if instead of log. B transpose X I'd written E to the. B transpose X that is exponential instead of log.
+
+I'd have the moment generating function And that, under mild conditions on the moments uniquely specifies. F And if I'd written E to the. I B transpose X I'd have the characteristic function and thus. W and F would form a Fourier transform pair and now it is uniquely recoverable.
+
+So there's some good chance that this is true. And, I have an outline In which every step is nice on both sides of the gap. Excuse me? A composite Well, it turns out that there aren't there won't be any kind of conditions on that. Generally, if you know a moment generating function the moments shouldn't grow too fast or you can't recover the underlying distribution.
+
+But when you look at the derivatives of. W of B at a given B you get things like expected value of. X over B transpose X and that quantity is always bounded above by one over. B or something So there's no all the moments are bounded by a constant.
+
+So it's very nice in terms of moment generating function. So you don't need to put any you don't need to put any constraints on. F to in order to hope that this is true. All right So let's look at the second point.
+
+We now have characterized growth optimality as maximizing the expected log. So sometimes it's called log optimality And now we, see when do we yeah. when do we when is a portfolio log optimal? I mean, here's one. Suppose you start two thirds. IBM one third Coca-Cola And you know the distribution of how they'll go up or down.
+
+At the end of the day it'll get a little lopsided. You might, one might have outperformed the other. But there's an expected proportion you'll have at the end of the day. If the expected proportion at the end of the day is the same as the proportion at the beginning of the day then that portfolio is log optimal growth rate optimal, and conversely.
+
+So this follows from the Kuhn-Tucker conditions and the analysis on the previous slide. All right, now much of the motivation. I gave was for IID processes but it goes through immediately for stochastic processes in which the stock vectors each day might be. Markovian or have any joint distribution you wish.
+
+And, the only condition is is now that the portfolio you choose at time i maximizes the expected value of log b transpose xi given everything you know. So you just choose a conditionally log optimal distribution. Some people would say that's that's already what you're doing. If you know the distribution f of x that must be everything you know and now you're maximizing the expected value of log b transpose x.
+
+So it was conditionally optimal even when there, you thought you weren't conditioning on everything on anything you in fact were conditioning on the underlying distribution. Okay, now for some more very nice properties that show you shows you the naturalness of the mathematics. Let's look at the ratio of S. N plus one someone else's wealth causally generated some investment scheme, with respect to.
+
+S N plus one star the log optimal wealth the one that uses the portfolio's conditionally expected log optimal. And we find that's a martingale This ratio at the end of the next day has the same conditional expected value as the actual ratio today. So that makes it a non-negative super martingale and therefore it has various properties one thing is this ratio will converge with probability one to something. The something might be a random variable but whatever it converges to the expected value of it is less than or equal to one.
+
+And not only that because of that, there's a corollary. I think it's Kolmogorov's inequality that the soup of a super martingale exceeds. T with probability at most one over. T That's the same as would happen in a.
+
+If you went into a fair casino you expect to come out or you go in with a dollar you can come out with a dollar. But you gamble and gamble and gamble. Most people come out with less than a dollar. Some people with more than a dollar.
+
+If they come out at time N the expected value of what they come out with since it was a fair casino will still be a dollar. But it's remarkable that when they come out and say well,. I've come out with a dollar fifty but one time during my gambling. I was ahead a million dollars it's remarkable that even that quantity the most they have ever been ahead the supremum of a sin of action star the probability still satisfies the same inequality as it would for stopping at a given time then that's nice so by the way when somebody says you know.
+
+I'm broke right now but I went in with a dollar and at one time. I was I had a million dollars they're wrong because the chance of that that they ever have such a sad story to tell is less than one in a million so oh either they're wrong or you should this person's very lucky unfortunately they it's no prediction of luck in the future and another nice property is that if. X i is an ergodic stochastic process which in some sense is the most general time dependent process includes ergodic. Markov and so on in special cases then not only will the wealth have a maximum expected log in the exponent but that expected log will go to a constant properly normalized, and sh in short your wealth will go to infinity at rate w with probability one.
+
+Or another way to say it is the nth root of your wealth goes to a constant with probability one which is e to the w star. Okay I'd like to look at another aspect to see if this fits in with growth optimal theory. What if you have side information? Well if you have side information for descri-. Suppose you want to describe a random variable x.
+
+Well, it takes h of x the entropy, to describe. Somebody gives you side information y Now it only takes you h of x given y bits to describe. That difference is the mutual information The value of side information in description is mutual information. So if mutual information is five bits then you can say five bits in your description.
+
+Well, for investment, we say, well there's a growth rate of wealth associated with knowing nothing other than the distribution of x and another growth rate of wealth. In which we let our portfolio depend on side information. Y Now let's suppose X and Y have a certain joint distribution. Let delta of X Y be the increase in the growth rate associated with the side information.
+
+By the way, side information never hurts. Well, it could hurt, it could be wrong but on the average it can't hurt because if it did you could ignore it. And that's one of the allowed strategies for dealing with side information so it can't hurt in the growth rate of wealth. And then there's a theorem that says increase in the growth rate of wealth is less than or equal to the mutual information.
+
+And it's with equality if and only if the stock market is essentially what's called a horse race market in which each day only one stock survives and the others go to zero. Much as in a horse race where your ticket on the winning horse is worth something and on the losing horses you could throw em away. Now actually some people collect those losing tickets and put them in a box so at the end of the year they can claim them as losses but that's that's illegal. Okay now for something that has nothing to do with growth rate one of the breakthroughs in the early seventies was in stock option pricing so we have in the original work of.
+
+Black and Scholes cash one dollar or a stock. X I that either goes up You or. Gandhi with probabilities P and Q All right, that's nice. Can you make money off this? Well, maybe you can, maybe you can't we could analyze it.
+
+But somebody, but an option was made available where you pay. C units for this option that allows you at time. N to buy the stock at price. K Well, that's great So this option, if the stock's selling at greater than.
+
+K you pocket the difference And if it's less you throw away the option. You don't want to exercise it So here's yet another random variable. X N minus K positive part And the question is how much should you pay for this option? So let's analyze it for N equals one.
+
+Same analysis by backward induction works for, n periods. And the idea of black and souls was to replicate the option by buying and selling cash in the stock. So you don't need the option because you can get something x minus k positive part by a linear combination of cash in the stock. How much you need to invest in each to replicate this that sum, is a good price for the option.
+
+Because now, you say, if somebody wants to give you the option for more. I mean, you know, charges all right, somebody wants to charge more for the option or someone wants to charge less for the option. By this replication of this you can then pocket the difference between the price they're offering for the option and this critical price that you've calculated here. There's an arbitrage opportu- opportunity So this allows precise option pricing which didn't exist before the black-scholes work.
+
+Okay What does this have to do with growth optimality? Well, there's another way to look at this. You can look at it as there are actually three stocks one,. X, and the option which you pay.
+
+C units per unit of option And now the real question is is when does this option. Cause the growth rate of wealth of this triple to be higher than it would be of the double. When do you want that option and what critical price? So the way you do it is you first just look at one and.
+
+X find a growth rate optimality for and an optimal mixture for that call that. X star then mix X star in with this third opportunity do the necessary, optimization and evaluate the derivative at zero which would tell you when you first want it. And when you're done you end up with a critical price of expected value of. X one is K positive part over.
+
+X star where X star is the growth optimal of cash in the stock alone. Well that's nice because This turns out to be precisely the same price as calculated by a null arbitrage synthetic argument on the previous slide. So the Black-Scholes option price and this has become known over the last 20 years the. Black-Scholes option price is completely compatible with growth optimality.
+
+But growth optimality gives you something more. This formula doesn't come out of the null arbitrage theory because for stocks taking on multiple values up and down you can't, synthesize the option. So this gives you a general way to price a stock even when you have an incomplete market. All right. Now, something more, asymptotic equal potentia partition principle.
+
+If I have an ergodic process of like x one through x n it turns out that when. I actually see what happens and what the probability of it is its probability is going to be essentially two to the minus n h where h is the entropy rate of that process. And there are only two to the n h things that will happen. So every ergodic process is nothing more than asymptotically a uniform distribution over some small subset to the n h number of subsequences.
+
+So a similar result holds for this market. Your money goes whatever a market does if it's an ergodic market it will yield you the same wealth on that sequence. Here, whatever happens you have the same probability of that sequence and in if we specialize it to a horse race stock market we get a nice fact that the growth rate of wealth plus the entropy rate of the process is equal to the log of the number of horses for if you have. M for one fair odds So there's a nice conservation law.
+
+So some of the tie-ins so far before. I go farther is entropy rate and growth rate are similar and one specializes to the other for a horse race market. Similarly, for an asymptotic equal partition property here equal partition of probability and here equal distribution of wealth. And, similarly, when we get to universal data compression there are similar, similar results there.
+
+All right. What about competitive optimality? There's a question without any logs in it. You and I go into the market invest today. And at the end of the day we see who has the most money. So it's a game. I win a unit.
+
+If I have more you win a unit. If you have more one, zero, payoff. And it turns out if you solve that two-person zero-sum game and you allow a certain fair randomization so the other guy doesn't know what you're doing he can know what portfolio. B you're using but you need some way to randomize so he doesn't know how much money you're investing.
+
+So you do a fair gamble W, at the beginning. But the core of the solution is that. You should invest in a portfolio B star that's log optimal. If you do, you've solved the two person zero sum game and the probability of winning the game is greater than or equal to a half.
+
+Why isn't it greater than a half? Well because the other person could use the same strategy you're using in which case you would tie. So there's yet another property having nothing to do with growth rate which is consistent with growth rate optimality. All right, now I would like to do something in preparation for seeing what's been happening in the market the last thirteen months.
+
+So now we have an arbitrary market sequence the kind you see in the newspaper. Each of those stocks is a vector of stock vectors is a vector of length. M You have M stocks like 4,000 on the. New York Stock Exchange or 500 in the.
+
+S&P 500 or just the S&P 500 index in which you just have cash in one stock. Okay? And now I wonder what would have happened if. I could have looked in the future over the last, say, 13 months or 20 years found the best constant rebalancing strategy. B and used it? Well then I would have made an amount of wealth.
+
+SN star That's, that's the best result in hindsight. And the investor has to just choose some. BI hat that based on the past sequence. What should he do? Well, you can look at this.
+
+Well, before we look at this here's. Kinnar Kinirikoi and here's who you would like to do as well as the maximum of this envelope. And looking at Kinnar Kinirikoi again if you. B is the proportion you hold in.
+
+Irikoi If B is zero then you get this factor of four that's buy and hold. Kinnar And here you get a factor of eight that's buy and hold. Irikoi And here's the fifty-two percent forty-eight percent rebalancing. So we're actually giving you seventy-five Why, how can you do that by continually rebalancing?
+
+Well, you're living off the fluctuations I chose those two stocks because they had. High degree of uncorrelatedness and high volatility. So you don't always get dramatic curves like this for the behavior of your wealth as a function of. B By the way why do you get a bell-shaped curve?
+
+You always get a bell-shaped curve no matter what two stock sequences you do because. W of B is concave and S is. E to the W of B My favorite concave function is minus. X squared E to the minus X squared is.
+
+Gaussian So all every time whenever you do this empirically you'll find. SN of B looks bell-shaped All right now here's another felicity of the mathematics. The problem of Coming up with a causal portfolio that does as well as. S N star to as good a factor as possible in the worst possible case is completely solvable.
+
+R N star was called the minimax regret. It's the best factor you can achieve by choosing investor strategy. B hat in the worst possible case. It's a minmax value and it turns out minmax equals maxmin.
+
+This is the value of the game. And that value of the game has a precise solution which is really nice. V sub n is the sum of multinomial coefficients times two to the minus n times the entropy associated with these. And just to give you a feeling for this this is the precise result but you can.
+
+Look at the actual asymptotic subbies to show that this factor is essentially square root of one over n. So we're getting the square root of n result that we are hoping for. And so a corollary is there exists in a universal investment scheme that will come within a factor of square root of n of. S n star in any market whatsoever.
+
+The crash of 1929 the crash of 1987 89, and perhaps even the current. And just to show you that it's an explicit strategy and here it is on day one you put half in each stock. On day two You see what happened in day one and do this calculation. And you see what happened on day one and do this calculation.
+
+You bet these proportions on stocks one and two. There's another way to look at it. You took four tenths of your initial money with the intention of investing it all in stock one on day one and letting it stay in stock one on day two. You took one tenth of your initial money and with the intention of putting it all in stock one on day one and taking those proceeds and putting it all in stock two on day two.
+
+And so you have four separate investors each with their crazy plunging strategies and you add up your wealth at the end of the day and that's what. S N hat will be and that strategy here is the one that. I've spelled out In, from another point of view here same so on. Okay? Before I show you what happens when you apply this to the real market.
+
+I would like to tell you one of the disappointments in investment is sometimes you know something is going to happen. The stock market's going to go up two percent tomorrow and you have cash and you have your ability to invest in. So you put all your money in the market it goes up two percent you've won two pennies for your dollar. So what you would like is a way to amplify that.
+
+Well, there is a way to amplify it. You could buy on margin and you can essentially get four pennies for your dollar by buy buying two units of stock and minus one unit of cash. Similarly, if the market were going down you could do it amplify it. So amplification, and this is some of the new material you know that the stock swings are not going to be more than say, ten percent a day you know the stock vector will be close to the one one one it falls in this cone then it should allow you to invest in the polar cone the dual cone the set of all vectors that form a positive inner product with your cone.
+
+X alpha That way it's self-financing You have the broker who's not going to say oh. I never should have let him do that because now he owes me money and. I can't find him. So if you allow that then you want to solve the same theory again. How do you optimally invest? Well it turns out that if you look at this factor alpha that you assumed for the shape of the.
+
+X alpha cone The X alpha you can find a linear transformation. A such that A times the positive orthant equals. X alpha and A inverse times the positive orthant gives you. B alpha. Those are polar cones So basically, what one does is take the allowed investments and the stocks and put them in canonical form by using the linear transformation.
+
+A and reduce it to a problem in the positive orthant that we've already solved. So the previous theory applies with this simple trick. But you get an amplification factor which is tremendous. Any case, the when you apply that to the alpha cone solve for the minimax regret and you get this simple formula.
+
+And the formula now involves rounding off k over n to the alpha alpha bar interval rather than leaving it unrounded off. And so it's the same essentially the same theory or the same appears to be the same result. All right, now let's have some fun. This is recent behavior. I think I quit this calculation on.
+
+Wednesday of last week October fourteenth, if that's. Wednesday, is it? So this is through. Wednesday and backed it up all the way to. September twenty eighth of the previous year not this year.
+
+So it's thirteen months and look, it was already bad you know, like this frog of the which was about to hit the frog with a wand and, the frog says, come on. I'm already a frog So in any case it was already bad here and then you know what's happened in the last couple of weeks. So how would a conservative min-max strategy do during that period? Well, without showing that yet Here's what the.
+
+S N of B curve looks like. Here's B zero, means stay invest all your money in the. S and P five hundred index And here's. B of one means keep all your money in cash.
+
+Notice one, one, you get your money back. And so the best long only portfolio would have kept all your money in cash during that period and at least you'd have a dollar back. If you put half in each and let it ride you'd get this midpoint. It's too bad you didn't know ahead of time how those thirteen months would have gone or you would have lever armed six you put, it would have gone long six in cash and.
+
+Short seven in S and P five hundred index and, you would have achieved two point three. Well the universal portfolio actually applied strictly to that period would have given you a factor of one point one. So you could have made money during that period. So I, I do want to caution you this period, thirteen months if.
+
+I picked another period like three months you might get. S N hat in fact most of the time you get a. S N hat that's below one but it's above. S N star above what you could do with hindsight.
+
+Okay, now for some comparisons In the general market you have a known distribution. A portfolio strategy that maximizes the growth rate and a growth rate of wealth. In a horse race market in which the market vectors are the basis vectors for the positive orthant all of a sudden you get. Kelly gambling for the optimal investment and you get an entropy rate for the growth rate of wealth.
+
+For wrong distribution and a penalty in growth rate you now get a penalty in, a growth rate of wealth which is a familiar quantity in information theory. It's called the relative entropy or the. Kovac-Leibler information number And that turns out to be the mutual information in the special case of joint distribution. In the general market you maximize the conditional expected log.
+
+And you get a growth rate of wealth here you get an entropy rate for the process for the horse race market. The AEP specializes from a growth rate of wealth to the probability on a sequence and then you get the universal portfolio theory on the general stock market and if instead you had restricted yourself to a horse race market which is essentially a data compression environment you get the same cost of universality on both. And this constant that we came up with for your general market has been come up with by. Starkov in the data compression environment and it's the same constant.
+
+So let me finish with this slide that summarizes what we've been saying that growth optimal isn't simply just a disconnected goal but one that is intimately connected to a number of other goals some of them that seem unrelated by definition, growth optimal is long run optimal but at competitive optimality it's also short run optimal in that you have more money than your opponent would probably have. It has a nice martingale property that brings in some new mathematics and an asymptotic equi-partition property that it has in common with physics and information theory. And a universal achievability which has a counterpart in data compression. Then something completely unrelated like black holes who seem to fit naturally into growth optimality.
+
+And then we find that if growth optimality is too conservative for you for long-only portfolios, then you can achieve an amplification and there's a theory associated with that by going long and short.
