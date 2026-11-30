@@ -271,6 +271,82 @@ def try_piped(u):
 
 
 
+
+INV_FIXED = ["https://inv.nadeko.net", "https://yt.chocolatemoo53.com"]
+
+
+def http_get(url, timeout=15, hdr=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", **(hdr or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def inv_instances():
+    out = list(INV_FIXED)
+    try:
+        lst = json.loads(http_get("https://api.invidious.io/instances.json?pretty=1", timeout=12).decode())
+        for name, meta in lst:
+            if not isinstance(meta, dict):
+                continue
+            uri = meta.get("uri", "")
+            if not uri or not uri.startswith("https"):
+                continue
+            api = (meta.get("api") or True) is not False
+            if api and uri not in out:
+                out.append(uri)
+            if len(out) >= 10:
+                break
+    except Exception as e:
+        log("实例列表拉取失败", e)
+    return out
+
+
+def try_invidious(u):
+    """YouTube 备用通道：Invidious 公共实例（带 local=true 代理，绕过机房 IP 封锁）。"""
+    vid = yt_id(u)
+    if not vid:
+        return [], None
+    for base in inv_instances():
+        base = base.rstrip("/")
+        try:
+            caps = json.loads(http_get(f"{base}/api/v1/captions/{vid}", timeout=12).decode()).get("captions") or []
+        except Exception as e:
+            log(f"invidious {base} 字幕列表失败:", str(e)[:60])
+            caps = []
+        if caps:
+            best = next((c for c in caps if (c.get("languageCode") or "").startswith("en")), None)
+            best = best or next((c for c in caps if (c.get("languageCode") or "").startswith("zh")), None) or caps[0]
+            cu = best.get("url", "")
+            if cu.startswith("/"):
+                cu = base + cu
+            try:
+                raw = http_get(cu, timeout=25).decode("utf-8", "ignore")
+                pathlib.Path("inv.vtt").write_text(raw, encoding="utf-8")
+                cues = parse_vtt("inv.vtt")
+                if cues:
+                    log(f"invidious {base} 字幕成功:", len(cues), best.get("label"))
+                    return cues, None
+            except Exception as e:
+                log(f"invidious {base} 字幕下载失败:", str(e)[:60])
+        # 没字幕 → 取音轨（local=true 走实例代理）
+        try:
+            vj = json.loads(http_get(f"{base}/api/v1/videos/{vid}", timeout=20).decode())
+            auds = [f for f in vj.get("adaptiveFormats", [])
+                    if "audio" in (f.get("type") or "") and f.get("url")]
+            if not auds:
+                continue
+            auds.sort(key=lambda f: f.get("bitrate") or 0, reverse=True)
+            au = auds[0]["url"] + ("&local=true" if "?" in auds[0]["url"] else "?local=true")
+            with urllib.request.urlopen(urllib.request.Request(au, headers={"User-Agent": "Mozilla/5.0"}),
+                                        timeout=180) as resp:
+                pathlib.Path("audio.m4a").write_bytes(resp.read())
+            log(f"invidious {base} 音轨成功:", pathlib.Path("audio.m4a").stat().st_size // 1024, "KB")
+            return [], pathlib.Path("audio.m4a")
+        except Exception as e:
+            log(f"invidious {base} 音轨失败:", str(e)[:60])
+    return [], None
+
+
 def probe(u):
     """一次性诊断：哪些第三方通道在该机房 IP 上真的可用。"""
     import urllib.error
@@ -364,6 +440,11 @@ def main():
             if cues:
                 engine = "yt-transcript-api"
                 log("transcript-api 成功，段数:", len(cues))
+        if not cues and is_youtube(URL):
+            log("试 Invidious 公共实例")
+            cues, audio = try_invidious(URL)
+            if cues:
+                engine = "invidious:subs"
         if not cues:
             info, subfile = try_ytdlp_subs(URL)
             if subfile:
@@ -386,6 +467,8 @@ def main():
                 if audio:
                     log(f"音轨成功 客户端[{client or 'default'}]")
                     break
+        if audio is None and is_youtube(URL):
+            _, audio = try_invidious(URL)
         if audio is None and is_youtube(URL):
             _, audio = try_piped(URL)
         if audio is None:
