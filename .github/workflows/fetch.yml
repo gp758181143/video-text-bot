@@ -1,4 +1,4 @@
-name: 取视频音轨
+name: 取视频文字
 
 on:
   workflow_dispatch:
@@ -7,36 +7,38 @@ on:
         description: "视频链接"
         required: true
         type: string
+      mode:
+        description: "auto=先找字幕 / audio=强制语音识别"
+        required: false
+        default: "auto"
+        type: string
+      model:
+        description: "whisper 模型 tiny/base/small/medium"
+        required: false
+        default: "small"
+        type: string
 
 permissions:
   contents: write
 
+concurrency:
+  group: fetch-video-text
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-
-      - name: 装依赖
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          python3 -m pip install -q -U yt-dlp
-
-      - name: 取字幕 / 音轨
+      - name: 取件
         env:
           TARGET_URL: ${{ inputs.url }}
-        run: python3 fetch_video.py "$TARGET_URL"
-
-      - name: 写回仓库
+          MODE: ${{ inputs.mode }}
+          ASR_MODEL: ${{ inputs.model }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          git config user.name  "video-text-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add out
-          if git diff --cached --quiet; then
-            echo "没有产出"
-            exit 0
-          fi
-          git commit -m "fetch: ${{ inputs.url }}"
-          git push
+          curl -sSL -H "Authorization: Bearer $GITHUB_TOKEN" \
+            "https://raw.githubusercontent.com/${{ github.repository }}/main/fetch_video.py" \
+            -o /tmp/f.py
+          python3 /tmp/f.py
