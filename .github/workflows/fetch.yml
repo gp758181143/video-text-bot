@@ -1,0 +1,42 @@
+name: 取视频音轨
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "视频链接"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 装依赖
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install -q -U yt-dlp
+
+      - name: 取字幕 / 音轨
+        env:
+          TARGET_URL: ${{ inputs.url }}
+        run: python3 fetch_video.py "$TARGET_URL"
+
+      - name: 写回仓库
+        run: |
+          git config user.name  "video-text-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add out
+          if git diff --cached --quiet; then
+            echo "没有产出"
+            exit 0
+          fi
+          git commit -m "fetch: ${{ inputs.url }}"
+          git push
