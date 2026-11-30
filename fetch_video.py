@@ -430,6 +430,13 @@ def main():
 
     info, cues, engine, audio = {}, [], "", None
 
+    if MODE == "env":
+        sh("python3 -V; which python3; python3 -m pip -V")
+        r = sh("python3 -m pip install faster-whisper 2>&1 | tail -25", timeout=900)
+        print("RC", r.returncode)
+        sh("python3 -c 'import faster_whisper, sys; print(\"IMPORT OK\", sys.executable)'")
+        return
+
     if MODE == "probe":
         probe(URL)
         return
