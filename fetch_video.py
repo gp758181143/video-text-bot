@@ -474,7 +474,8 @@ def main():
         if audio is None and not cues:
             for client in ["", "tv", "android_vr", "mweb"]:
                 ea = f'--extractor-args "youtube:player_client={client}"' if client else ""
-                sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist {cookies_args()} {ea} '
+                sh(f'yt-dlp --no-warnings -f "bestaudio/best" --no-playlist '
+                   f'--concurrent-fragments 16 --retries 5 {cookies_args()} {ea} '
                    f'-o "audio.%(ext)s" "{URL}"')
                 audio = next(iter(sorted(pathlib.Path(".").glob("audio.*"))), None)
                 if audio:
@@ -487,7 +488,15 @@ def main():
         if audio is None:
             raise SystemExit("音轨下载失败（该平台在海外机器上也拿不到）")
         log("音频:", audio.name, f"{audio.stat().st_size/1e6:.1f}MB")
-        sh("python3 -m pip install -q --disable-pip-version-check faster-whisper", timeout=900)
+        ok = False
+        for cmd in ["python3 -m pip install --break-system-packages -q faster-whisper",
+                    "python3 -m pip install -q faster-whisper"]:
+            sh(cmd, timeout=900)
+            if sh("python3 -c 'import faster_whisper'").returncode == 0:
+                ok = True
+                break
+        if not ok:
+            raise SystemExit("whisper 装不上")
         from faster_whisper import WhisperModel
         m = WhisperModel(ASR_MODEL, device="cpu", compute_type="int8", cpu_threads=4)
         segs, mi = m.transcribe(str(audio), vad_filter=True, beam_size=1,
