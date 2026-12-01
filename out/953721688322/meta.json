@@ -5,8 +5,8 @@
   "author": "萌面大虾🦐",
   "duration": 4013.081,
   "engine": "whisper-parallel",
-  "parts": 17,
-  "chars": 75254,
-  "words": 12703,
+  "parts": 20,
+  "chars": 72991,
+  "words": 12392,
   "elapsed_s": 0.0
 }
