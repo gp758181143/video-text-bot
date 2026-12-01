@@ -71,7 +71,7 @@ jobs:
           TARGET_URL: ${{ inputs.url }}
           ASR_LANG: ${{ inputs.lang }}
           ASR_MODEL: ${{ inputs.model }}
-          CHUNK_SEC: "400"
+          CHUNK_SEC: "120"
           ASR_MAX: "10"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
