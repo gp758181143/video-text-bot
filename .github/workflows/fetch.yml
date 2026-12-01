@@ -71,8 +71,8 @@ jobs:
           TARGET_URL: ${{ inputs.url }}
           ASR_LANG: ${{ inputs.lang }}
           ASR_MODEL: ${{ inputs.model }}
-          CHUNK_SEC: "200"
-          ASR_MAX: "12"
+          CHUNK_SEC: "120"
+          ASR_MAX: "20"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
-      max-parallel: 12
+      max-parallel: 20
       matrix:
         chunk: ${{ fromJSON(needs.prep.outputs.chunks) }}
     steps:
