@@ -119,7 +119,7 @@ def stage_prep():
     venv = "/tmp/venv"
     sh(f"python3 -m venv {venv}", timeout=300)
     sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
-    sh(f'{venv}/bin/pip install -q "av<16" numpy', timeout=600)
+    sh(f'{venv}/bin/pip install -q "av<16" numpy faster-whisper', timeout=900)
     pathlib.Path("decode.py").write_text('''
 import sys, wave, pathlib
 import av
@@ -162,6 +162,26 @@ print(f"DUR {dur:.1f} N {n} PER {dur/n:.1f}")
     pathlib.Path("chunks/index.json").write_text(json.dumps(list(range(n))), encoding="utf-8")
     log("切片完成:", n, "片，每片约", round(dur / n, 1), "秒")
 
+    # 3) 预下载 ASR 模型，随 artifact 分发（省掉每个并行 job 各下一遍模型）
+    mpath = pathlib.Path("/tmp/model"); mpath.mkdir(exist_ok=True)
+    pathlib.Path("dl_model.py").write_text('''
+import sys, shutil, pathlib
+name, dst = sys.argv[1], sys.argv[2]
+try:
+    from faster_whisper.utils import download_model
+    p = download_model(name, cache_dir="/tmp/hfcache")
+    for f in pathlib.Path(p).rglob("*"):
+        if f.is_file(): shutil.copy2(f, dst)
+    print("MODEL_OK", p)
+except Exception as e:
+    print("MODEL_FAIL", str(e)[:200])
+''')
+    want = MODEL or ("distil-small.en" if LANG == "en" else "small")
+    sh(f'{venv}/bin/python dl_model.py "{want}" "{mpath}"', timeout=900)
+    if not any(mpath.iterdir()):
+        sh(f'{venv}/bin/python dl_model.py "small" "{mpath}"', timeout=900)
+    log("模型预下载完成:", want, "文件数", len(list(mpath.iterdir())))
+
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as f:
@@ -203,12 +223,13 @@ def stage_asr():
     sh(f"python3 -m venv {venv}", timeout=300)
     sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
     sh(f"{venv}/bin/pip install -q faster-whisper 'av<16'", timeout=600)
-    model = MODEL or "small"
+    model = "/tmp/model" if pathlib.Path("/tmp/model/model.bin").exists() else (MODEL or "small")
     pathlib.Path("run_asr.py").write_text('''
 import json, sys
 from faster_whisper import WhisperModel
 wav, model, lang = sys.argv[1], sys.argv[2], sys.argv[3]
-m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=4)
+import os
+m = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=min(4, os.cpu_count() or 1))
 kw = {} if lang == "auto" else {"language": lang}
 segs, info = m.transcribe(wav, vad_filter=False, beam_size=1, condition_on_previous_text=False, **kw)
 out = [s.text.strip() for s in segs if s.text.strip()]
