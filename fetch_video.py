@@ -446,7 +446,7 @@ def main():
         probe(URL)
         return
 
-    if MODE == "auto":
+    if MODE in ("auto", "subs"):
         if is_youtube(URL):
             cues = try_transcript_api(URL)          # 最快：官方字幕接口
             if cues:
@@ -468,7 +468,7 @@ def main():
             if cues:
                 engine = "piped:subs"
 
-    if not cues:
+    if not cues and MODE != "subs":
         log("走音轨 + 语音识别")
         if audio is None and is_youtube(URL):
             c2, a2 = try_invidious(URL)      # YouTube 先走实例代理，避开被封的机房 IP
