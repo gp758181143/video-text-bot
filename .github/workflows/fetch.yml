@@ -8,12 +8,12 @@ on:
         required: true
         type: string
       mode:
-        description: "auto=取字幕（快） / audio=并行语音识别"
+        description: "auto=先试字幕，失败自动并行识别 / audio=直接并行识别"
         required: false
         default: "auto"
         type: string
       model:
-        description: "whisper 模型（留空自动：en→base.en，其他→small）"
+        description: "whisper 模型（留空自动：en→distil-small.en，其他→small）"
         required: false
         default: ""
         type: string
@@ -27,8 +27,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: fetch-video-text
-  cancel-in-progress: false
+  group: video-text-${{ github.run_id }}
+  cancel-in-progress: true
 
 env:
   SCRIPTS: https://raw.githubusercontent.com
@@ -37,12 +37,16 @@ jobs:
   fast:
     if: inputs.mode == 'auto'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
+    continue-on-error: true
+    outputs:
+      found: ${{ steps.subs.outcome == 'success' && 'true' || 'false' }}
     steps:
-      - name: 取字幕
+      - name: 试取字幕（不下载音轨）
+        id: subs
         env:
           TARGET_URL: ${{ inputs.url }}
-          MODE: auto
+          MODE: subs
           ASR_MODEL: ${{ inputs.model }}
           ASR_LANG: ${{ inputs.lang }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,7 +57,8 @@ jobs:
           python3 /tmp/f.py
 
   prep:
-    if: inputs.mode == 'audio'
+    needs: fast
+    if: always() && (inputs.mode == 'audio' || needs.fast.outputs.found == 'false')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -65,7 +70,8 @@ jobs:
           STAGE: prep
           TARGET_URL: ${{ inputs.url }}
           ASR_LANG: ${{ inputs.lang }}
-          CHUNK_SEC: "240"
+          ASR_MODEL: ${{ inputs.model }}
+          CHUNK_SEC: "120"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
@@ -77,9 +83,15 @@ jobs:
           name: chunks
           path: /tmp/work/chunks
           retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: model
+          path: /tmp/model
+          retention-days: 1
 
   asr:
     needs: prep
+    if: needs.prep.outputs.chunks != ''
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
@@ -91,6 +103,10 @@ jobs:
         with:
           name: chunks
           path: /tmp/work/chunks
+      - uses: actions/download-artifact@v4
+        with:
+          name: model
+          path: /tmp/model
       - name: 识别第 ${{ matrix.chunk }} 片
         env:
           STAGE: asr
