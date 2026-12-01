@@ -141,7 +141,7 @@ with av.open(src) as container:
         pcm += fb(f)
 total = len(pcm) // 2
 dur = total / 16000
-n = max(1, min(ASR_MAX, -(-int(dur) // chunk_sec)))
+n = max(1, min(int(__import__("os").environ.get("ASR_MAX", "20")), -(-int(dur) // chunk_sec)))
 per = -(-total // n)
 pathlib.Path("chunks").mkdir(exist_ok=True)
 for i in range(n):
