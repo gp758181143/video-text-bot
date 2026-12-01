@@ -21,7 +21,7 @@ IDX  = os.environ.get("CHUNK_INDEX", "0")
 LANG = os.environ.get("ASR_LANG", "auto").lower()
 MODEL = os.environ.get("ASR_MODEL", "")
 CHUNK_SEC = int(os.environ.get("CHUNK_SEC", "200"))
-ASR_MAX = int(os.environ.get("ASR_MAX", "12"))
+ASR_MAX = int(os.environ.get("ASR_MAX", "20"))
 T0 = time.time()
 HDRS = {"Authorization": f"Bearer {TOK}", "Accept": "application/vnd.github+json",
         "User-Agent": "video-text-bot"}
@@ -141,7 +141,7 @@ with av.open(src) as container:
         pcm += fb(f)
 total = len(pcm) // 2
 dur = total / 16000
-n = max(1, min(int(__import__("os").environ.get("ASR_MAX", "12")), -(-int(dur) // chunk_sec)))
+n = max(1, min(ASR_MAX, -(-int(dur) // chunk_sec)))
 per = -(-total // n)
 pathlib.Path("chunks").mkdir(exist_ok=True)
 for i in range(n):
@@ -217,6 +217,7 @@ def inv_audio():
 def stage_asr():
     work = pathlib.Path("/tmp/work"); work.mkdir(exist_ok=True); os.chdir(work)
     i = int(IDX)
+    log("CPUS", os.cpu_count())
     wav = pathlib.Path(f"chunks/chunk_{i:03d}.wav")
     if not wav.exists():
         raise SystemExit(f"缺切片 {wav}")
