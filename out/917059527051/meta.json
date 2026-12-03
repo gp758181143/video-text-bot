@@ -6,7 +6,7 @@
   "duration": 4006.719,
   "engine": "whisper-parallel",
   "parts": 10,
-  "chars": 100614,
-  "words": 18604,
+  "chars": 102354,
+  "words": 18998,
   "elapsed_s": 0.0
 }
