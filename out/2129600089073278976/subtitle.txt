@@ -1,0 +1,337 @@
+Thank you Hi I guess we get to spend an hour or so together today and most of the time. I wanted to spend just talking about what you want to talk and answering some questions but. I I thought if you wanted I'd take about ten minutes or fifteen minutes up front and tell you what we're doing it next and why the world might need another computer company. Is that something do you guys think about these things?
+
+Okay I thought I'd tell you about some of our mistakes maybe that would be more useful but we have a lot of scar tissue. We there's a really interesting book that was written by a guy named. Paul Strassman and Paul has one of the more interesting jobs on the planet. He's this chief information officer CIO of a very large organization called the.
+
+Pentagon They really understand software there I had a conversation with him not too long ago and he said the lesson from the. Gulf War was that the best software will win the war. And so they're trying to do a lot of work in the software area. He wrote a book though, before he got this job called.
+
+The Business Value of Computers It's rather thick, and it's not good bedtime reading but you can plow through it and there's some incredible stuff in it. And he asked two questions in particular. One was he surveyed a bunch of companies from not very successful all the way up to really successful. And there's somebody taking notes here And he asked.
+
+He asked how much they spent on information technology as a percentage of revenues. And he got a very counterintuitive answer right? You'd think that either the really successful companies would either spend more or less than the not successful companies depending on your theory. But it was exactly the same They all spent about 2% of revenues on information technology.
+
+And he found this curious and so he asked another question. How do they spend their money? And he found out that the the really successful ones or actually let's start with the not so successful ones as we, success increases, and dollars increase he found out that the not so successful ones spent the majority of their money on management productivity and the more successful ones spent the majority of their money on operational productivity applications right? Now, this was not very pleasant for me to read because. I spent the first ten years of my life on management productivity which was.
+
+PCs right? PCs and Macs never attacked operational productivity. They just attacked management productivity Why is that? Because you can't go down to your local computer store and buy an app that will help you do stock trading run a hospital, or will help you in whatever operational part of your business you wanna automate right? Unless you're a very very small business then you could run some accounting packages.
+
+But other than that if you were a medium-sized or large business these things never attacked operational productivity. So, we zoom out and we say how have people attacked operational productivity with information technology? Well, in the sixties they bought a mainframe and they got some terminals and a bunch of. COBOL programmers and they wrote a few apps.
+
+And most of them were kinda backroom apps. And it sort of worked for the very few that could afford to do this. In the seventies, they got a mainframe and some terminals and they did the same thing and a few of them got a few mini computers and terminals and tried to do a little cheaper. In the eighties nothing changed. Mainframe and terminals minis and terminals until maybe about two or three years ago.
+
+What happened two or three years ago was that the front office started to realize that they needed operational apps so bad that they couldn't depend on on the. MIS folks anymore They started taking life into their own hands. And working with, sometimes working with the. MIS folks to start downsizing and getting some servers and running some industry standard databases like.
+
+Sybase or Oracle in the servers and making a little local area network and getting maybe some. Sun workstations and spending about two years writing some mission critical operational applications like trading apps for. Wall Street perfect example And it kinda worked. And the reason that they needed to do this was because more and more they were discovering that things like new products required a a custom operational application.
+
+An example if you're in financial services and you come up with a new product it's only three things. It's an idea, it's a sales force and it's a custom app to bang on databases to make the product real to do the mortgage swaps or whatever it is you wanna do. Without the app you don't have a product. And so there's been a increasing buildup of demand from the front parts of corporations to create more and more and more of these operational applications.
+
+And I think it's gonna get to the point where this becomes fairly clear that this is the next big revolution in desktop computing is to create these op to attack the operational productivity and as we start to re-engineer the way we do things automate a lot of this in custom applications. Sounds a little strange now to most people. Sounds like desktop publishing did in 1985. Nobody knew what it was everybody thought it was kind of a strange vertical thing over there but my guess is it's pretty horizontal.
+
+And we're attacking vertical markets now that know they want this and it's going extremely well. Sun is the only company that's really had any success at this and we're knocking them out of the box because we came up with this software called. NextStep which lets you build apps five to ten times faster than anything anyone's ever seen. And after you build them they're deployable and usable by mere mortals cause it's really easy to use this computer.
+
+And you can interoperate your custom apps seamlessly with a bunch of off-the-shelf productivity apps. So we go to these companies that use. Suns and take two years to write their apps or are thinking about using. Suns and they can write their apps in about ninety days on a.
+
+Next Now, if you're on Wall Street and you can write you can create a new product in ninety days versus your competitor in two years that's eight new products you can field for their every one. And you can start to see the competitive advantage that can be created this way. Now we had no idea that we were any good at this when we started. Next A lot of times you don't know what your competitive advantage is when you launch a new product let me give you a historical example.
+
+When we created the how many of you guys use. Macs? Good How many of you have seen a. Next? Oh, that's, how many of you use a. Next? Oh, that's not so bad we'd like to change that ratio.
+
+We're on the right track anyway We, when we started, when we did the. Macintosh we never anticipated desktop publishing when we created the. Mac Sounds funny cause that turned out to be the. Mac's compelling advantage right? The thing that it did not one and a half or two times better than everything else but, you know four or five times better than anything else where you had to have one.
+
+We never anticipated it. We anticipated bitmap displays and laser printers but we never thought about. PageMaker or that whole industry really coming down to the desktop. Maybe we weren't smart enough But we were smart enough to see it start to happen nine to twelve months later. And we changed our entire marketing and business strategy to focus on desktop publishing and it became the.
+
+Trojan horse that eventually got the Mac into corporate. America where it could show its owners all the other wonderful things it could do. Likewise, when we created NextStep this revolutionary object-oriented software that we have our target customer coming from the. PC world where shrink-wrapped apps were king was.
+
+Lotus and Adobe and WordPerfect and all the shrink-wrapped apps developers. And the purpose was to let them create their apps five to ten times faster these shrink-wrapped apps. And it worked We have a ton of shrink-wrapped apps now best of breed in almost every category. But it wasn't till early in ninety one early last year a little over a year ago that some really big companies came to us and said you don't understand what you've got the same software that allows lotus to create their apps five to ten times faster is letting us build our in house mission critical apps five to ten times faster and this is the biggest problem we've had this is a huge problem for every big company and almost all medium sized companies and you have the solution in your hands and you dummies don't even know it and it took em about three months before we finally heard it and last summer we changed our whole sales and marketing strategy around to focus on that and it's taken off like a rocket and we grew about four x last year and probably grow about two x this year and our customer list is is now.
+
+Very very strong and growing like crazy. We just got back from spending a few days in. D.C. and in New York we're talking to customers we only dreamed of talking to a year ago. So that's what we do And, our arch enemy's son they want to kill us which is good.
+
+They they should try to do that as soon as possible because the sooner they do it the cheaper it will be for them. But they won't s- I think it's gone past the point where it's possible. And they can't, the, the greatest thing is hardware is really hardware churns every eighteen months. It's pretty impossible to get a sustainable competitive advantage from hardware if you're lucky you can make something one and a half or two times as good as your competitor which probably isn't enough to be quite a competitive advantage and it only lasts for six months.
+
+But software seems to take a lot longer for people to catch up with. I watched Microsoft take eight or nine years to catch up with the. Mac and it's arguable whether they've even caught up it takes a long time and we think that the soonest we're gonna have a true competitor is probably four to five years. So we've got that amount of time to grow ourselves a one to two billion dollar company so that we can compete with them on scale.
+
+See today we can't compete with them on scale. We never have as many salespeople as they do as. Sun does we don't have the ad budgets that they do so we've gotta have a better product. Assuming, and I hope we always have a better product and.
+
+I think we can but I'd also like to be able to at least give them a run for their money on scale. So we've got the next three to four years to run really fast so that by the time they even get close to having a competitive product we're at a large enough scale to where we can start to compete with them. And that's what we're doing with our lives right now. Spending a lot of time with customers spending a lot of time making.
+
+Next Step better And, that kind of thing. So is it that's the strategic basis of what we do. Does that make any sense to you? have you run across the concept of sort of operational custom applications at all? I mean, you guys most of you have come from companies where you've had work experience right?
+
+And you've all done that So do you do you have this problem in the companies you've come from of a lot of pressure to write these operational custom applications and hardly anything coming out of the spigot to satisfy this thirst? Yeah How many of you from Wall. Street? Good How many of you are from manufacturing companies? Oh, excellent Where, where are the rest of you from?
+
+Cons, oh, how many from consulting? Oh, that's bad. Yeah. A mind is too important to waste. You should do something The only consultants. I've seen that I think are truly useful are the ones that help us sell our computers.
+
+But other than that no, seriously, I,. I I don't think there's anything inherently evil in consulting. I think that I think that without without owning something, over an extended period of time like a few years. Where one has a chance to take responsibility for one's recommendations where one has to see one's recommendations through all action stages and accumulate scar tissue for the mistakes and pick oneself up off the ground and dust oneself off one learns a fraction of what one can.
+
+What you're you're coming in and making recommendations and not owning the results not owning the implementation. I think is, is, a fraction of the of the value and a fraction of the opportunity to learn and get better. And so what, what you you do get a broad cut at companies but it's very thin. It's like a picture of a I would,.
+
+I could use I'm a vegetarian, so. I won't use steak but it's like a picture of a of a banana it, you might get a very accurate picture but it's only two dimensional. And without the experience of actually doing it you never get three dimensional. So you might have a lot of pictures on your walls.
+
+You can show it off to your friends. You can say oh, look, I've worked in bananas. I've worked in peaches. I've worked in grapes. But you never really taste it And, and.
+
+I think that that, that's, that's what. I think You're also a variable expense and in hard times you find yourself variable right? Yes Right. Very good question I'm gonna generalize your question. Why don't we just become a software company right?
+
+Some very good questions the subtle question. I'm gonna try to go through some several things and,. Sorry if I jump around We got a lot of requests from customers last year that they would love to see. Next Step on other platforms and primarily.
+
+Intel-based platforms like the 486 So we decided to do just that and we have ported. Next Step to the 486 and we're finishing it now and it'll ship in the. September-October timeframe And it's exactly the same stuff we run on our own computer. And same apps, same user interface, same training, same development environment and we're gonna sell it for $9.95 and we're.
+
+OEMing it to a bunch of companies whose names you'll recognize quite easily and. OEMing it to them at a much cheaper price. And everybody's coming out of the woodwork to help us. We're getting help from Novell we're getting help from all the developers.
+
+Intel's really helping us and they really want us to succeed. Why is that? Right They all want to make sure that there's a choice out there and they're all really scared about. Microsoft And they see Next Step as the only thing on the horizon that can challenge. Microsoft and system software for the next several years.
+
+So we're enjoying, a lot of help and, you know, boy, we need it, so that's good. Now we've also had a lot of requests from companies to port. Next Step to other platforms and we're talking to some of those companies right now. Now, Sun we got a lot of requests from.
+
+Sun customers to port Next Step to. Sun So a lot of them are saying look, we, we may not want to buy them anymore but we already bought 500 and we don't want to throw them in the bay. So can we put your software on them? Because Sun's falling behind in software Now.
+
+Sun says they'd rather stick needles in their eyes than help us do this. That's a quote And so we're evaluating right now which will be worse for. Sun if we port it or if we don't. And since we're fairly since we're fairly customer driven we'll probably end up doing what the customers ask us to do cause we wanna make them happy.
+
+Now, this leads one into the question well, this leads one into the question should we just be a software company? And we think the answer is no. We think we should be a software company and a hardware company. In making the decision to put NextStep on more than our own platforms we clearly decided that we will sell less than a hundred percent of the.
+
+NextStep hardware However we think that the marketplace will grow and we will sell more absolute hardware. And secondly the charter of our hardware division is to make the best. NextStep hardware Might not be the cheapest might not be this might not be that but we think all in all we can make the best stuff. And I would love it nothing better than if someday we only sold twenty or twenty-five percent of the.
+
+NextStep hardware But I still think that's a w- billion dollar plus hardware business and. I'll get into one other hardware related reason in a minute. I have, there's some things I can't talk about here. It's, I'm, in addition to that if you look at how we sell our computers right now we have a sales force in the.
+
+US of about 130 professionals in the field out selling next computers. They spend 90% of their time selling next step software and then 10% of their time selling the hardware. In other words if they can get the customer to buy into next step then they're gonna sell the hardware cause right now we have the only hardware it runs on. So they are out there selling next step right now.
+
+And this is what is required to launch a new innovative product. The current distribution channels for the computer industry over the last several years have lost their ability to create demand. They can fulfill demand but they can't create it. If a new product comes out you're lucky if you can find somebody at the computer store that even knows how to demo it right?
+
+So the more innovative the product is the more revolutionary it is and not just an incremental improvement the more you're stuck because the existing channel's only fulfilling demand. Matter of fact it's getting so bad that it's getting wiped out because there are more efficient channels to fulfill demand like the telephone and. Federal Express So we're seeing that the channel become condensed on its way to. I think, just telebusiness So how does one bring innovation to the marketplace?
+
+We believe the only way we know how to do it right now is with a direct sales force out there in front of customers showing them the products in the environment of their own problems and discussing how those problems can be mated with these solutions. A software-only company could never afford to field a direct sales force. With average selling prices of $500 a software package you could never afford 130 professionals in the field. With an average selling price of $5,000 you can.
+
+And that's why I don't think we're gonna see any more system software companies succeed. I don't think it's possible to fund the effort to educate the market about a revolutionary product with. ASPs that low And if it's not a revolutionary product. I don't think the company can succeed.
+
+So our strategy has been that we've got to be a hardware company. In order to make our software business succeed. And we think we can do really well at both of them. I know that's a long answer but, it's a complex problem too.
+
+Yes Sure if you ask us who our competitors are we'll say really three things. Three, one is Sun Solaris software the other is. Microsoft and the third is Taligent Let's take them in that order. Sun For a while had a software value added because they had the best.
+
+Unix in the marketplace but the market's moved way beyond that and unfortunately. Sun hasn't So their software's falling further and further behind and we while we take them very seriously we don't think. Solaris is going to be much competition. It's not doesn't have an object in it and, and it's pretty much what they have today.
+
+Microsoft is doing NT which is their sort of second attempt at a. Unix wannabe And that's great and I think it'll be better than the last one which was. OS2 but fundamentally it's just an operating system. It's better plumbing for Windows That's a good way of thinking of it.
+
+Unfortunately, you're still stuck with Windows in all of its glory including. The worst development environment that's ever been invented. And so we don't think that this is really going to present a challenge to what we're going after which are these mission critical custom apps because the development environment is horrendous it's not object oriented and even with the better plumbing we think it will be widely rejected for what we do in terms of. Taligent Taligent represents the first true competitor that we could have.
+
+They're going to ship a product around 1995 if, if they execute to their plans. And I think if they if they do execute to their plans and work really hard by about the mid nineties they'll have roughly what we have today. And that, that's not meant as a joke it still means we have to run very hard because they're, they they will have a lot of resources at their disposal. I think there's a lot of questions as to whether they will ever ship a product.
+
+I think they're a few years away from having something running on. But we take them very seriously Now they've helped us enormously because they've blessed object-oriented programming. And right now we're the only folks that have it and will be for the next three four years. So if we can't compete with Taligent it's probably because we've shot ourselves in the foot.
+
+You couldn't ask for something better IBM and. Apple saying these guys are right on track come back in five years and we'll have it too. It's great And, and so the ball's in our court. Yeah Yes, back Well, let's get our terminology straight.
+
+We look at NextStep as an operating environment much more than an operating system. The Unix, which is our operating system is ten percent of. NextStep So in these modern operating environments when you develop a custom app in. NextStep it doesn't run on the Mac or on.
+
+Windows Can't. You need all the objects that come with. NextStep to make it work And and let me go into a little detail there. How many of you are technical here? A lot. Okay, great Well, we've discovered something.
+
+You don't write code any faster in. NextStep than you do in any other operating and development environment that we know of. However, to do a particular app on average you write about twenty percent of the code that you do in any other development environment we know of. About twenty percent of the code than in.
+
+Sun or in anything else So the code that's the fastest to write the code that's the easiest to maintain and the code that never breaks is the code you don't write. So that's our strategy write a lot less code. And one of the ways the way we do this is we enable the developer to use a lot of objects that others have written. We ship six years worth of objects with.
+
+Next Step You can create your own objects for your own company and then reuse them around your developers and there's now independent third party companies not selling system software not selling applications, but selling objects. There's about a, not quite ten of them and it's starting and. I think it's gonna be a very big thing. So in order to deliver these apps that are created on.
+
+Next Step you have to have Next. Step so they can run on top and take advantage of this rich community of objects. And that's why we're porting Next Step to the 486. That's why you'll see Next Step running on several hardware platforms.
+
+And will there be a fracturing if you will? Sure To some extent there will and. I, I, I tend to look at it as a a transition. Was there a fracturing when Mac came out?
+
+Yes And there's been more of a transition as people either move to. Mac or in the case of Windows adopt what's good about the. Mac Same thing's gonna happen here We believe very strongly that the benefits from these object-oriented environments not only just rapid development but a much richer user environment. If you use a Next it's a lot nicer than a.
+
+Mac or a PC even if you never developed an app. Other environments will absorb some of those breakthroughs and more and more people will use. Next Step and things will tend to balance themselves out over time but there will be a transition. And our goal is to make sure we're part of it.
+
+Yeah Good question If our business strategy says that we do a lot of things well but the tip of our arrow or our. Trojan horse which is getting us into these large and medium-sized accounts is our custom application development ability then our growth is going to be paced among other things by. The development community available to these companies to develop these apps right? Now even though we have shrunk the development time down to a fraction of what it was still, without developers out there we're not gonna win.
+
+Fortunately, most companies, have really increased the staffs of good people in their. IS departments dramatically in the last several years last four or five years. There's now really bright people who know something about computer science in. IS departments And most of the industries we talk to whether they're healthcare, financial services, even law enforcement, places like that have on-site developers in their.
+
+IS teams If not there's starting to become a lot of. VARs and people out there that we're using in. LA or in New York where I just was we probably have about ten independent third-party companies helping parts of. Wall Street develop things So I think that's not gonna be a stumbling block.
+
+My personal opinion is the number of people in applications development is shrinking. It exploded in the eighties with PCs but now that industry is consolidating. It's consolidating down to very few companies and there's a lot of excess people out there that. I think are starting to get channeled into some of these other areas.
+
+So, so far it hasn't been a problem but if, you know, if you want to do that please call us and tell us cause we always need more. So what are you guys all gonna do when you get out of here? You gonna go back to your companies? Is that how many are you gonna go back?
+
+How many aren't gonna go back? What are you gonna do? Well, yeah I think we always have jobs for really smart technical people you know, technically based people and you guys are getting a great business education here. Yeah, we'd love to talk to all of you. Yeah, yes, sir Go ahead Well, these are deep questions.
+
+I tell you, I, I've obviously thought about this a lot and. I, I don't want to get into it too much but. I will say that that, I think everybody lost. I think I lost and I have wanted to spend my life there.
+
+I think Apple lost I think customers lost. And having said all that so what? You go on You know, it's not as bad as a lot of things. It's not as bad as you know, losing your arm.
+
+Right? So people go on and companies go on and. I think Apple I'm very happy every time. Apple ships a Mac Makes me very, very happy. I think the power books are decent products.
+
+I, I like em But Apple has been struggling the last few years. They've been having a real struggle with who they want to be and, and this is nothing new. We've always had that That was part of what kept. Apple alive I think And there were two camps within.
+
+Apple Camp one wanted to be the next serious computer company and camp two wanted to sort of be the. Sony of computers And that struggling, I think was somewhat tearing. Apple apart And fortunately, the Sony guys have won. They've kind of decided to go be the the.
+
+Sony of computers. And so the power books are pretty good but the. Quadras, you know, suck wind right now the high-end stuff. And they're abdicating, they're basically not putting a lot of resources onto the power users on desktops. And they've they've put most of their best people now the portables and on consumer products that they're going to be coming out with.
+
+And I think they'll do very well at that. Now there's a problem in there in that. If you look at the consumer products that sell over a million a year you can count them on a few hands right? It turns out there's not I mean, consumer electronics products, not like toothbrushes, but, but electronics products.
+
+And so let's assume they have one of those right, or two of those. Let's say they have a product that sells two million a year at a at a five hundred dollar. ASP to them so it sells to the consumer you know, seven ninety five or something like that. That, that's a hundred, that's what, a billion dollars, right?
+
+Two million a year five hundred bucks a piece it's a billion dollars. They still have to get the other seven billion of revenue somewhere. So it's gonna be an interesting transition as the. ASPs get lower The volumes have to get much much higher and you run into some scale issues when you look out at the consumer electronics industry.
+
+Not that it's not possible and I think it's gonna be really interesting to watch. And we also see a lot of that's not quite that clarity of movement but some movement in the. Windows and and, and PC world, again towards taking what they have now and making it portable but not giving the top third of the market more power. You know System 7 on the Mac was supposed to be the second coming and it wasn't.
+
+It turned out to be you know, an incremental improvement. OS 2 was supposed to take us into new dimensions and it turned out to be a complete failure and they're gonna throw another hundred million dollars after it just to make sure you all know about it and so there's a third of those desktops out there the users and the people that wanna deploy more sophisticated apps are they're in the desert wanting something to drink. And I think there's a tremendous opportunity to give them some solutions. And that doesn't mean that Apple's not gonna be successful it just means they're gonna go off in another direction.
+
+Do what who knows what would have happened you know had had all this not happened so yes you talked about the next products. I wonder if you thought about the management at management and if you see it changing at all as you as you hope go from a hundred and twenty million dollar company to a one billion dollar company sure yeah we've we've done a lot in the last year the most significant things we did were one we hired this guy right here mike slade is our. V P of marketing he spent stand up and he's cheap too and. And Mike Mike spent, seven or eight years at.
+
+Microsoft and, I originally met him he was the product manager for. Excel when it first came out and ended up running big pieces of marketing for. Microsoft. So Mike runs all the marketing at. Next and Mike came in to Next just about the time when we were finally hearing what these big companies were saying about mission-critical custom apps.
+
+And so we've worked very closely together to redefine the marketing strategy of the company and. Mike has done just a superb job at that. The second, big thing we did was about three months ago a little over three months ago we consolidated our hardware design engineering, our manufacturing, our worldwide distribution and hardware service all into one chunk called the hardware division. So from cradle to grave they have hardware responsibility and we're in the process of forming the software division right now.
+
+So that We're all still under the same roof but we have clarity about the fact that we've got to make two businesses successful the third thing that we did was and, and we have a really great person running that. Rich Page who's one of the founders of. Next He's doing a great job running that we hired a new. CFO recently Marcel Ghani He's from Intel, spent, spent twelve years at.
+
+Intel doing some pretty interesting jobs. He ran all of finance for. Europe He ran all of internal audit for the board. He ran all of manufacturing planning and scheduling for a while and things like that. He's a pretty good guy Went to.
+
+Cyprus for a year and a half and then came to. Next and he's, he's great and then recently, matter of fact, about last week. I hired a, chief operating officer a guy named. Peter Van Kylenburg and Peter is Someone.
+
+I first met when we were looking for an executive vice president of sales and marketing and he turned me down for the job and we subsequently decided not to hire that position. And I've been chasing him for the last year and a half almost. He's really good. He he spent a lot of time at. TI has run Europe and about three years ago went to a company called.
+
+Mercury Communications in England They're the MCI of the. UK and turned that company around to about two billion dollars and then was promoted to run half of cable and wire or half of. Mercury's parent company Cable and Wireless, and was running they're about six billion dollars. And, he went there when he thought that communications and computing were gonna kinda come together but never happened.
+
+And he figured out that his real love is in the computer business. He's very very good operationally So, that's just happened last week. It seems like all the good people. I really wanna hire it seems to take me a year to hire em.
+
+And it's always been that way even at. Apple. Some of the best technical people or whoever it always seemed to take me like a year to pry them out of. HP or wherever And it took me it took me over a year to hire. I think Mike has the award you're about a year and a half and they're all worth it what happens is.
+
+I usually meet somebody that is really good. I think is very very good, and you can't get em and then you go try to find other people and you, nobody measures up, you know when you meet somebody that good just, you always compare them as one person and you you know you're gonna be settling for second best if you compromise. And I've always found it best not to compromise and just keep chipping away. So, so I think we're we're doing quite a bit.
+
+Feels like we're running a company a lot better now than we ever have. We've definitely made our share of mistakes. Yeah I'll give you a global answer then we can descend into some details. I believe that you can use the concept of techno-technology windows opening you know, and then eventually closing.
+
+But, and what I mean by that is enough technology usually from fairly diverse places comes together and makes something that's a quantum leap forward possible. And it doesn't come out of nowhere. If you poke around the labs and you hang around you know, the media lab here at. MIT and other places you can kind of get a feel for some of those things.
+
+And usually they're not quite possible but all of a sudden you start to sense things coming together and the planets lining up to where this is now possible or barely possible. And a window opens up And it usually takes around my experience anyway in my life has been it takes around five years to create a commercial product that takes advantage of that technical window opening up. Sometimes you start before the window's quite open and you can't get through it and you push it up and you push it up. Sometimes it just takes a lot of work.
+
+Took that long, you know, with the. Apple two took that long with the. Mac you know, took a Lisa along the way hundred million dollars. It takes a while it's a lot expensive to push those windows open.
+
+It's, and in our case you know, our first product failed. We came out with this cube and we sold ten thousand of them. Why? Because we weren't quite there yet and we made some mistakes along the way and we had to course correct. You know, Macintosh was a course correction off the.
+
+Lisa So with Apple two and three we did it in reverse. But the It takes around five years or some number of years like that to to to realize that window opening and then it seems to take about another five years to really exploit it in the marketplace and and let me give you some examples in from my life apple two lasted fifteen years fifteen years the hardware churned but basically it was the same for fifteen years. D O you know D O S just passed ten years. I don't think anyone would disagree that it's gonna easily last another five right unfortunately and mac you know mac is eight years old right no question it's gonna last another four or five years right these things are hard it's not they don't last because it's convenient or even because it's economic they last cause they're really this is hard stuff to do and so when.
+
+We are pushing that window open I think with our current generation of products we finally got the window open. After six years, it's open We've got an extremely elegant implementation and we've got five years of work to do to exploit it in the marketplace. And when, you know, we'll peak in five years. Five years, we'll all sit around and say okay it's time to get started on the next.
+
+It's time to get going on the next thing maybe four years from now. But we've got a lot of work ahead of us just to move this thing out and educate the market and continue to refine it based on market feedback. So everything I know about technology windows that are open or just about is in. NextStep or we're working on it in the labs.
+
+And these things generally don't come along independently. They kind of clumps of them come together has been my experience. So the things that aren't in there right now. That I can talk about there's some video stuff that's really interesting that's gonna be integrated in there's some security stuff that's really fascinating that's integrating in but most of the core technology's in there.
+
+Products are getting smaller and portable products are getting much much faster, but these things are well known. You know, the products that we can put on that we can give to you in the next in the next year or two are are gonna be running at speeds that. I find hard to believe and I've been doing this for a while. So I, I think the window's open and.
+
+I think object-oriented technology is the biggest technical breakthrough. I have seen since the early eighties with with, graphical user interfaces. And I think it's bigger actually It will prove to be bigger over time. Yes If you're a software company well, the.
+
+Microsoft's made it easy Yeah, oh, sorry. The question is if you're a software company should you develop apps or should you develop objects and tools? And see the software industry with Microsoft and. Lotus and were perfect made it real easy.
+
+Unless you've got twenty or thirty million dollars burning a hole in your pocket so you can go out and hire a few hundred people to develop what it takes to develop one of these polished shrink-wrapped apps on. Mac or on Windows then you don't have much of a choice. There's not a real opportunity there to if you, assuming you had the best spreadsheet today you could easily spend fifty million dollars marketing it before you'd be breaking even selling it because of just how expensive it is to market a product today. Right Well, assume that you have a breakthrough spreadsheet.
+
+Again, on mainstream platforms, it'll take you fifty million fifty million dollars to just rise above the noise noise level and market it. So what the brightest people I know of today are doing is they're writing objects. They're writing hunks of things that other developers are gonna use to build apps and they're going where where everybody isn't. And that's, I think gonna be the next new thing.
+
+Yeah I think your question is what is our philosophy on marketing our products to higher education? well, we started off selling only to higher education which, which arguably was a mistake. And but we've done really well there and our hearts are there and we sold a lot of. Macintoshes there too when we were at. Apple And I, I think it's a no-brainer.
+
+I think you take your products you discount them as heavily as you can you sell them into higher education. Higher education's a wonderful place to give you great feedback about how to make your products better and what's wrong with them and it's a great place to educate. Bright people that you can hire and that your customers can hire when when they graduate. So we do exactly that We have.
+
+I think we're sold on about 350 campuses in the. United States We are clearly the number one selling workstation across the. US and we're the number two selling computer of any type at campuses like here. MIT or Stanford right behind the, Macintosh.
+
+We sell more computers at MIT than than, than. PCs through the, the institutional resale, engines. So we do, we do as much as we can and. I think it's been pretty effective What do you think?
+
+Right Well, what's happening is so the. Project Athena's didn't succeed for a reason they didn't succeed because. They had a lot of good ideas as a research project but the people necessary to commercialize those things and make them into real products aren't necessarily the same people that are gonna pioneer the ideas at a university like. MIT And so those projects never quite get baked.
+
+They, the, the recipes kinda developed and they you make a few samples and it's pretty good but the computer industry is pretty advanced and so other people pick up those ideas and make them into real products and they kinda leave the research projects in the dust if the researchers drop research and start trying to commercialize stuff. And I can point to a hundred examples of that in in higher education. So it's probably good that Project Athena has a beginning a middle, and an end so that those people don't get stuck trying to do commercial software in an academic environment. It's kind of a mismatch As far as we're concerned what we're doing is there's a lot of labs that are being put in in higher education and we're winning almost every one of those.
+
+And we really go hard after the labs so that people that can't afford the computers have have public access. And, most universities now have fairly elaborate campus-wide networks. It's no, no longer a new cutting-edge thing and we plug right into those. So I, I think it's life's moved beyond where it was a few years ago where those kind of projects were really important and, and the knowledge to do that is exists fairly widespread.
+
+Got a few more in yeah Good question. I'm not sure I learned this when. I was at Apple but I learned it based on the data when. I was at Apple and that is.
+
+I now take a longer term view on people. In other words, when I see something not being done right my first reaction isn't to go fix it it's to say we're building a team here and we're gonna do great stuff for the next decade not just the next year. And so what do I need to do to help so that the person that's screwing up learns versus how do. I fix the problem? And, that's painful sometimes.
+
+And my and I still have that first instinct to go fix the problem but that's taking a longer term view on people is probably the biggest thing that's changed. And then, and I, I don't know, that's, you know maybe the part that's biological but yes. Management, what's our management style? How do we resolve conflict? I, I've never believed in the theory that if we're on the same management team and a decision has to be made and.
+
+I decide in a way that you don't like and. I say, come on, buy into the decision. You know, buy into it Like, we're all on the same team. You don't agree, but buy into it.
+
+Let's go make it happen Because what happens is sooner or later you're paying somebody to do what they think is right but then you're trying to get them to do what they think isn't right. And it, it, and sooner or later it outs and and you, you end up having that conflict. So I've always felt that the best way is to get everybody in a room and talk it through until you agree. Now that's not everybody in the company but that's everybody that's really involved in that decision that needs to to execute.
+
+And so that's how we try to run next. The way we run next is we have a team at the top we call the policy team there's eight people. Mike is on it I'm on it we have six other people on it. And the key dis we have two things we try to do.
+
+One is we try to differentiate between the really important decisions and the ones that we don't have to make. And the really important ones we work on until we all agree. Because we're paying people to tell us what to do. In other words I don't view that we pay people to.
+
+That's easy to find people to do things. What's harder is to find people to tell you what should be done right? That's what we look for So we pay people a lot of money and we expect them to tell us what to do. And so when you when that's your attitude you shouldn't run off and do things if people don't all feel good about them.
+
+And, and the the key to making that work is to realize there's not that many things that any one team really has to decide. And we we might have twenty five really important things we have to decide on a year. Not a lot So that's that's how we try to run it. Sometimes it works, and sometimes we're still working on it.
+
+I, I can't think of once I can't, maybe there's once or twice but. I, I can't even recall a time when. I've said damn it, I'm the CEO and we're doing it this way. You know? I can recall a time when.
+
+I've said we don't see eye to eye and you're off the team. You know? I've had to say that once or twice over a prolonged period of time when a person has not wanted to go in the same direction we've wanted to go in as a team. It's my job every once in a while to say hey, you want to go this way? We want to go this way It's not working.
+
+So, but, when people are on the team then we work it out. Yeah I wanna, I wanna come back to your premium product characterization cause our products actually cost you know close to half of what. Sun's do And the reason they do is is we have the most automated factory in the industry and we have a great. VLSI design group which designs stuff in a lot less pro-.
+
+Do you guys manufacturing, do you care about that? We should talk about that in a minute the industry's bifurcating right now and what's happening is is that the. Macs and the PCs as you know them today are all gonna be just like this hold up your power book all gonna be just like this only lighter and smaller before very long and they're taking the technology we have today not particularly changing it and getting it off the desktop in portable forms. And they're giving up a few things for that but nothing terribly, profound.
+
+However we're getting all sorts of signals from certain parts of the markets that they want things that are the enemy of that right? Well, what are they? Well, speed Speed is the enemy of portability because speed takes power right? So the kind of speed that our customers want it would run for three and a half minutes on batteries and that's useless. The second thing they want is they want a lot more storage on their disk drives and a lot more memory.
+
+Again the enemy of portability for power and size reasons. Another thing they want is really high speed networking. Right? The radio lands on these things at best are gonna go nineteen two kilobits per second. Our customers want a hundred megabits per second and higher.
+
+You're not gonna do that with a radio land any time in the next five years. Another thing our customers want is our mix is shifted to like eighty percent color and they want true color to do photographs. There is no flat panel color display today that will do photographic quality color. And they want big ones because once you have multitasking and you run a bunch of things at once you need a bigger window into this electronic world.
+
+When you're using your computer for two or three hours a day you don't wanna be looking you know, through blinders this big. You want something bigger So these are all the enemy of of that today. And we're working on smaller products for sure, but it's it's really tough to get both. And we're optimizing for the power because we see a giant hole there for running these mission critical custom apps and what people are doing needs more power.
+
+So that's, that's what we're optimizing for. But you know what let's talk about manufacturing. How many of you have a manufacturing background? Oh, that's great I love manufacturing And, what kinds of things what kinds of companies?
+
+You, you, you have pharmaceuticals? Any auto people here? Auto? Electronics? Which, TI, Motorola? Yeah, I heard that rumor too. No, it couldn't be further from the truth. We, we, we love manufacturing at Next and, when.
+
+I was at Apple I had the good fortune to lead the effort to build a. Mac factory and we designed and built and operated that factory and, it was a real breakthrough. It was the best factory in the industry till we built the one at. Next And we made a lot of we made a lot of mistakes though as an example,.
+
+I remember walking through it you know one of the things you learn when you start building factories is that warehouses are really bad. Right? Warehouses are bad because you tend to put things in them. And inventory is really bad Inventory is really bad because if it's defective you don't find out about it for a while and you don't close the quality feedback loop with the vendor and correct the problem until they've made a zillion of them. What you want to do is find the problem the first one that comes in the door and stop them from making more until you fix the problem.
+
+So warehouses also cost money because you put all the stuff in them and the stuff you have to go borrow money from the bank or use money that could be you know, used in a more productive purpose. So warehouses are bad And you want to go to. JIT I'm sure you've studied this all and studied examples. I was walking through the Mac factory one day and the two biggest pieces of automation we put in were a giant small parts storage and retrieval system.
+
+It was these totes that ran around. And the second one was this giant burn-in system at the end. And, you know a few tens of millions of dollars worth of equipment. And I realized, unfortunately too late that both of them are warehouses.
+
+They're just high-tech warehouses right? And so when we looked at. Next we said, no warehouses of any kind. We have a true JIT factory Stuff comes in and is delivered right to the point of use on the factory floor. There is no warehouse Deliveries are made daily sometimes more frequently than that.
+
+There is no outgoing warehouse Everything is visible. And the reason that we were able to do a lot of what we've done is because we looked at manu well, let me give you an example when we were learning about manufacturing at. Mac we hired a Stanford business school professor at the time named. Stephen Wheelwright who Harvard's since stolen away.
+
+I think And he did a neat thing he drew on the board a little chart first time. I met him he said you can view all companies from a manufacturing perspective this way. You can say, there's five stages, one, two, three, four, five right there. I'll have this thing Stage one is companies that view manufacturing as a necessary evil.
+
+They wish they didn't have to do it but damn it, they do. And, all the way up through stage five which is companies that view manufacturing as a competitive opportunity for competitive advantage right? We can get better time to market get new products out faster we can get lower costs we can get higher quality. And in general, you know you can sort of put the.
+
+American flag here and put the Japanese flag here. And that's changing, however. That's changing and it's changing because people like you are going into manufacturing. Companies are starting to realize that we were great at this one time and then we took it for granted and, people are starting to pay good salaries now and and get good people. And so we want to be one of these and we try very hard by the way, just going back to software for a minute.
+
+I often apply the scale to computer companies and how they look at software. See I think most computer companies are stage one. They wish software had never been invented. I put Compaq in that category and.
+
+IBM's maybe stage two and things like that. And I think there's only there's only, com, you know. Sun's maybe sort of in the middle maybe here. I think there's only three companies here and that's us,.
+
+Apple, and Microsoft in, in, in stage five. We start everything with the software and work back. But anyway, going back to manufacturing we started looking at the factory. As a software problem And the first people we hired in the factory were some software engineers.
+
+We convinced them to move from R and. D into software which was not easy. We had to give them bonuses we had to cajole them we had to promise them they could come back if they hated it. And they went over there and we said this is really just a software problem with interesting.
+
+I O devices called robots That's all it is. And so we started building the software first. And our first robots that we got specced them out and we bought them completely turnkey with the robot arms on them and all the electronics and the software to control them and we specced it out but we didn't write it. And they didn't, they worked okay some of them are still in use but they weren't great.
+
+And be, being software folks, we weren't real happy they weren't, they weren't elegant. We couldn't do what we wanted with the robots. We couldn't tie in a quality information system to them and all this other stuff we wanted. So the second generation we spec'd out the hardware and had somebody build the hardware for us but we wrote all the software on our own computers.
+
+We're object oriented so we started writing robot objects quality objects, you know all sorts of objects to control this factory. And we found out our computer was great for it. And so our whole factory now runs on this object oriented factory and quality system. The last generation of our latest generation of robots which we've deployed this year we actually built the hardware.
+
+I've been to Japan maybe you know, a lot of times maybe thirty, forty times and. I love to tour factories over there they always amaze me because they built everything themselves. They weren't afraid of anything They needed a robot they'd try to buy one but if they couldn't they'd actually engineer it and build it and you'd think this was really expensive but we found out it's pretty cheap it's actually cheaper than buying them. And so we've actually now designed our and specced out our own robots.
+
+We don't mill the metal or anything we get that all made we put them all together and we do the software top to bottom and we have now some extraordinarily advanced robots in the factory and our computers are built start to finish on the on, on the key components completely untouched by human hands. So, we're pretty convinced we're the low-cost producer. We do it in Fremont California, right under our nose and we export them to. Japan and all sorts of other places.
+
+And Canon is our partner in Japan and they, they do very very thorough quality audits. And we're now at the point where we're directly shipped to stock with them and they, they say we're a very high-quality supplier. So Yeah, they, well, we don't give everybody permission to do that but, yes, they can. Here's how it works one of the things we do is we actually when we want to build an engineering prototype see, what happens in most one of the key things that manufacturing can contribute to competitive advantage is time to market.
+
+Why is that? Because the way most things work is you design your product here. And after you're done you throw it over the wall and you design your manufacturing process here right? Sorting out a bunch of things that maybe weren't done right here fixing them, changing them and then completing the process design. What you want to do is do this and ship it right here while your competitors are still here.
+
+And that's what we've been able to do in in many cases. What we do is we suck data out of our. CAD systems in engineering We zing them around over the local networks over at. T1 to Fremont the factory's about fifteen minutes away.
+
+And in our own computers we compute all of the robot placement programs fully optimized path. We compute all the vision system programs we check it against the bill of materials in the. IS system and we download it to the robots and we're ready to build a board lot size of one in between two production. CPU boards on the line Full surface mount with all of our automation technology.
+
+Now the key is that manufacturing did that so well for engineering that we haven't built a prototype in engineering for two years. We haven't built a wire wrap or any other kind of prototype in engineering for two years. Everything has been built in the factory. Now, what does that mean? What that means is manufacturing gets involved from day one right?
+
+Because the fact that the engineering guys call up manufacturing and go hey, we want to build a prototype we're going to need these special parts on the thing take a look at this tell us what you think we'd like to do it tomorrow let us know if that's okay blah, blah blah. They get involved from day one And what it also means so we get this parallelism. Secondly, a lot of times when you build prototypes it's not quite the same technology as you're going to use in production. And so all the accumulated knowledge you get from building your prototypes you throw away when you change technology to go into production and you start over in that accumulation process.
+
+Because we don't change technology we don't throw anything away we don't waste time. And it's led to one of the healthiest relationships between an engineering and manufacturing group. I've ever seen in my life They're all working off the same databases they're all working on the same processes they're all working in a very disciplined process environment to where when any processes are changed they all get together and and review the proposals and all buy into it. And, it's not that hard The, the, the key to it all though was we didn't go out and hire a bunch of manufacturing people.
+
+We went out and hired engineers and we convinced them that we were gonna be different we were gonna pay them exactly the same as matter of fact we paid them a little more at the beginning but we pay them exactly the same as. R&D no different. There's migration both directions not just from manufacturing into. R&D but both directions And they're not second-class citizens. They have the same offices they have the same test equipment they have the same computers on their desks and it took us a while to convince them that we were really serious until, for about the first few years we had more.
+
+PhDs in manufacturing than we did design engineering until design engineering stole a few of them away. So, it's, it's really paid off for us and. I think it's a one of our real opportunities for competitive advantage. Yeah. I think one or two more and we, and we gotta run probably you do too.
+
+Yes up there, Ty Yeah How are we getting our raw materials? You mean like truck line brings them in or what do you mean? see the key thing is that's not our problem. That's our supplier's problem So we agree with our supplier when the stuff is gonna arrive on our factory floor. And if they can if they're together enough to ship it by truck.
+
+That's fine. If they have to ship it by air that's too bad if they want to have a warehouse next to ours because they're not good enough well, then they have to do that. Now, we're not giant so we can't go command people to do things but what's happened is is we have a fairly narrow supply base. We we, we don't have three billion suppliers and they see tremendous advantages in working with. We're pushing our quality information systems back to them.
+
+As an example Motorola's one of our key suppliers. Almost every key supplier has next computers and we send them statistical quality information sometimes daily, daily off our automated quality information systems on their parts. And those kinds of things are extremely valuable to them. So while we're not we're not Goliath we're a very valuable.
+
+David to work with And so they really bend over backwards to work with us. And we try to push the problems where they belong. If it's our problems we take full responsibility for them. We own our process But they it's their job to get us zero defect material on time per agreements.
+
+And our philosophy is our money doesn't break after we give it to them so their part shouldn't break after they give it to us. Yeah I, you know I think Macs are gonna continue to grow. It, it depends on what Apple does. I think certain segments of the Mac market are gonna continue to grow.
+
+I think certain segments of the Mac market are not gonna be be targeted for future growth. And I think Macs are good computers to do certain things. But to do the things that people. I think, are gonna wanna do in a few years.
+
+I don't think you can do em on a. Mac I don't think you can do em on. DOS and Windows and so I I think there's a need for some new technology. Just like, you know there's a lot of things that you could do on.
+
+DOS when the Mac came out but there were some new things you just couldn't and it would take a long time. And I think the same way with the. Mac Hey we have to head off into the sunset back to. California but thanks for a chance to be with you all for some time.
