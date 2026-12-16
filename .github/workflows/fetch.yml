@@ -92,13 +92,13 @@ jobs:
 
   asr:
     needs: prep
-    if: needs.prep.outputs.chunks != ''
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
       max-parallel: 10
       matrix:
-        chunk: ${{ fromJSON(needs.prep.outputs.chunks) }}
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -129,6 +129,7 @@ jobs:
 
   merge:
     needs: asr
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
