@@ -220,7 +220,7 @@ def stage_asr():
     log("CPUS", os.cpu_count())
     wav = pathlib.Path(f"chunks/chunk_{i:03d}.wav")
     if not wav.exists():
-        raise SystemExit(f"缺切片 {wav}")
+        log(f"缺切片 {wav}，本片跳过"); raise SystemExit(0)
     venv = "/tmp/venv"
     sh(f"python3 -m venv {venv}", timeout=300)
     sh(f"{venv}/bin/pip install -q --upgrade pip", timeout=300)
@@ -280,6 +280,8 @@ def stage_merge():
     if mp.exists():
         meta = json.loads(mp.read_text(encoding="utf-8"))
     parts = sorted(pathlib.Path("parts").glob("chunk_*.txt"))
+    if not parts:
+        log("无识别片段，跳过合并"); return
     lines = []
     for f in parts:
         lines += [clean(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()]
