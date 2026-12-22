@@ -92,7 +92,7 @@ jobs:
 
   asr:
     needs: prep
-    if: always()
+    if: always() && needs.prep.outputs.chunks != ''
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
