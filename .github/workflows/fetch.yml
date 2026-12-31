@@ -128,8 +128,8 @@ jobs:
           retention-days: 1
 
   merge:
-    needs: asr
-    if: always()
+    needs: [fast, asr]
+    if: always() && needs.fast.outputs.found != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
